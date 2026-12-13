@@ -1,0 +1,151 @@
+# Build & deploy the site (served statically by Caddy from $DEPLOY_BASE/current).
+#
+#   - One job, no upload-artifact: Actions artifact storage is a 500 MB account-wide quota, so the
+#     build stays on the runner and is copied straight to the server.
+#   - Raw ssh/scp through ssh-agent with a pinned host key (SSH_KNOWN_HOSTS); no third-party SSH
+#     actions. Actions are pinned to full commit SHAs (tags can be moved, and this job holds the
+#     SSH key). To update a pin: gh api repos/<owner>/<action>/commits/<tag> -q .sha
+#   - Deploys only from `prod`, including manual runs. One deploy at a time; a newer run waits for
+#     the one in flight instead of cancelling it mid-swap.
+#   - Each run is its own release (commit + run id + attempt). The server script takes a lock,
+#     unpacks and checks the release, switches `current` with one rename, and keeps the release
+#     that was live before for rollback.
+#   - Afterwards the live site must serve this run's release id with the right cache headers, or
+#     the run fails.
+#
+# Required repo secrets (all secrets, never variables): SSH_HOST, SSH_USERNAME, SSH_KEY,
+# SSH_KNOWN_HOSTS, DEPLOY_BASE. DEPLOY_BASE is the site's Caddy `root` without `/current`.
+
+name: Build & Deploy
+
+on:
+  push:
+    branches: [prod]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Production is one shared resource: one deploy at a time, whatever triggered it.
+# Runs from any other branch get a group of their own: they deploy nothing (the job-level `if`),
+# and in the production group one of them would take the place of a waiting production run.
+concurrency:
+  group: deploy-mtg-quiz-${{ github.ref == 'refs/heads/prod' && 'production' || github.run_id }}
+  cancel-in-progress: false
+
+env:
+  # Short project name, [a-z0-9-] only: names this run's files in /tmp on the server.
+  PROJECT: mtg-quiz
+  # The public address. It's public anyway, so it isn't a secret.
+  SITE_URL: https://mtg-quiz.specr.net
+  BUILD_DIR: dist
+  # Fail fast on a dead connection instead of hanging: connect within 15 s, and give up if the
+  # server stops answering keepalives for a minute.
+  SSH_OPTS: -o StrictHostKeyChecking=yes -o BatchMode=yes -o ConnectTimeout=15 -o ServerAliveInterval=15 -o ServerAliveCountMax=4
+
+jobs:
+  build-and-deploy:
+    if: github.ref == 'refs/heads/prod'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      # Unique per run AND attempt, so a re-run never touches the release that is live.
+      RELEASE_ID: ${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'pnpm'
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm exec biome check
+
+      - name: Type-check and build
+        run: pnpm build
+
+      - name: Verify the bundle
+        run: node scripts/check-build.mjs
+
+      # The release id as a file in the site. The last step fetches it from the live site: a plain
+      # 200 only proves that something is being served, not that it is this release. No file
+      # extension, so Cloudflare doesn't cache it.
+      - name: Stamp the release
+        run: printf '%s\n' "$RELEASE_ID" > "$BUILD_DIR/_release-id"
+
+      - name: Bundle
+        run: tar -C "$BUILD_DIR" -czf site.tgz --exclude='*.map' --exclude='.DS_Store' .
+
+      # Before anything is sent: name every missing secret at once, and hold DEPLOY_BASE to a safe
+      # shape (it goes inside single quotes in the remote command and is used with rm -rf). Its
+      # value is never printed and never compared with a literal.
+      - name: Validate deploy config
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USERNAME: ${{ secrets.SSH_USERNAME }}
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+          DEPLOY_BASE: ${{ secrets.DEPLOY_BASE }}
+        run: |
+          set -euo pipefail
+          missing=0
+          for v in SSH_HOST SSH_USERNAME SSH_KEY SSH_KNOWN_HOSTS DEPLOY_BASE; do
+            if [ -z "${!v:-}" ]; then echo "::error::required repo secret $v is empty"; missing=1; fi
+          done
+          [ "$missing" = 0 ] || exit 1
+          if [[ ! "$DEPLOY_BASE" =~ ^/[A-Za-z0-9._/-]+$ ]]; then
+            echo "::error::DEPLOY_BASE must be an absolute path of [A-Za-z0-9._/-]"; exit 1
+          fi
+          case "/$DEPLOY_BASE/" in
+            */../*|*/./*) echo "::error::DEPLOY_BASE must not contain '.' or '..' segments"; exit 1 ;;
+          esac
+          depth="$(printf '%s' "$DEPLOY_BASE" | tr -s / | sed 's|/$||' | awk -F/ '{print NF-1}')"
+          [ "$depth" -ge 2 ] || { echo "::error::DEPLOY_BASE must be at least two directories deep"; exit 1; }
+
+      - name: Trust server host key
+        env:
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p ~/.ssh
+          # Through env + printf: a multi-line secret pasted into the script text can break it.
+          printf '%s\n' "$SSH_KNOWN_HOSTS" >> ~/.ssh/known_hosts
+
+      - name: Copy bundle to server
+        env:
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USERNAME: ${{ secrets.SSH_USERNAME }}
+        run: |
+          set -euo pipefail
+          eval "$(ssh-agent -s)" >/dev/null
+          trap 'ssh-agent -k >/dev/null 2>&1 || true' EXIT
+          ssh-add - <<< "$SSH_KEY"
+          # shellcheck disable=SC2086 # SSH_OPTS is a list of options
+          scp -q $SSH_OPTS site.tgz "$SSH_USERNAME@$SSH_HOST:/tmp/$PROJECT-$RELEASE_ID.tgz"
+
+      - name: Activate release (atomic)
+        env:
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USERNAME: ${{ secrets.SSH_USERNAME }}
+          DEPLOY_BASE: ${{ secrets.DEPLOY_BASE }}
+        run: |
+          set -euo pipefail
+          eval "$(ssh-agent -s)" >/dev/null
+          trap 'ssh-agent -k >/dev/null 2>&1 || true' EXIT
+          ssh-add - <<< "$SSH_KEY"
+
+          # SC2086: SSH_OPTS is a list of options. SC2029: the variables are meant to expand here.
+          # shellcheck disable=SC2086,SC2029
+          ssh $SSH_OPTS "$SSH_USERNAME@$SSH_HOST" \
+            "BASE='$DEPLOY_BASE' ID='$RELEASE_ID' ARCHIVE='/tmp/$PROJECT-$RELEASE_ID.tgz' bash -s" < scripts/deploy/activate.sh
+
+      - name: Prove the live site
+        run: bash scripts/deploy/verify.sh

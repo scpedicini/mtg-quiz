@@ -1,32 +1,45 @@
 {
   "name": "mtg-quiz",
-  "version": "1.0.3",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
   "description": "A dynamically generated Magic the Gathering card guessing game where you have to guess the name of the card from the artwork. How well do you remember your Mana Flare from your Mana Clash?",
+  "packageManager": "pnpm@10.34.7",
+  "engines": {
+    "node": "^22.18.0 || ^24.0.0 || >=26.0.0"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "verify-ids": "node scripts/verify-card-ids.js",
-    "build": "gulp",
-    "clean": "rm -rf build/",
-    "clean-build": "npm run clean && npm run build",
-    "serve": "cd build && python3 -m http.server 8000"
+    "dev": "vite --host",
+    "build": "pnpm run typecheck && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "e2e": "playwright test",
+    "format": "biome format --write",
+    "lint": "biome lint --write",
+    "check": "biome check --write",
+    "data:update": "node scripts/update-data.ts",
+    "data:verify": "node scripts/verify-data.ts"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/scpedicini/mtg-quiz.git"
   },
   "author": "Shaun Pedicini",
-  "license": "GNU GPLv3",
+  "license": "GPL-3.0-only",
   "bugs": {
     "url": "https://github.com/scpedicini/mtg-quiz/issues"
   },
   "homepage": "https://github.com/scpedicini/mtg-quiz#readme",
   "devDependencies": {
-    "gulp": "^4.0.2",
-    "gulp-clean-css": "^4.3.0",
-    "gulp-jsonminify": "^1.1.0",
-    "gulp-terser": "^2.0.0"
-  },
-  "dependencies": {
-    "axios": "^1.4.0"
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.10",
+    "@playwright/test": "1.61.1",
+    "@types/node": "26.6.12",
+    "happy-dom": "21.0.4",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
   }
 }

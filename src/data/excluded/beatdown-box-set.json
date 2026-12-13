@@ -1,0 +1,415 @@
+{
+ "edition": "Beatdown Box Set",
+ "cards": [
+  {
+   "name": "Air Elemental",
+   "scryfallId": "",
+   "multiverseId": 26654
+  },
+  {
+   "name": "Balduvian Horde",
+   "scryfallId": "",
+   "multiverseId": 26655
+  },
+  {
+   "name": "Ball Lightning",
+   "scryfallId": "",
+   "multiverseId": 26620
+  },
+  {
+   "name": "Blizzard Elemental",
+   "scryfallId": "",
+   "multiverseId": 26653
+  },
+  {
+   "name": "Bloodrock Cyclops",
+   "scryfallId": "",
+   "multiverseId": 26626
+  },
+  {
+   "name": "Bone Harvest",
+   "scryfallId": "",
+   "multiverseId": 27245
+  },
+  {
+   "name": "Brainstorm",
+   "scryfallId": "",
+   "multiverseId": 27246
+  },
+  {
+   "name": "Clockwork Avian",
+   "scryfallId": "",
+   "multiverseId": 26606
+  },
+  {
+   "name": "Clockwork Beast",
+   "scryfallId": "",
+   "multiverseId": 26617
+  },
+  {
+   "name": "Cloud Djinn",
+   "scryfallId": "",
+   "multiverseId": 26625
+  },
+  {
+   "name": "Cloud Elemental",
+   "scryfallId": "",
+   "multiverseId": 27247
+  },
+  {
+   "name": "Coercion",
+   "scryfallId": "",
+   "multiverseId": 27248
+  },
+  {
+   "name": "Counterspell",
+   "scryfallId": "",
+   "multiverseId": 26644
+  },
+  {
+   "name": "Crash of Rhinos",
+   "scryfallId": "",
+   "multiverseId": 27249
+  },
+  {
+   "name": "Crashing Boars",
+   "scryfallId": "",
+   "multiverseId": 26640
+  },
+  {
+   "name": "Dark Ritual",
+   "scryfallId": "",
+   "multiverseId": 26632
+  },
+  {
+   "name": "Deadly Insect",
+   "scryfallId": "",
+   "multiverseId": 27250
+  },
+  {
+   "name": "Death Stroke",
+   "scryfallId": "",
+   "multiverseId": 26629
+  },
+  {
+   "name": "Diabolic Edict",
+   "scryfallId": "",
+   "multiverseId": 27251
+  },
+  {
+   "name": "Diabolic Vision",
+   "scryfallId": "",
+   "multiverseId": 26613
+  },
+  {
+   "name": "Drain Life",
+   "scryfallId": "",
+   "multiverseId": 26618
+  },
+  {
+   "name": "Dwarven Ruins",
+   "scryfallId": "",
+   "multiverseId": 26651
+  },
+  {
+   "name": "Ebon Stronghold",
+   "scryfallId": "",
+   "multiverseId": 26650
+  },
+  {
+   "name": "Erhnam Djinn",
+   "scryfallId": "",
+   "multiverseId": 27227
+  },
+  {
+   "name": "Fallen Angel",
+   "scryfallId": "",
+   "multiverseId": 26660
+  },
+  {
+   "name": "Feral Shadow",
+   "scryfallId": "",
+   "multiverseId": 27564
+  },
+  {
+   "name": "Fireball",
+   "scryfallId": "",
+   "multiverseId": 26621
+  },
+  {
+   "name": "Fog",
+   "scryfallId": "",
+   "multiverseId": 26648
+  },
+  {
+   "name": "Fog Elemental",
+   "scryfallId": "",
+   "multiverseId": 26657
+  },
+  {
+   "name": "Force of Nature",
+   "scryfallId": "",
+   "multiverseId": 26609
+  },
+  {
+   "name": "Forest",
+   "scryfallId": "",
+   "multiverseId": 27242
+  },
+  {
+   "name": "Gaseous Form",
+   "scryfallId": "",
+   "multiverseId": 26641
+  },
+  {
+   "name": "Giant Crab",
+   "scryfallId": "",
+   "multiverseId": 26627
+  },
+  {
+   "name": "Giant Growth",
+   "scryfallId": "",
+   "multiverseId": 26649
+  },
+  {
+   "name": "Gravedigger",
+   "scryfallId": "",
+   "multiverseId": 27253
+  },
+  {
+   "name": "Havenwood Battleground",
+   "scryfallId": "",
+   "multiverseId": 26652
+  },
+  {
+   "name": "Hollow Dogs",
+   "scryfallId": "",
+   "multiverseId": 27254
+  },
+  {
+   "name": "Hulking Cyclops",
+   "scryfallId": "",
+   "multiverseId": 26624
+  },
+  {
+   "name": "Impulse",
+   "scryfallId": "",
+   "multiverseId": 26616
+  },
+  {
+   "name": "Island",
+   "scryfallId": "",
+   "multiverseId": 27238
+  },
+  {
+   "name": "Killer Whale",
+   "scryfallId": "",
+   "multiverseId": 26638
+  },
+  {
+   "name": "Kird Ape",
+   "scryfallId": "",
+   "multiverseId": 26605
+  },
+  {
+   "name": "Lava Axe",
+   "scryfallId": "",
+   "multiverseId": 26643
+  },
+  {
+   "name": "Leviathan",
+   "scryfallId": "",
+   "multiverseId": 26619
+  },
+  {
+   "name": "Lightning Bolt",
+   "scryfallId": "",
+   "multiverseId": 27255
+  },
+  {
+   "name": "Llanowar Elves",
+   "scryfallId": "",
+   "multiverseId": 27256
+  },
+  {
+   "name": "Lowland Giant",
+   "scryfallId": "",
+   "multiverseId": 27257
+  },
+  {
+   "name": "Mahamoti Djinn",
+   "scryfallId": "",
+   "multiverseId": 26608
+  },
+  {
+   "name": "Mountain",
+   "scryfallId": "",
+   "multiverseId": 27239
+  },
+  {
+   "name": "Plated Spider",
+   "scryfallId": "",
+   "multiverseId": 26661
+  },
+  {
+   "name": "Polluted Mire",
+   "scryfallId": "",
+   "multiverseId": 26637
+  },
+  {
+   "name": "Power Sink",
+   "scryfallId": "",
+   "multiverseId": 26658
+  },
+  {
+   "name": "Quirion Elves",
+   "scryfallId": "",
+   "multiverseId": 26614
+  },
+  {
+   "name": "Raging Goblin",
+   "scryfallId": "",
+   "multiverseId": 27258
+  },
+  {
+   "name": "Rampant Growth",
+   "scryfallId": "",
+   "multiverseId": 27259
+  },
+  {
+   "name": "Remote Isle",
+   "scryfallId": "",
+   "multiverseId": 26636
+  },
+  {
+   "name": "Scaled Wurm",
+   "scryfallId": "",
+   "multiverseId": 27260
+  },
+  {
+   "name": "Segmented Wurm",
+   "scryfallId": "",
+   "multiverseId": 26628
+  },
+  {
+   "name": "Sengir Vampire",
+   "scryfallId": "",
+   "multiverseId": 26607
+  },
+  {
+   "name": "Shambling Strider",
+   "scryfallId": "",
+   "multiverseId": 26611
+  },
+  {
+   "name": "Shivan Dragon",
+   "scryfallId": "",
+   "multiverseId": 26622
+  },
+  {
+   "name": "Shock",
+   "scryfallId": "",
+   "multiverseId": 26645
+  },
+  {
+   "name": "Skittering Horror",
+   "scryfallId": "",
+   "multiverseId": 26656
+  },
+  {
+   "name": "Skittering Skirge",
+   "scryfallId": "",
+   "multiverseId": 27261
+  },
+  {
+   "name": "Slippery Karst",
+   "scryfallId": "",
+   "multiverseId": 26634
+  },
+  {
+   "name": "Smoldering Crater",
+   "scryfallId": "",
+   "multiverseId": 26635
+  },
+  {
+   "name": "Snapping Drake",
+   "scryfallId": "",
+   "multiverseId": 27262
+  },
+  {
+   "name": "Sonic Burst",
+   "scryfallId": "",
+   "multiverseId": 26639
+  },
+  {
+   "name": "Svyelunite Temple",
+   "scryfallId": "",
+   "multiverseId": 26623
+  },
+  {
+   "name": "Swamp",
+   "scryfallId": "",
+   "multiverseId": 27235
+  },
+  {
+   "name": "Talruum Minotaur",
+   "scryfallId": "",
+   "multiverseId": 26646
+  },
+  {
+   "name": "Tar Pit Warrior",
+   "scryfallId": "",
+   "multiverseId": 26615
+  },
+  {
+   "name": "Terror",
+   "scryfallId": "",
+   "multiverseId": 26659
+  },
+  {
+   "name": "Thunderbolt",
+   "scryfallId": "",
+   "multiverseId": 27270
+  },
+  {
+   "name": "Thundering Giant",
+   "scryfallId": "",
+   "multiverseId": 26633
+  },
+  {
+   "name": "Tolarian Winds",
+   "scryfallId": "",
+   "multiverseId": 27264
+  },
+  {
+   "name": "Viashino Warrior",
+   "scryfallId": "",
+   "multiverseId": 27265
+  },
+  {
+   "name": "Vigilant Drake",
+   "scryfallId": "",
+   "multiverseId": 26642
+  },
+  {
+   "name": "Wayward Soul",
+   "scryfallId": "",
+   "multiverseId": 27266
+  },
+  {
+   "name": "Wild Growth",
+   "scryfallId": "",
+   "multiverseId": 26647
+  },
+  {
+   "name": "Woolly Spider",
+   "scryfallId": "",
+   "multiverseId": 27271
+  },
+  {
+   "name": "Yavimaya Wurm",
+   "scryfallId": "",
+   "multiverseId": 26631
+  }
+ ]
+}

@@ -1,0 +1,931 @@
+{
+ "edition": "Masters Edition",
+ "cards": [
+  {
+   "name": "Adun Oakenshield",
+   "scryfallId": "",
+   "multiverseId": 159294
+  },
+  {
+   "name": "Amnesia",
+   "scryfallId": "",
+   "multiverseId": 159828
+  },
+  {
+   "name": "Angry Mob",
+   "scryfallId": "",
+   "multiverseId": 159321
+  },
+  {
+   "name": "Animate Dead",
+   "scryfallId": "",
+   "multiverseId": 159249
+  },
+  {
+   "name": "Animate Wall",
+   "scryfallId": "",
+   "multiverseId": 159250
+  },
+  {
+   "name": "Ankh of Mishra",
+   "scryfallId": "",
+   "multiverseId": 159251
+  },
+  {
+   "name": "Apprentice Wizard",
+   "scryfallId": "",
+   "multiverseId": 159087
+  },
+  {
+   "name": "Arcane Denial",
+   "scryfallId": "",
+   "multiverseId": 159084
+  },
+  {
+   "name": "Argivian Archaeologist",
+   "scryfallId": "",
+   "multiverseId": 159743
+  },
+  {
+   "name": "Armageddon",
+   "scryfallId": "",
+   "multiverseId": 159252
+  },
+  {
+   "name": "Artifact Blast",
+   "scryfallId": "",
+   "multiverseId": 159744
+  },
+  {
+   "name": "Ashnod's Transmogrant",
+   "scryfallId": "",
+   "multiverseId": 159110
+  },
+  {
+   "name": "Autumn Willow",
+   "scryfallId": "",
+   "multiverseId": 159205
+  },
+  {
+   "name": "Balduvian Horde",
+   "scryfallId": "",
+   "multiverseId": 159086
+  },
+  {
+   "name": "Ball Lightning",
+   "scryfallId": "",
+   "multiverseId": 159139
+  },
+  {
+   "name": "Baron Sengir",
+   "scryfallId": "",
+   "multiverseId": 159208
+  },
+  {
+   "name": "Basal Thrull",
+   "scryfallId": "",
+   "multiverseId": 159728
+  },
+  {
+   "name": "Benalish Hero",
+   "scryfallId": "",
+   "multiverseId": 159253
+  },
+  {
+   "name": "Berserk",
+   "scryfallId": "",
+   "multiverseId": 159254
+  },
+  {
+   "name": "Bestial Fury",
+   "scryfallId": "",
+   "multiverseId": 159736
+  },
+  {
+   "name": "Black Knight",
+   "scryfallId": "",
+   "multiverseId": 159817
+  },
+  {
+   "name": "Blight",
+   "scryfallId": "",
+   "multiverseId": 159769
+  },
+  {
+   "name": "Breeding Pit",
+   "scryfallId": "",
+   "multiverseId": 159166
+  },
+  {
+   "name": "Brothers of Fire",
+   "scryfallId": "",
+   "multiverseId": 159141
+  },
+  {
+   "name": "Carnivorous Plant",
+   "scryfallId": "",
+   "multiverseId": 159142
+  },
+  {
+   "name": "Centaur Archer",
+   "scryfallId": "",
+   "multiverseId": 159834
+  },
+  {
+   "name": "Chains of Mephistopheles",
+   "scryfallId": "",
+   "multiverseId": 159823
+  },
+  {
+   "name": "Chub Toad",
+   "scryfallId": "",
+   "multiverseId": 159226
+  },
+  {
+   "name": "Clockwork Beast",
+   "scryfallId": "",
+   "multiverseId": 159256
+  },
+  {
+   "name": "Contagion",
+   "scryfallId": "",
+   "multiverseId": 159089
+  },
+  {
+   "name": "Copper Tablet",
+   "scryfallId": "",
+   "multiverseId": 159257
+  },
+  {
+   "name": "Crookshank Kobolds",
+   "scryfallId": "",
+   "multiverseId": 159770
+  },
+  {
+   "name": "Crusade",
+   "scryfallId": "",
+   "multiverseId": 159818,
+   "isBadCard": true
+  },
+  {
+   "name": "Cuombajj Witches",
+   "scryfallId": "",
+   "multiverseId": 159123
+  },
+  {
+   "name": "Cursed Rack",
+   "scryfallId": "",
+   "multiverseId": 159840
+  },
+  {
+   "name": "Dakkon Blackblade",
+   "scryfallId": "",
+   "multiverseId": 159298
+  },
+  {
+   "name": "Death Speakers",
+   "scryfallId": "",
+   "multiverseId": 159816
+  },
+  {
+   "name": "Death Ward",
+   "scryfallId": "",
+   "multiverseId": 159754
+  },
+  {
+   "name": "Derelor",
+   "scryfallId": "",
+   "multiverseId": 159171
+  },
+  {
+   "name": "Diamond Valley",
+   "scryfallId": "",
+   "multiverseId": 159124
+  },
+  {
+   "name": "Diminishing Returns",
+   "scryfallId": "",
+   "multiverseId": 159090
+  },
+  {
+   "name": "Divine Transformation",
+   "scryfallId": "",
+   "multiverseId": 159299
+  },
+  {
+   "name": "Dragon Engine",
+   "scryfallId": "",
+   "multiverseId": 159841
+  },
+  {
+   "name": "Dust to Dust",
+   "scryfallId": "",
+   "multiverseId": 159144
+  },
+  {
+   "name": "Dwarven Catapult",
+   "scryfallId": "",
+   "multiverseId": 159729
+  },
+  {
+   "name": "Dwarven Soldier",
+   "scryfallId": "",
+   "multiverseId": 159173
+  },
+  {
+   "name": "Eater of the Dead",
+   "scryfallId": "",
+   "multiverseId": 159145
+  },
+  {
+   "name": "Elder Land Wurm",
+   "scryfallId": "",
+   "multiverseId": 159824
+  },
+  {
+   "name": "Energy Arc",
+   "scryfallId": "",
+   "multiverseId": 159830
+  },
+  {
+   "name": "Erg Raiders",
+   "scryfallId": "",
+   "multiverseId": 159126
+  },
+  {
+   "name": "Eureka",
+   "scryfallId": "",
+   "multiverseId": 159300
+  },
+  {
+   "name": "Exile",
+   "scryfallId": "",
+   "multiverseId": 159091
+  },
+  {
+   "name": "Feast or Famine",
+   "scryfallId": "",
+   "multiverseId": 159739
+  },
+  {
+   "name": "Fire Covenant",
+   "scryfallId": "",
+   "multiverseId": 159836
+  },
+  {
+   "name": "Fissure",
+   "scryfallId": "",
+   "multiverseId": 159147
+  },
+  {
+   "name": "Force of Will",
+   "scryfallId": "",
+   "multiverseId": 159092
+  },
+  {
+   "name": "Forcefield",
+   "scryfallId": "",
+   "multiverseId": 159755
+  },
+  {
+   "name": "Forest",
+   "scryfallId": "",
+   "multiverseId": 159279
+  },
+  {
+   "name": "Fyndhorn Elves",
+   "scryfallId": "",
+   "multiverseId": 159228
+  },
+  {
+   "name": "Gargantuan Gorilla",
+   "scryfallId": "",
+   "multiverseId": 159093
+  },
+  {
+   "name": "Ghazbán Ogre",
+   "scryfallId": "",
+   "multiverseId": 159127
+  },
+  {
+   "name": "Giant Tortoise",
+   "scryfallId": "",
+   "multiverseId": 159129
+  },
+  {
+   "name": "Goblin Chirurgeon",
+   "scryfallId": "",
+   "multiverseId": 159730
+  },
+  {
+   "name": "Goblin Grenade",
+   "scryfallId": "",
+   "multiverseId": 159731
+  },
+  {
+   "name": "Goblin Mutant",
+   "scryfallId": "",
+   "multiverseId": 159229
+  },
+  {
+   "name": "Goblin Wizard",
+   "scryfallId": "",
+   "multiverseId": 159758
+  },
+  {
+   "name": "Goblins of the Flarg",
+   "scryfallId": "",
+   "multiverseId": 159759
+  },
+  {
+   "name": "Granite Gargoyle",
+   "scryfallId": "",
+   "multiverseId": 159259
+  },
+  {
+   "name": "Greater Realm of Preservation",
+   "scryfallId": "",
+   "multiverseId": 159825
+  },
+  {
+   "name": "Hallowed Ground",
+   "scryfallId": "",
+   "multiverseId": 159230
+  },
+  {
+   "name": "Hand of Justice",
+   "scryfallId": "",
+   "multiverseId": 159175
+  },
+  {
+   "name": "Hecatomb",
+   "scryfallId": "",
+   "multiverseId": 159748
+  },
+  {
+   "name": "High Tide",
+   "scryfallId": "",
+   "multiverseId": 159177
+  },
+  {
+   "name": "Holy Light",
+   "scryfallId": "",
+   "multiverseId": 159148
+  },
+  {
+   "name": "Homarid Spawning Bed",
+   "scryfallId": "",
+   "multiverseId": 159179
+  },
+  {
+   "name": "Hungry Mist",
+   "scryfallId": "",
+   "multiverseId": 159212
+  },
+  {
+   "name": "Hyalopterous Lemure",
+   "scryfallId": "",
+   "multiverseId": 159837
+  },
+  {
+   "name": "Hydroblast",
+   "scryfallId": "",
+   "multiverseId": 159231
+  },
+  {
+   "name": "Hymn of Rebirth",
+   "scryfallId": "",
+   "multiverseId": 159838
+  },
+  {
+   "name": "Hymn to Tourach",
+   "scryfallId": "",
+   "multiverseId": 159180
+  },
+  {
+   "name": "Icatian Lieutenant",
+   "scryfallId": "",
+   "multiverseId": 159846
+  },
+  {
+   "name": "Icatian Town",
+   "scryfallId": "",
+   "multiverseId": 159843
+  },
+  {
+   "name": "Ice Storm",
+   "scryfallId": "",
+   "multiverseId": 159260
+  },
+  {
+   "name": "Ifh-Bíff Efreet",
+   "scryfallId": "",
+   "multiverseId": 159130
+  },
+  {
+   "name": "Illusionary Forces",
+   "scryfallId": "",
+   "multiverseId": 159232
+  },
+  {
+   "name": "Illusionary Wall",
+   "scryfallId": "",
+   "multiverseId": 159233
+  },
+  {
+   "name": "Illusions of Grandeur",
+   "scryfallId": "",
+   "multiverseId": 159749
+  },
+  {
+   "name": "Island",
+   "scryfallId": "",
+   "multiverseId": 159281
+  },
+  {
+   "name": "Island of Wak-Wak",
+   "scryfallId": "",
+   "multiverseId": 159763
+  },
+  {
+   "name": "Ivory Tower",
+   "scryfallId": "",
+   "multiverseId": 159111
+  },
+  {
+   "name": "Jacques le Vert",
+   "scryfallId": "",
+   "multiverseId": 159301
+  },
+  {
+   "name": "Jokulhaups",
+   "scryfallId": "",
+   "multiverseId": 159235
+  },
+  {
+   "name": "Juxtapose",
+   "scryfallId": "",
+   "multiverseId": 159772
+  },
+  {
+   "name": "Juzám Djinn",
+   "scryfallId": "",
+   "multiverseId": 159132
+  },
+  {
+   "name": "Keldon Warlord",
+   "scryfallId": "",
+   "multiverseId": 159262
+  },
+  {
+   "name": "Khabál Ghoul",
+   "scryfallId": "",
+   "multiverseId": 159764
+  },
+  {
+   "name": "Knights of Thorn",
+   "scryfallId": "",
+   "multiverseId": 159149
+  },
+  {
+   "name": "Lake of the Dead",
+   "scryfallId": "",
+   "multiverseId": 159095
+  },
+  {
+   "name": "Lightning Bolt",
+   "scryfallId": "",
+   "multiverseId": 159263
+  },
+  {
+   "name": "Lim-Dûl's Vault",
+   "scryfallId": "",
+   "multiverseId": 159832
+  },
+  {
+   "name": "Lord of Tresserhorn",
+   "scryfallId": "",
+   "multiverseId": 159096
+  },
+  {
+   "name": "Mana Flare",
+   "scryfallId": "",
+   "multiverseId": 159264
+  },
+  {
+   "name": "Márton Stromgald",
+   "scryfallId": "",
+   "multiverseId": 159237
+  },
+  {
+   "name": "Mesa Pegasus",
+   "scryfallId": "",
+   "multiverseId": 159819
+  },
+  {
+   "name": "Mindstab Thrull",
+   "scryfallId": "",
+   "multiverseId": 159821
+  },
+  {
+   "name": "Mirror Universe",
+   "scryfallId": "",
+   "multiverseId": 159307
+  },
+  {
+   "name": "Mishra's Factory",
+   "scryfallId": "",
+   "multiverseId": 159114
+  },
+  {
+   "name": "Moat",
+   "scryfallId": "",
+   "multiverseId": 159308
+  },
+  {
+   "name": "Mountain",
+   "scryfallId": "",
+   "multiverseId": 159286
+  },
+  {
+   "name": "Mountain Yeti",
+   "scryfallId": "",
+   "multiverseId": 159773
+  },
+  {
+   "name": "Mystic Remora",
+   "scryfallId": "",
+   "multiverseId": 159831
+  },
+  {
+   "name": "Nature's Lore",
+   "scryfallId": "",
+   "multiverseId": 159238
+  },
+  {
+   "name": "Nether Shadow",
+   "scryfallId": "",
+   "multiverseId": 159265
+  },
+  {
+   "name": "Nevinyrral's Disk",
+   "scryfallId": "",
+   "multiverseId": 159266
+  },
+  {
+   "name": "Onulet",
+   "scryfallId": "",
+   "multiverseId": 159116
+  },
+  {
+   "name": "Orcish Mechanics",
+   "scryfallId": "",
+   "multiverseId": 159117
+  },
+  {
+   "name": "Order of Leitbur",
+   "scryfallId": "",
+   "multiverseId": 159188
+  },
+  {
+   "name": "Order of the Ebon Hand",
+   "scryfallId": "",
+   "multiverseId": 159193
+  },
+  {
+   "name": "Oubliette",
+   "scryfallId": "",
+   "multiverseId": 159135
+  },
+  {
+   "name": "Paralyze",
+   "scryfallId": "",
+   "multiverseId": 159267
+  },
+  {
+   "name": "Petra Sphinx",
+   "scryfallId": "",
+   "multiverseId": 159309
+  },
+  {
+   "name": "Phantom Monster",
+   "scryfallId": "",
+   "multiverseId": 159268
+  },
+  {
+   "name": "Phelddagrif",
+   "scryfallId": "",
+   "multiverseId": 159097
+  },
+  {
+   "name": "Phyrexian Boon",
+   "scryfallId": "",
+   "multiverseId": 159741
+  },
+  {
+   "name": "Phyrexian War Beast",
+   "scryfallId": "",
+   "multiverseId": 159098
+  },
+  {
+   "name": "Plains",
+   "scryfallId": "",
+   "multiverseId": 159288
+  },
+  {
+   "name": "Polar Kraken",
+   "scryfallId": "",
+   "multiverseId": 159241
+  },
+  {
+   "name": "Pox",
+   "scryfallId": "",
+   "multiverseId": 159242
+  },
+  {
+   "name": "Preacher",
+   "scryfallId": "",
+   "multiverseId": 159153
+  },
+  {
+   "name": "Primal Order",
+   "scryfallId": "",
+   "multiverseId": 159215
+  },
+  {
+   "name": "Psychic Purge",
+   "scryfallId": "",
+   "multiverseId": 159311
+  },
+  {
+   "name": "Psychic Venom",
+   "scryfallId": "",
+   "multiverseId": 159269
+  },
+  {
+   "name": "Pyroblast",
+   "scryfallId": "",
+   "multiverseId": 159243
+  },
+  {
+   "name": "Rabid Wombat",
+   "scryfallId": "",
+   "multiverseId": 159312
+  },
+  {
+   "name": "Rainbow Vale",
+   "scryfallId": "",
+   "multiverseId": 159734
+  },
+  {
+   "name": "Righteous Avengers",
+   "scryfallId": "",
+   "multiverseId": 159314
+  },
+  {
+   "name": "Ring of Ma'rûf",
+   "scryfallId": "",
+   "multiverseId": 159136
+  },
+  {
+   "name": "River Merfolk",
+   "scryfallId": "",
+   "multiverseId": 159822
+  },
+  {
+   "name": "Roots",
+   "scryfallId": "",
+   "multiverseId": 159218
+  },
+  {
+   "name": "Scryb Sprites",
+   "scryfallId": "",
+   "multiverseId": 159270
+  },
+  {
+   "name": "Sea Sprite",
+   "scryfallId": "",
+   "multiverseId": 159219
+  },
+  {
+   "name": "Seasinger",
+   "scryfallId": "",
+   "multiverseId": 159845
+  },
+  {
+   "name": "Seraph",
+   "scryfallId": "",
+   "multiverseId": 159245
+  },
+  {
+   "name": "Serendib Efreet",
+   "scryfallId": "",
+   "multiverseId": 159137
+  },
+  {
+   "name": "Serpent Generator",
+   "scryfallId": "",
+   "multiverseId": 159826
+  },
+  {
+   "name": "Shambling Strider",
+   "scryfallId": "",
+   "multiverseId": 159246
+  },
+  {
+   "name": "Shield of the Ages",
+   "scryfallId": "",
+   "multiverseId": 159839
+  },
+  {
+   "name": "Shield Sphere",
+   "scryfallId": "",
+   "multiverseId": 159103
+  },
+  {
+   "name": "Singing Tree",
+   "scryfallId": "",
+   "multiverseId": 159765
+  },
+  {
+   "name": "Spectral Bears",
+   "scryfallId": "",
+   "multiverseId": 159224
+  },
+  {
+   "name": "Spinal Villain",
+   "scryfallId": "",
+   "multiverseId": 159315
+  },
+  {
+   "name": "Stone Calendar",
+   "scryfallId": "",
+   "multiverseId": 159154
+  },
+  {
+   "name": "Stone Giant",
+   "scryfallId": "",
+   "multiverseId": 159274
+  },
+  {
+   "name": "Storm Seeker",
+   "scryfallId": "",
+   "multiverseId": 159316
+  },
+  {
+   "name": "Su-Chi",
+   "scryfallId": "",
+   "multiverseId": 159119
+  },
+  {
+   "name": "Sunken City",
+   "scryfallId": "",
+   "multiverseId": 159155
+  },
+  {
+   "name": "Swamp",
+   "scryfallId": "",
+   "multiverseId": 159290
+  },
+  {
+   "name": "Sylvan Library",
+   "scryfallId": "",
+   "multiverseId": 159317
+  },
+  {
+   "name": "Tawnos's Coffin",
+   "scryfallId": "",
+   "multiverseId": 159120
+  },
+  {
+   "name": "Telekinesis",
+   "scryfallId": "",
+   "multiverseId": 159774
+  },
+  {
+   "name": "Thawing Glaciers",
+   "scryfallId": "",
+   "multiverseId": 159106
+  },
+  {
+   "name": "The Fallen",
+   "scryfallId": "",
+   "multiverseId": 159156
+  },
+  {
+   "name": "Thicket Basilisk",
+   "scryfallId": "",
+   "multiverseId": 159275
+  },
+  {
+   "name": "Thorn Thallid",
+   "scryfallId": "",
+   "multiverseId": 159196
+  },
+  {
+   "name": "Thrull Champion",
+   "scryfallId": "",
+   "multiverseId": 159200
+  },
+  {
+   "name": "Thrull Retainer",
+   "scryfallId": "",
+   "multiverseId": 159201
+  },
+  {
+   "name": "Thunder Spirit",
+   "scryfallId": "",
+   "multiverseId": 159318
+  },
+  {
+   "name": "Time Elemental",
+   "scryfallId": "",
+   "multiverseId": 159775
+  },
+  {
+   "name": "Tivadar's Crusade",
+   "scryfallId": "",
+   "multiverseId": 159829
+  },
+  {
+   "name": "Tornado",
+   "scryfallId": "",
+   "multiverseId": 159833
+  },
+  {
+   "name": "Urza's Bauble",
+   "scryfallId": "",
+   "multiverseId": 159247
+  },
+  {
+   "name": "Urza's Chalice",
+   "scryfallId": "",
+   "multiverseId": 159842
+  },
+  {
+   "name": "Varchild's War-Riders",
+   "scryfallId": "",
+   "multiverseId": 159742
+  },
+  {
+   "name": "Vesuvan Doppelganger",
+   "scryfallId": "",
+   "multiverseId": 159820
+  },
+  {
+   "name": "Vodalian Knights",
+   "scryfallId": "",
+   "multiverseId": 159202
+  },
+  {
+   "name": "Walking Wall",
+   "scryfallId": "",
+   "multiverseId": 159248
+  },
+  {
+   "name": "Wanderlust",
+   "scryfallId": "",
+   "multiverseId": 159757
+  },
+  {
+   "name": "Winds of Change",
+   "scryfallId": "",
+   "multiverseId": 159320
+  },
+  {
+   "name": "Winter Blast",
+   "scryfallId": "",
+   "multiverseId": 159827
+  },
+  {
+   "name": "Winter Orb",
+   "scryfallId": "",
+   "multiverseId": 159277
+  },
+  {
+   "name": "Word of Undoing",
+   "scryfallId": "",
+   "multiverseId": 159751
+  },
+  {
+   "name": "Wyluli Wolf",
+   "scryfallId": "",
+   "multiverseId": 159766
+  },
+  {
+   "name": "Yavimaya Ants",
+   "scryfallId": "",
+   "multiverseId": 159109
+  },
+  {
+   "name": "Ydwen Efreet",
+   "scryfallId": "",
+   "multiverseId": 159844
+  },
+  {
+   "name": "Zuran Orb",
+   "scryfallId": "",
+   "multiverseId": 159752
+  }
+ ]
+}

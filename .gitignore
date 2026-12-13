@@ -125,3 +125,12 @@ dist
 
 .DS_Store
 
+/test-results/
+
+/dist/
+/playwright-report/
+/.playwright-mcp/
+/page-*.png
+/page-*.jpeg
+/element-*.png
+/element-*.jpeg

@@ -1,0 +1,685 @@
+{
+ "edition": "Antiquities",
+ "cards": [
+  {
+   "name": "Amulet of Kroog",
+   "scryfallId": "b094f8dd-0184-41a2-9767-e848a6e4eac1",
+   "multiverseId": 992,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/0/b094f8dd-0184-41a2-9767-e848a6e4eac1.jpg?1783948366",
+   "image": "https://cards.scryfall.io/large/front/b/0/b094f8dd-0184-41a2-9767-e848a6e4eac1.jpg?1783948366",
+   "layout": "normal"
+  },
+  {
+   "name": "Argivian Archaeologist",
+   "scryfallId": "ce83a3cb-467d-44f6-a051-4855c8cf52a6",
+   "multiverseId": 1064,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/e/ce83a3cb-467d-44f6-a051-4855c8cf52a6.jpg?1783948373",
+   "image": "https://cards.scryfall.io/large/front/c/e/ce83a3cb-467d-44f6-a051-4855c8cf52a6.jpg?1783948373",
+   "layout": "normal"
+  },
+  {
+   "name": "Argivian Blacksmith",
+   "scryfallId": "5f604338-5ee4-4c47-ad5a-5c805c96c8de",
+   "multiverseId": 1065,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/f/5f604338-5ee4-4c47-ad5a-5c805c96c8de.jpg?1783948373",
+   "image": "https://cards.scryfall.io/large/front/5/f/5f604338-5ee4-4c47-ad5a-5c805c96c8de.jpg?1783948373",
+   "layout": "normal"
+  },
+  {
+   "name": "Argothian Pixies",
+   "scryfallId": "5712e87a-2381-4f5b-a853-6973841f9bf1",
+   "multiverseId": 1050,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/7/5712e87a-2381-4f5b-a853-6973841f9bf1.jpg?1783948367",
+   "image": "https://cards.scryfall.io/large/front/5/7/5712e87a-2381-4f5b-a853-6973841f9bf1.jpg?1783948367",
+   "layout": "normal"
+  },
+  {
+   "name": "Argothian Treefolk",
+   "scryfallId": "8db8882e-4db6-4e3c-9e9e-8c71d557a071",
+   "multiverseId": 1051,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/8/d/8db8882e-4db6-4e3c-9e9e-8c71d557a071.jpg?1783948366",
+   "image": "https://cards.scryfall.io/large/front/8/d/8db8882e-4db6-4e3c-9e9e-8c71d557a071.jpg?1783948366",
+   "layout": "normal"
+  },
+  {
+   "name": "Armageddon Clock",
+   "scryfallId": "44a31889-6a8d-450c-a73d-381a7ff28bf9",
+   "multiverseId": 993,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/4/4/44a31889-6a8d-450c-a73d-381a7ff28bf9.jpg?1783948366",
+   "image": "https://cards.scryfall.io/large/front/4/4/44a31889-6a8d-450c-a73d-381a7ff28bf9.jpg?1783948366",
+   "layout": "normal"
+  },
+  {
+   "name": "Artifact Blast",
+   "scryfallId": "1506d99d-7b2e-4101-84a5-c950dadb263a",
+   "multiverseId": 1057,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/5/1506d99d-7b2e-4101-84a5-c950dadb263a.jpg?1783948369",
+   "image": "https://cards.scryfall.io/large/front/1/5/1506d99d-7b2e-4101-84a5-c950dadb263a.jpg?1783948369",
+   "layout": "normal"
+  },
+  {
+   "name": "Artifact Possession",
+   "scryfallId": "587d6ac8-fad8-49e0-862e-636e06628ff9",
+   "multiverseId": 1036,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/8/587d6ac8-fad8-49e0-862e-636e06628ff9.jpg?1783948371",
+   "image": "https://cards.scryfall.io/large/front/5/8/587d6ac8-fad8-49e0-862e-636e06628ff9.jpg?1783948371",
+   "layout": "normal"
+  },
+  {
+   "name": "Artifact Ward",
+   "scryfallId": "b3a5101a-ec66-4658-950c-9ad49c29b836",
+   "multiverseId": 1066,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/3/b3a5101a-ec66-4658-950c-9ad49c29b836.jpg?1783948373",
+   "image": "https://cards.scryfall.io/large/front/b/3/b3a5101a-ec66-4658-950c-9ad49c29b836.jpg?1783948373",
+   "layout": "normal"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "scryfallId": "cdcccb0f-ce96-453b-9e82-41d87f52e58b",
+   "multiverseId": 994,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/d/cdcccb0f-ce96-453b-9e82-41d87f52e58b.jpg?1783948365",
+   "image": "https://cards.scryfall.io/large/front/c/d/cdcccb0f-ce96-453b-9e82-41d87f52e58b.jpg?1783948365",
+   "layout": "normal"
+  },
+  {
+   "name": "Ashnod's Battle Gear",
+   "scryfallId": "aeeec853-dd3f-4ac3-8b20-c07fada8888f",
+   "multiverseId": 995,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/e/aeeec853-dd3f-4ac3-8b20-c07fada8888f.jpg?1783948366",
+   "image": "https://cards.scryfall.io/large/front/a/e/aeeec853-dd3f-4ac3-8b20-c07fada8888f.jpg?1783948366",
+   "layout": "normal"
+  },
+  {
+   "name": "Ashnod's Transmogrant",
+   "scryfallId": "2aa5b289-36ba-49b1-a5ac-f23bf71f8241",
+   "multiverseId": 996,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/a/2aa5b289-36ba-49b1-a5ac-f23bf71f8241.jpg?1783948365",
+   "image": "https://cards.scryfall.io/large/front/2/a/2aa5b289-36ba-49b1-a5ac-f23bf71f8241.jpg?1783948365",
+   "layout": "normal"
+  },
+  {
+   "name": "Atog",
+   "scryfallId": "2249fc40-4412-48fd-800a-7ea3678aee3f",
+   "multiverseId": 1058,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/2/2249fc40-4412-48fd-800a-7ea3678aee3f.jpg?1783948369",
+   "image": "https://cards.scryfall.io/large/front/2/2/2249fc40-4412-48fd-800a-7ea3678aee3f.jpg?1783948369",
+   "layout": "normal"
+  },
+  {
+   "name": "Battering Ram",
+   "scryfallId": "f7a69e35-d209-41c0-aa3c-c78414617075",
+   "multiverseId": 997,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/f/7/f7a69e35-d209-41c0-aa3c-c78414617075.jpg?1783948365",
+   "image": "https://cards.scryfall.io/large/front/f/7/f7a69e35-d209-41c0-aa3c-c78414617075.jpg?1783948365",
+   "layout": "normal"
+  },
+  {
+   "name": "Bronze Tablet",
+   "scryfallId": "6fb10552-dd47-4f8a-ac7c-8c2b61e56736",
+   "multiverseId": 998,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/f/6fb10552-dd47-4f8a-ac7c-8c2b61e56736.jpg?1783948364",
+   "image": "https://cards.scryfall.io/large/front/6/f/6fb10552-dd47-4f8a-ac7c-8c2b61e56736.jpg?1783948364",
+   "layout": "normal"
+  },
+  {
+   "name": "Candelabra of Tawnos",
+   "scryfallId": "35a335bf-7358-460f-b7c9-1e8bc4300f64",
+   "multiverseId": 999,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/3/5/35a335bf-7358-460f-b7c9-1e8bc4300f64.jpg?1783948364",
+   "image": "https://cards.scryfall.io/large/front/3/5/35a335bf-7358-460f-b7c9-1e8bc4300f64.jpg?1783948364",
+   "layout": "normal"
+  },
+  {
+   "name": "Circle of Protection: Artifacts",
+   "scryfallId": "22ebd5a3-fef8-4097-b038-89a6cb38227d",
+   "multiverseId": 1067,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/2/22ebd5a3-fef8-4097-b038-89a6cb38227d.jpg?1783948373",
+   "image": "https://cards.scryfall.io/large/front/2/2/22ebd5a3-fef8-4097-b038-89a6cb38227d.jpg?1783948373",
+   "layout": "normal"
+  },
+  {
+   "name": "Citanul Druid",
+   "scryfallId": "f8a130dc-3b1f-4fae-8459-b26bb5647fec",
+   "multiverseId": 1052,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/f/8/f8a130dc-3b1f-4fae-8459-b26bb5647fec.jpg?1783948366",
+   "image": "https://cards.scryfall.io/large/front/f/8/f8a130dc-3b1f-4fae-8459-b26bb5647fec.jpg?1783948366",
+   "layout": "normal"
+  },
+  {
+   "name": "Clay Statue",
+   "scryfallId": "64975352-8d35-4d02-94ac-fa0c6ee12409",
+   "multiverseId": 1000,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/4/64975352-8d35-4d02-94ac-fa0c6ee12409.jpg?1783948364",
+   "image": "https://cards.scryfall.io/large/front/6/4/64975352-8d35-4d02-94ac-fa0c6ee12409.jpg?1783948364",
+   "layout": "normal"
+  },
+  {
+   "name": "Clockwork Avian",
+   "scryfallId": "1dea8c2f-4aea-478d-aee7-cba1f74edd6c",
+   "multiverseId": 1001,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/d/1dea8c2f-4aea-478d-aee7-cba1f74edd6c.jpg?1783948363",
+   "image": "https://cards.scryfall.io/large/front/1/d/1dea8c2f-4aea-478d-aee7-cba1f74edd6c.jpg?1783948363",
+   "layout": "normal"
+  },
+  {
+   "name": "Colossus of Sardia",
+   "scryfallId": "067c44e9-1b23-42fd-9acb-daafb62c32a2",
+   "multiverseId": 1002,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/0/6/067c44e9-1b23-42fd-9acb-daafb62c32a2.jpg?1783948363",
+   "image": "https://cards.scryfall.io/large/front/0/6/067c44e9-1b23-42fd-9acb-daafb62c32a2.jpg?1783948363",
+   "layout": "normal"
+  },
+  {
+   "name": "Coral Helm",
+   "scryfallId": "6c6df9db-0a46-40a5-ae9d-59f47dae9056",
+   "multiverseId": 1003,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/c/6c6df9db-0a46-40a5-ae9d-59f47dae9056.jpg?1783948363",
+   "image": "https://cards.scryfall.io/large/front/6/c/6c6df9db-0a46-40a5-ae9d-59f47dae9056.jpg?1783948363",
+   "layout": "normal"
+  },
+  {
+   "name": "Crumble",
+   "scryfallId": "d2101f86-8d3c-4ba8-ac42-bd3df0644280",
+   "multiverseId": 1053,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/2/d2101f86-8d3c-4ba8-ac42-bd3df0644280.jpg?1783948366",
+   "image": "https://cards.scryfall.io/large/front/d/2/d2101f86-8d3c-4ba8-ac42-bd3df0644280.jpg?1783948366",
+   "layout": "normal"
+  },
+  {
+   "name": "Cursed Rack",
+   "scryfallId": "720d871d-1e7b-482e-bd1e-8ec79519fb86",
+   "multiverseId": 1004,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/7/2/720d871d-1e7b-482e-bd1e-8ec79519fb86.jpg?1783948362",
+   "image": "https://cards.scryfall.io/large/front/7/2/720d871d-1e7b-482e-bd1e-8ec79519fb86.jpg?1783948362",
+   "layout": "normal"
+  },
+  {
+   "name": "Damping Field",
+   "scryfallId": "12ab9836-bc90-4d92-a86d-b8e1b7671aa7",
+   "multiverseId": 1068,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/2/12ab9836-bc90-4d92-a86d-b8e1b7671aa7.jpg?1783948373",
+   "image": "https://cards.scryfall.io/large/front/1/2/12ab9836-bc90-4d92-a86d-b8e1b7671aa7.jpg?1783948373",
+   "layout": "normal"
+  },
+  {
+   "name": "Detonate",
+   "scryfallId": "ffd7eb90-ae95-49df-898a-9510187bce1c",
+   "multiverseId": 1059,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/f/f/ffd7eb90-ae95-49df-898a-9510187bce1c.jpg?1783948369",
+   "image": "https://cards.scryfall.io/large/front/f/f/ffd7eb90-ae95-49df-898a-9510187bce1c.jpg?1783948369",
+   "layout": "normal"
+  },
+  {
+   "name": "Drafna's Restoration",
+   "scryfallId": "4be2aa3b-207b-4d21-abfb-6788520c7676",
+   "multiverseId": 1037,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/4/b/4be2aa3b-207b-4d21-abfb-6788520c7676.jpg?1783948373",
+   "image": "https://cards.scryfall.io/large/front/4/b/4be2aa3b-207b-4d21-abfb-6788520c7676.jpg?1783948373",
+   "layout": "normal"
+  },
+  {
+   "name": "Dragon Engine",
+   "scryfallId": "07793a71-1106-4303-b620-e403bd378020",
+   "multiverseId": 1005,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/0/7/07793a71-1106-4303-b620-e403bd378020.jpg?1783948362",
+   "image": "https://cards.scryfall.io/large/front/0/7/07793a71-1106-4303-b620-e403bd378020.jpg?1783948362",
+   "layout": "normal"
+  },
+  {
+   "name": "Dwarven Weaponsmith",
+   "scryfallId": "0848d94a-2704-460f-986b-b192dd6d26b7",
+   "multiverseId": 1060,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/0/8/0848d94a-2704-460f-986b-b192dd6d26b7.jpg?1783948368",
+   "image": "https://cards.scryfall.io/large/front/0/8/0848d94a-2704-460f-986b-b192dd6d26b7.jpg?1783948368",
+   "layout": "normal"
+  },
+  {
+   "name": "Energy Flux",
+   "scryfallId": "bd1f624b-e8f2-462f-838a-7cb9e8fda988",
+   "multiverseId": 1038,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/d/bd1f624b-e8f2-462f-838a-7cb9e8fda988.jpg?1783948374",
+   "image": "https://cards.scryfall.io/large/front/b/d/bd1f624b-e8f2-462f-838a-7cb9e8fda988.jpg?1783948374",
+   "layout": "normal"
+  },
+  {
+   "name": "Feldon's Cane",
+   "scryfallId": "bb6af436-bcfd-4d47-a1aa-e84b587a725a",
+   "multiverseId": 1006,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/b/bb6af436-bcfd-4d47-a1aa-e84b587a725a.jpg?1783948362",
+   "image": "https://cards.scryfall.io/large/front/b/b/bb6af436-bcfd-4d47-a1aa-e84b587a725a.jpg?1783948362",
+   "layout": "normal"
+  },
+  {
+   "name": "Gaea's Avenger",
+   "scryfallId": "39d763bd-b0a9-46ba-bcd2-9304063446f2",
+   "multiverseId": 1054,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/3/9/39d763bd-b0a9-46ba-bcd2-9304063446f2.jpg?1783948366",
+   "image": "https://cards.scryfall.io/large/front/3/9/39d763bd-b0a9-46ba-bcd2-9304063446f2.jpg?1783948366",
+   "layout": "normal"
+  },
+  {
+   "name": "Gate to Phyrexia",
+   "scryfallId": "1f372950-6693-4838-80ef-8fd9aa3e0349",
+   "multiverseId": 1039,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/f/1f372950-6693-4838-80ef-8fd9aa3e0349.jpg?1783948370",
+   "image": "https://cards.scryfall.io/large/front/1/f/1f372950-6693-4838-80ef-8fd9aa3e0349.jpg?1783948370",
+   "layout": "normal"
+  },
+  {
+   "name": "Goblin Artisans",
+   "scryfallId": "6669d96e-9a7b-4427-a477-f4e76831f593",
+   "multiverseId": 1061,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/6/6669d96e-9a7b-4427-a477-f4e76831f593.jpg?1783948368",
+   "image": "https://cards.scryfall.io/large/front/6/6/6669d96e-9a7b-4427-a477-f4e76831f593.jpg?1783948368",
+   "layout": "normal"
+  },
+  {
+   "name": "Golgothian Sylex",
+   "scryfallId": "856be1dd-a20b-49c2-be9d-7db76c7efd8b",
+   "multiverseId": 1007,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/8/5/856be1dd-a20b-49c2-be9d-7db76c7efd8b.jpg?1783948362",
+   "image": "https://cards.scryfall.io/large/front/8/5/856be1dd-a20b-49c2-be9d-7db76c7efd8b.jpg?1783948362",
+   "layout": "normal"
+  },
+  {
+   "name": "Grapeshot Catapult",
+   "scryfallId": "4c7a7348-c82e-453c-975c-e5365e152a3a",
+   "multiverseId": 1008,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/4/c/4c7a7348-c82e-453c-975c-e5365e152a3a.jpg?1783948362",
+   "image": "https://cards.scryfall.io/large/front/4/c/4c7a7348-c82e-453c-975c-e5365e152a3a.jpg?1783948362",
+   "layout": "normal"
+  },
+  {
+   "name": "Haunting Wind",
+   "scryfallId": "a2f6ef2f-a3a2-4e1f-b7eb-59abc8414114",
+   "multiverseId": 1040,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/2/a2f6ef2f-a3a2-4e1f-b7eb-59abc8414114.jpg?1783948370",
+   "image": "https://cards.scryfall.io/large/front/a/2/a2f6ef2f-a3a2-4e1f-b7eb-59abc8414114.jpg?1783948370",
+   "layout": "normal"
+  },
+  {
+   "name": "Hurkyl's Recall",
+   "scryfallId": "f32373dd-06d8-45d1-8777-3b1411bcb30a",
+   "multiverseId": 1041,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/f/3/f32373dd-06d8-45d1-8777-3b1411bcb30a.jpg?1783948372",
+   "image": "https://cards.scryfall.io/large/front/f/3/f32373dd-06d8-45d1-8777-3b1411bcb30a.jpg?1783948372",
+   "layout": "normal"
+  },
+  {
+   "name": "Ivory Tower",
+   "scryfallId": "a5f23039-45ca-4c15-af50-bfd40ea26453",
+   "multiverseId": 1009,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/5/a5f23039-45ca-4c15-af50-bfd40ea26453.jpg?1783948362",
+   "image": "https://cards.scryfall.io/large/front/a/5/a5f23039-45ca-4c15-af50-bfd40ea26453.jpg?1783948362",
+   "layout": "normal"
+  },
+  {
+   "name": "Jalum Tome",
+   "scryfallId": "5a5b7c5a-ee63-4a1b-9a0f-fb0a309168df",
+   "multiverseId": 1010,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/a/5a5b7c5a-ee63-4a1b-9a0f-fb0a309168df.jpg?1783948361",
+   "image": "https://cards.scryfall.io/large/front/5/a/5a5b7c5a-ee63-4a1b-9a0f-fb0a309168df.jpg?1783948361",
+   "layout": "normal"
+  },
+  {
+   "name": "Martyrs of Korlis",
+   "scryfallId": "bde037b9-4947-4ff7-8ea4-e9f1a7e4ab88",
+   "multiverseId": 1069,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/d/bde037b9-4947-4ff7-8ea4-e9f1a7e4ab88.jpg?1783948373",
+   "image": "https://cards.scryfall.io/large/front/b/d/bde037b9-4947-4ff7-8ea4-e9f1a7e4ab88.jpg?1783948373",
+   "layout": "normal"
+  },
+  {
+   "name": "Mightstone",
+   "scryfallId": "b28ba599-5299-4831-a118-1712ada10ef6",
+   "multiverseId": 1011,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/2/b28ba599-5299-4831-a118-1712ada10ef6.jpg?1783948362",
+   "image": "https://cards.scryfall.io/large/front/b/2/b28ba599-5299-4831-a118-1712ada10ef6.jpg?1783948362",
+   "layout": "normal"
+  },
+  {
+   "name": "Millstone",
+   "scryfallId": "107646bc-2181-49f4-8821-1eaa46291855",
+   "multiverseId": 1012,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/0/107646bc-2181-49f4-8821-1eaa46291855.jpg?1783948361",
+   "image": "https://cards.scryfall.io/large/front/1/0/107646bc-2181-49f4-8821-1eaa46291855.jpg?1783948361",
+   "layout": "normal"
+  },
+  {
+   "name": "Mishra's Factory",
+   "scryfallId": "a696c5b6-f216-454d-8029-74e84bbd1428",
+   "multiverseId": 1072,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/6/a696c5b6-f216-454d-8029-74e84bbd1428.jpg?1783948355",
+   "image": "https://cards.scryfall.io/large/front/a/6/a696c5b6-f216-454d-8029-74e84bbd1428.jpg?1783948355",
+   "layout": "normal"
+  },
+  {
+   "name": "Mishra's War Machine",
+   "scryfallId": "8f6b4652-a1d4-418f-a89b-6a977a920a9e",
+   "multiverseId": 1013,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/8/f/8f6b4652-a1d4-418f-a89b-6a977a920a9e.jpg?1783948361",
+   "image": "https://cards.scryfall.io/large/front/8/f/8f6b4652-a1d4-418f-a89b-6a977a920a9e.jpg?1783948361",
+   "layout": "normal"
+  },
+  {
+   "name": "Mishra's Workshop",
+   "scryfallId": "135de5c7-6ac9-4b68-8f1a-97f120a4b125",
+   "multiverseId": 1075,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/3/135de5c7-6ac9-4b68-8f1a-97f120a4b125.jpg?1783948355",
+   "image": "https://cards.scryfall.io/large/front/1/3/135de5c7-6ac9-4b68-8f1a-97f120a4b125.jpg?1783948355",
+   "layout": "normal"
+  },
+  {
+   "name": "Obelisk of Undoing",
+   "scryfallId": "1ba61ccd-4429-4f7c-b9f3-30867878d88e",
+   "multiverseId": 1014,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/b/1ba61ccd-4429-4f7c-b9f3-30867878d88e.jpg?1783948361",
+   "image": "https://cards.scryfall.io/large/front/1/b/1ba61ccd-4429-4f7c-b9f3-30867878d88e.jpg?1783948361",
+   "layout": "normal"
+  },
+  {
+   "name": "Onulet",
+   "scryfallId": "d77fe8e2-8438-473e-ace5-01baddd2c4ed",
+   "multiverseId": 1015,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/7/d77fe8e2-8438-473e-ace5-01baddd2c4ed.jpg?1783948361",
+   "image": "https://cards.scryfall.io/large/front/d/7/d77fe8e2-8438-473e-ace5-01baddd2c4ed.jpg?1783948361",
+   "layout": "normal"
+  },
+  {
+   "name": "Orcish Mechanics",
+   "scryfallId": "5e34fc6b-5f00-4a22-9ee2-afc1caf99961",
+   "multiverseId": 1062,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/e/5e34fc6b-5f00-4a22-9ee2-afc1caf99961.jpg?1783948368",
+   "image": "https://cards.scryfall.io/large/front/5/e/5e34fc6b-5f00-4a22-9ee2-afc1caf99961.jpg?1783948368",
+   "layout": "normal"
+  },
+  {
+   "name": "Ornithopter",
+   "scryfallId": "59cc9bdb-7cf2-4795-bac7-ffff605c9eb0",
+   "multiverseId": 1016,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/9/59cc9bdb-7cf2-4795-bac7-ffff605c9eb0.jpg?1783948360",
+   "image": "https://cards.scryfall.io/large/front/5/9/59cc9bdb-7cf2-4795-bac7-ffff605c9eb0.jpg?1783948360",
+   "layout": "normal"
+  },
+  {
+   "name": "Phyrexian Gremlins",
+   "scryfallId": "21a985a9-5612-4844-982e-fd1aa6249770",
+   "multiverseId": 1042,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/1/21a985a9-5612-4844-982e-fd1aa6249770.jpg?1783948370",
+   "image": "https://cards.scryfall.io/large/front/2/1/21a985a9-5612-4844-982e-fd1aa6249770.jpg?1783948370",
+   "layout": "normal"
+  },
+  {
+   "name": "Power Artifact",
+   "scryfallId": "e48bc89e-6da5-43da-b4e0-60d5f850199c",
+   "multiverseId": 1043,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/4/e48bc89e-6da5-43da-b4e0-60d5f850199c.jpg?1783948372",
+   "image": "https://cards.scryfall.io/large/front/e/4/e48bc89e-6da5-43da-b4e0-60d5f850199c.jpg?1783948372",
+   "layout": "normal"
+  },
+  {
+   "name": "Powerleech",
+   "scryfallId": "ae1d7b09-3a1f-410f-b330-04ae768b0455",
+   "multiverseId": 1055,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/e/ae1d7b09-3a1f-410f-b330-04ae768b0455.jpg?1783948366",
+   "image": "https://cards.scryfall.io/large/front/a/e/ae1d7b09-3a1f-410f-b330-04ae768b0455.jpg?1783948366",
+   "layout": "normal"
+  },
+  {
+   "name": "Priest of Yawgmoth",
+   "scryfallId": "c9fd4054-42fc-4f95-a6f7-369a5da43dd5",
+   "multiverseId": 1044,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/9/c9fd4054-42fc-4f95-a6f7-369a5da43dd5.jpg?1783948369",
+   "image": "https://cards.scryfall.io/large/front/c/9/c9fd4054-42fc-4f95-a6f7-369a5da43dd5.jpg?1783948369",
+   "layout": "normal"
+  },
+  {
+   "name": "Primal Clay",
+   "scryfallId": "ab9d0e3f-cf7c-41f8-bcd7-bb08ea8cc2f8",
+   "multiverseId": 1017,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/b/ab9d0e3f-cf7c-41f8-bcd7-bb08ea8cc2f8.jpg?1783948360",
+   "image": "https://cards.scryfall.io/large/front/a/b/ab9d0e3f-cf7c-41f8-bcd7-bb08ea8cc2f8.jpg?1783948360",
+   "layout": "normal"
+  },
+  {
+   "name": "Rakalite",
+   "scryfallId": "0fd7c711-3ff4-4691-914f-242e6737066c",
+   "multiverseId": 1018,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/0/f/0fd7c711-3ff4-4691-914f-242e6737066c.jpg?1783948359",
+   "image": "https://cards.scryfall.io/large/front/0/f/0fd7c711-3ff4-4691-914f-242e6737066c.jpg?1783948359",
+   "layout": "normal"
+  },
+  {
+   "name": "Reconstruction",
+   "scryfallId": "1aa2d27b-cc25-4baa-86f4-4db45b30e2a4",
+   "multiverseId": 1045,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/a/1aa2d27b-cc25-4baa-86f4-4db45b30e2a4.jpg?1783948371",
+   "image": "https://cards.scryfall.io/large/front/1/a/1aa2d27b-cc25-4baa-86f4-4db45b30e2a4.jpg?1783948371",
+   "layout": "normal"
+  },
+  {
+   "name": "Reverse Polarity",
+   "scryfallId": "da7ed8ba-3886-4779-a9b3-6892a7ed3527",
+   "multiverseId": 1070,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/a/da7ed8ba-3886-4779-a9b3-6892a7ed3527.jpg?1783948373",
+   "image": "https://cards.scryfall.io/large/front/d/a/da7ed8ba-3886-4779-a9b3-6892a7ed3527.jpg?1783948373",
+   "layout": "normal"
+  },
+  {
+   "name": "Rocket Launcher",
+   "scryfallId": "d5bb2093-78a8-4a6c-abe7-9a5afc181ec5",
+   "multiverseId": 1019,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/5/d5bb2093-78a8-4a6c-abe7-9a5afc181ec5.jpg?1783948359",
+   "image": "https://cards.scryfall.io/large/front/d/5/d5bb2093-78a8-4a6c-abe7-9a5afc181ec5.jpg?1783948359",
+   "layout": "normal"
+  },
+  {
+   "name": "Sage of Lat-Nam",
+   "scryfallId": "b4ff60ce-073c-46b8-807c-8b40467b960c",
+   "multiverseId": 1046,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/4/b4ff60ce-073c-46b8-807c-8b40467b960c.jpg?1783948370",
+   "image": "https://cards.scryfall.io/large/front/b/4/b4ff60ce-073c-46b8-807c-8b40467b960c.jpg?1783948370",
+   "layout": "normal"
+  },
+  {
+   "name": "Shapeshifter",
+   "scryfallId": "cc278af4-b60d-41b7-b9d7-36c8aefca1a7",
+   "multiverseId": 1020,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/c/cc278af4-b60d-41b7-b9d7-36c8aefca1a7.jpg?1783948358",
+   "image": "https://cards.scryfall.io/large/front/c/c/cc278af4-b60d-41b7-b9d7-36c8aefca1a7.jpg?1783948358",
+   "layout": "normal"
+  },
+  {
+   "name": "Shatterstorm",
+   "scryfallId": "0987461a-45c0-4956-8627-cd27a7e038d0",
+   "multiverseId": 1063,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/0/9/0987461a-45c0-4956-8627-cd27a7e038d0.jpg?1783948367",
+   "image": "https://cards.scryfall.io/large/front/0/9/0987461a-45c0-4956-8627-cd27a7e038d0.jpg?1783948367",
+   "layout": "normal"
+  },
+  {
+   "name": "Staff of Zegon",
+   "scryfallId": "a6bf858d-bba9-4a16-9045-55384b1de633",
+   "multiverseId": 1021,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/6/a6bf858d-bba9-4a16-9045-55384b1de633.jpg?1783948358",
+   "image": "https://cards.scryfall.io/large/front/a/6/a6bf858d-bba9-4a16-9045-55384b1de633.jpg?1783948358",
+   "layout": "normal"
+  },
+  {
+   "name": "Strip Mine",
+   "scryfallId": "e7880157-7f27-4f1b-9cdc-ab36a6252376",
+   "multiverseId": 1076,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/7/e7880157-7f27-4f1b-9cdc-ab36a6252376.jpg?1783948354",
+   "image": "https://cards.scryfall.io/large/front/e/7/e7880157-7f27-4f1b-9cdc-ab36a6252376.jpg?1783948354",
+   "layout": "normal"
+  },
+  {
+   "name": "Su-Chi",
+   "scryfallId": "a64d4f93-0c04-4078-aec0-7e9de92f260f",
+   "multiverseId": 1022,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/6/a64d4f93-0c04-4078-aec0-7e9de92f260f.jpg?1783948359",
+   "image": "https://cards.scryfall.io/large/front/a/6/a64d4f93-0c04-4078-aec0-7e9de92f260f.jpg?1783948359",
+   "layout": "normal"
+  },
+  {
+   "name": "Tablet of Epityr",
+   "scryfallId": "6d7a2718-301f-4191-b348-0c44c7c07d43",
+   "multiverseId": 1023,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/d/6d7a2718-301f-4191-b348-0c44c7c07d43.jpg?1783948358",
+   "image": "https://cards.scryfall.io/large/front/6/d/6d7a2718-301f-4191-b348-0c44c7c07d43.jpg?1783948358",
+   "layout": "normal"
+  },
+  {
+   "name": "Tawnos's Coffin",
+   "scryfallId": "c27bc1de-8246-4dc8-af51-ec21def9e226",
+   "multiverseId": 1024,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/2/c27bc1de-8246-4dc8-af51-ec21def9e226.jpg?1783948358",
+   "image": "https://cards.scryfall.io/large/front/c/2/c27bc1de-8246-4dc8-af51-ec21def9e226.jpg?1783948358",
+   "layout": "normal"
+  },
+  {
+   "name": "Tawnos's Wand",
+   "scryfallId": "978f09dd-121a-4da5-ba16-5c03fbdce084",
+   "multiverseId": 1025,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/9/7/978f09dd-121a-4da5-ba16-5c03fbdce084.jpg?1783948358",
+   "image": "https://cards.scryfall.io/large/front/9/7/978f09dd-121a-4da5-ba16-5c03fbdce084.jpg?1783948358",
+   "layout": "normal"
+  },
+  {
+   "name": "Tawnos's Weaponry",
+   "scryfallId": "3035cead-a501-4204-9154-5fd648577d32",
+   "multiverseId": 1026,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/3/0/3035cead-a501-4204-9154-5fd648577d32.jpg?1783948358",
+   "image": "https://cards.scryfall.io/large/front/3/0/3035cead-a501-4204-9154-5fd648577d32.jpg?1783948358",
+   "layout": "normal"
+  },
+  {
+   "name": "Tetravus",
+   "scryfallId": "23eb19f9-2e8f-4bf0-9bf8-868e6da70e2d",
+   "multiverseId": 1027,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/3/23eb19f9-2e8f-4bf0-9bf8-868e6da70e2d.jpg?1783948357",
+   "image": "https://cards.scryfall.io/large/front/2/3/23eb19f9-2e8f-4bf0-9bf8-868e6da70e2d.jpg?1783948357",
+   "layout": "normal"
+  },
+  {
+   "name": "The Rack",
+   "scryfallId": "ec0686ba-1277-4412-a397-7a6227808311",
+   "multiverseId": 1028,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/c/ec0686ba-1277-4412-a397-7a6227808311.jpg?1783948357",
+   "image": "https://cards.scryfall.io/large/front/e/c/ec0686ba-1277-4412-a397-7a6227808311.jpg?1783948357",
+   "layout": "normal"
+  },
+  {
+   "name": "Titania's Song",
+   "scryfallId": "583a53af-2e2a-4f3f-8eab-bd874c6ed80a",
+   "multiverseId": 1056,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/8/583a53af-2e2a-4f3f-8eab-bd874c6ed80a.jpg?1783948366",
+   "image": "https://cards.scryfall.io/large/front/5/8/583a53af-2e2a-4f3f-8eab-bd874c6ed80a.jpg?1783948366",
+   "layout": "normal"
+  },
+  {
+   "name": "Transmute Artifact",
+   "scryfallId": "6eab6765-eba3-4844-81ca-ae37a6e903df",
+   "multiverseId": 1047,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/e/6eab6765-eba3-4844-81ca-ae37a6e903df.jpg?1783948370",
+   "image": "https://cards.scryfall.io/large/front/6/e/6eab6765-eba3-4844-81ca-ae37a6e903df.jpg?1783948370",
+   "layout": "normal"
+  },
+  {
+   "name": "Triskelion",
+   "scryfallId": "a79c99e1-722a-44b6-8fa3-2be3f0c193d8",
+   "multiverseId": 1029,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/7/a79c99e1-722a-44b6-8fa3-2be3f0c193d8.jpg?1783948356",
+   "image": "https://cards.scryfall.io/large/front/a/7/a79c99e1-722a-44b6-8fa3-2be3f0c193d8.jpg?1783948356",
+   "layout": "normal"
+  },
+  {
+   "name": "Urza's Avenger",
+   "scryfallId": "448e1811-fb16-4390-ac22-b7066a4a019c",
+   "multiverseId": 1030,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/4/4/448e1811-fb16-4390-ac22-b7066a4a019c.jpg?1783948358",
+   "image": "https://cards.scryfall.io/large/front/4/4/448e1811-fb16-4390-ac22-b7066a4a019c.jpg?1783948358",
+   "layout": "normal"
+  },
+  {
+   "name": "Urza's Chalice",
+   "scryfallId": "f3728537-86d3-42be-9046-90bba1bfafc1",
+   "multiverseId": 1031,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/f/3/f3728537-86d3-42be-9046-90bba1bfafc1.jpg?1783948357",
+   "image": "https://cards.scryfall.io/large/front/f/3/f3728537-86d3-42be-9046-90bba1bfafc1.jpg?1783948357",
+   "layout": "normal"
+  },
+  {
+   "name": "Urza's Mine",
+   "scryfallId": "ddf85792-470b-4b42-99ac-9cb43a575523",
+   "multiverseId": 1081,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/d/ddf85792-470b-4b42-99ac-9cb43a575523.jpg?1783948353",
+   "image": "https://cards.scryfall.io/large/front/d/d/ddf85792-470b-4b42-99ac-9cb43a575523.jpg?1783948353",
+   "layout": "normal"
+  },
+  {
+   "name": "Urza's Miter",
+   "scryfallId": "438f0c61-a61d-4a9e-b21f-4e86420c7913",
+   "multiverseId": 1032,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/4/3/438f0c61-a61d-4a9e-b21f-4e86420c7913.jpg?1783948356",
+   "image": "https://cards.scryfall.io/large/front/4/3/438f0c61-a61d-4a9e-b21f-4e86420c7913.jpg?1783948356",
+   "layout": "normal"
+  },
+  {
+   "name": "Urza's Power Plant",
+   "scryfallId": "94896e0b-859c-47e4-bf27-35ed37b841e0",
+   "multiverseId": 1087,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/9/4/94896e0b-859c-47e4-bf27-35ed37b841e0.jpg?1783948352",
+   "image": "https://cards.scryfall.io/large/front/9/4/94896e0b-859c-47e4-bf27-35ed37b841e0.jpg?1783948352",
+   "layout": "normal"
+  },
+  {
+   "name": "Urza's Tower",
+   "scryfallId": "8ed85655-fc59-4a57-bcf9-75e1899dff78",
+   "multiverseId": 1090,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/8/e/8ed85655-fc59-4a57-bcf9-75e1899dff78.jpg?1783948351",
+   "image": "https://cards.scryfall.io/large/front/8/e/8ed85655-fc59-4a57-bcf9-75e1899dff78.jpg?1783948351",
+   "layout": "normal"
+  },
+  {
+   "name": "Wall of Spears",
+   "scryfallId": "b1dda179-c49a-4995-ba5a-db93ac43dbe7",
+   "multiverseId": 1033,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/1/b1dda179-c49a-4995-ba5a-db93ac43dbe7.jpg?1783948355",
+   "image": "https://cards.scryfall.io/large/front/b/1/b1dda179-c49a-4995-ba5a-db93ac43dbe7.jpg?1783948355",
+   "layout": "normal"
+  },
+  {
+   "name": "Weakstone",
+   "scryfallId": "46adf48f-99d2-440e-9129-794584c1ea21",
+   "multiverseId": 1034,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/4/6/46adf48f-99d2-440e-9129-794584c1ea21.jpg?1783948355",
+   "image": "https://cards.scryfall.io/large/front/4/6/46adf48f-99d2-440e-9129-794584c1ea21.jpg?1783948355",
+   "layout": "normal"
+  },
+  {
+   "name": "Xenic Poltergeist",
+   "scryfallId": "5149ffff-d38f-458e-bcfa-a4b6b332a0b4",
+   "multiverseId": 1048,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/1/5149ffff-d38f-458e-bcfa-a4b6b332a0b4.jpg?1783948370",
+   "image": "https://cards.scryfall.io/large/front/5/1/5149ffff-d38f-458e-bcfa-a4b6b332a0b4.jpg?1783948370",
+   "layout": "normal"
+  },
+  {
+   "name": "Yawgmoth Demon",
+   "scryfallId": "04bbd231-0d5f-4cbf-92a7-10d2c5c4b82c",
+   "multiverseId": 1049,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/0/4/04bbd231-0d5f-4cbf-92a7-10d2c5c4b82c.jpg?1783948369",
+   "image": "https://cards.scryfall.io/large/front/0/4/04bbd231-0d5f-4cbf-92a7-10d2c5c4b82c.jpg?1783948369",
+   "layout": "normal"
+  },
+  {
+   "name": "Yotian Soldier",
+   "scryfallId": "27cf53e3-76f6-4831-800e-1259394d779d",
+   "multiverseId": 1035,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/7/27cf53e3-76f6-4831-800e-1259394d779d.jpg?1783948354",
+   "image": "https://cards.scryfall.io/large/front/2/7/27cf53e3-76f6-4831-800e-1259394d779d.jpg?1783948354",
+   "layout": "normal"
+  }
+ ]
+}

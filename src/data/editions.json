@@ -1,0 +1,3592 @@
+[
+  {
+    "id": "aether-revolt",
+    "name": "Aether Revolt",
+    "playable": true,
+    "cardCount": 194,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "aer",
+      "releasedAt": "2017-01-20",
+      "type": "expansion",
+      "icon": "aer.svg"
+    }
+  },
+  {
+    "id": "alara-reborn",
+    "name": "Alara Reborn",
+    "playable": true,
+    "cardCount": 145,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "arb",
+      "releasedAt": "2009-04-30",
+      "type": "expansion",
+      "icon": "arb.svg"
+    }
+  },
+  {
+    "id": "alliances",
+    "name": "Alliances",
+    "playable": true,
+    "cardCount": 144,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "all",
+      "releasedAt": "1996-06-10",
+      "type": "expansion",
+      "icon": "all.svg"
+    }
+  },
+  {
+    "id": "amonkhet",
+    "name": "Amonkhet",
+    "playable": true,
+    "cardCount": 272,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "akh",
+      "releasedAt": "2017-04-28",
+      "type": "expansion",
+      "icon": "akh.svg"
+    }
+  },
+  {
+    "id": "antiquities",
+    "name": "Antiquities",
+    "playable": true,
+    "cardCount": 85,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "atq",
+      "releasedAt": "1994-03-04",
+      "type": "expansion",
+      "icon": "atq.svg"
+    }
+  },
+  {
+    "id": "apocalypse",
+    "name": "Apocalypse",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "apc",
+      "releasedAt": "2001-06-04",
+      "type": "expansion",
+      "icon": "apc.svg"
+    }
+  },
+  {
+    "id": "arabian-nights",
+    "name": "Arabian Nights",
+    "playable": true,
+    "cardCount": 78,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "arn",
+      "releasedAt": "1993-12-17",
+      "type": "expansion",
+      "icon": "arn.svg"
+    }
+  },
+  {
+    "id": "archenemy",
+    "name": "Archenemy",
+    "playable": true,
+    "cardCount": 141,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "arc",
+      "releasedAt": "2010-06-18",
+      "type": "archenemy",
+      "icon": "arc.svg"
+    }
+  },
+  {
+    "id": "archenemy-nicol-bolas",
+    "name": "Archenemy: Nicol Bolas",
+    "playable": true,
+    "cardCount": 101,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "e01",
+      "releasedAt": "2017-06-16",
+      "type": "archenemy",
+      "icon": "e01.svg"
+    }
+  },
+  {
+    "id": "avacyn-restored",
+    "name": "Avacyn Restored",
+    "playable": true,
+    "cardCount": 234,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "avr",
+      "releasedAt": "2012-05-04",
+      "type": "expansion",
+      "icon": "avr.svg"
+    }
+  },
+  {
+    "id": "battle-for-zendikar",
+    "name": "Battle for Zendikar",
+    "playable": true,
+    "cardCount": 254,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "bfz",
+      "releasedAt": "2015-10-02",
+      "type": "expansion",
+      "icon": "bfz.svg"
+    }
+  },
+  {
+    "id": "battle-royale-box-set",
+    "name": "Battle Royale Box Set",
+    "playable": false,
+    "cardCount": 105,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "battlebond",
+    "name": "Battlebond",
+    "playable": true,
+    "cardCount": 254,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "bbd",
+      "releasedAt": "2018-06-08",
+      "type": "draft_innovation",
+      "icon": "bbd.svg"
+    }
+  },
+  {
+    "id": "beatdown-box-set",
+    "name": "Beatdown Box Set",
+    "playable": false,
+    "cardCount": 82,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "betrayers-of-kamigawa",
+    "name": "Betrayers of Kamigawa",
+    "playable": true,
+    "cardCount": 165,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "bok",
+      "releasedAt": "2005-02-04",
+      "type": "expansion",
+      "icon": "bok.svg"
+    }
+  },
+  {
+    "id": "born-of-the-gods",
+    "name": "Born of the Gods",
+    "playable": true,
+    "cardCount": 165,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "bng",
+      "releasedAt": "2014-02-07",
+      "type": "expansion",
+      "icon": "bng.svg"
+    }
+  },
+  {
+    "id": "champions-of-kamigawa",
+    "name": "Champions of Kamigawa",
+    "playable": true,
+    "cardCount": 291,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "chk",
+      "releasedAt": "2004-10-01",
+      "type": "expansion",
+      "icon": "chk.svg"
+    }
+  },
+  {
+    "id": "chronicles",
+    "name": "Chronicles",
+    "playable": true,
+    "cardCount": 116,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "chr",
+      "releasedAt": "1995-07-01",
+      "type": "masters",
+      "icon": "chr.svg"
+    }
+  },
+  {
+    "id": "classic-sixth-edition",
+    "name": "Classic Sixth Edition",
+    "playable": true,
+    "cardCount": 335,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "6ed",
+      "releasedAt": "1999-04-21",
+      "type": "core",
+      "icon": "6ed.svg"
+    }
+  },
+  {
+    "id": "coldsnap",
+    "name": "Coldsnap",
+    "playable": true,
+    "cardCount": 155,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "csp",
+      "releasedAt": "2006-07-21",
+      "type": "expansion",
+      "icon": "csp.svg"
+    }
+  },
+  {
+    "id": "commander-2013-edition",
+    "name": "Commander 2013 Edition",
+    "playable": false,
+    "cardCount": 341,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "excludedReason": "Cards are missing Scryfall ids"
+  },
+  {
+    "id": "commander-2014",
+    "name": "Commander 2014",
+    "playable": true,
+    "cardCount": 322,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "c14",
+      "releasedAt": "2014-11-07",
+      "type": "commander",
+      "icon": "c14.svg"
+    }
+  },
+  {
+    "id": "commander-2015",
+    "name": "Commander 2015",
+    "playable": true,
+    "cardCount": 327,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "c15",
+      "releasedAt": "2015-11-13",
+      "type": "commander",
+      "icon": "c15.svg"
+    }
+  },
+  {
+    "id": "commander-2016",
+    "name": "Commander 2016",
+    "playable": true,
+    "cardCount": 341,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "c16",
+      "releasedAt": "2016-11-11",
+      "type": "commander",
+      "icon": "c16.svg"
+    }
+  },
+  {
+    "id": "commander-2017",
+    "name": "Commander 2017",
+    "playable": true,
+    "cardCount": 299,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "c17",
+      "releasedAt": "2017-08-25",
+      "type": "commander",
+      "icon": "c17.svg"
+    }
+  },
+  {
+    "id": "commander-2018",
+    "name": "Commander 2018",
+    "playable": true,
+    "cardCount": 297,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "c18",
+      "releasedAt": "2018-08-10",
+      "type": "commander",
+      "icon": "c18.svg"
+    }
+  },
+  {
+    "id": "commander-2019",
+    "name": "Commander 2019",
+    "playable": true,
+    "cardCount": 292,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "c19",
+      "releasedAt": "2019-08-23",
+      "type": "commander",
+      "icon": "c19.svg"
+    }
+  },
+  {
+    "id": "commander-anthology",
+    "name": "Commander Anthology",
+    "playable": false,
+    "cardCount": 289,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "commander-anthology-2018",
+    "name": "Commander Anthology 2018",
+    "playable": false,
+    "cardCount": 279,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "commander-legends",
+    "name": "Commander Legends",
+    "playable": true,
+    "cardCount": 530,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "cmr",
+      "releasedAt": "2020-11-20",
+      "type": "draft_innovation",
+      "icon": "cmr.svg"
+    }
+  },
+  {
+    "id": "commanders-arsenal",
+    "name": "Commander's Arsenal",
+    "playable": true,
+    "cardCount": 18,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "cm1",
+      "releasedAt": "2012-11-02",
+      "type": "arsenal",
+      "icon": "cm1.svg"
+    }
+  },
+  {
+    "id": "conflux",
+    "name": "Conflux",
+    "playable": true,
+    "cardCount": 145,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "con",
+      "releasedAt": "2009-02-06",
+      "type": "expansion",
+      "icon": "con.svg"
+    }
+  },
+  {
+    "id": "conspiracy-take-the-crown",
+    "name": "Conspiracy: Take the Crown",
+    "playable": true,
+    "cardCount": 221,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "cn2",
+      "releasedAt": "2016-08-26",
+      "type": "draft_innovation",
+      "icon": "cn2.svg"
+    }
+  },
+  {
+    "id": "core-set-2019",
+    "name": "Core Set 2019",
+    "playable": false,
+    "cardCount": 300,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "core-set-2020",
+    "name": "Core Set 2020",
+    "playable": false,
+    "cardCount": 329,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "core-set-2021",
+    "name": "Core Set 2021",
+    "playable": false,
+    "cardCount": 285,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "dark-ascension",
+    "name": "Dark Ascension",
+    "playable": true,
+    "cardCount": 158,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "dka",
+      "releasedAt": "2012-02-03",
+      "type": "expansion",
+      "icon": "dka.svg"
+    }
+  },
+  {
+    "id": "darksteel",
+    "name": "Darksteel",
+    "playable": true,
+    "cardCount": 165,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "dst",
+      "releasedAt": "2004-02-06",
+      "type": "expansion",
+      "icon": "dst.svg"
+    }
+  },
+  {
+    "id": "dissension",
+    "name": "Dissension",
+    "playable": true,
+    "cardCount": 180,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "dis",
+      "releasedAt": "2006-05-05",
+      "type": "expansion",
+      "icon": "dis.svg"
+    }
+  },
+  {
+    "id": "dominaria",
+    "name": "Dominaria",
+    "playable": true,
+    "cardCount": 265,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "dom",
+      "releasedAt": "2018-04-27",
+      "type": "expansion",
+      "icon": "dom.svg"
+    }
+  },
+  {
+    "id": "double-masters",
+    "name": "Double Masters",
+    "playable": false,
+    "cardCount": 337,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "dragons-maze",
+    "name": "Dragon's Maze",
+    "playable": true,
+    "cardCount": 156,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "dgm",
+      "releasedAt": "2013-05-03",
+      "type": "expansion",
+      "icon": "dgm.svg"
+    }
+  },
+  {
+    "id": "dragons-of-tarkir",
+    "name": "Dragons of Tarkir",
+    "playable": true,
+    "cardCount": 254,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "dtk",
+      "releasedAt": "2015-03-27",
+      "type": "expansion",
+      "icon": "dtk.svg"
+    }
+  },
+  {
+    "id": "eighth-edition",
+    "name": "Eighth Edition",
+    "playable": true,
+    "cardCount": 342,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "8ed",
+      "releasedAt": "2003-07-28",
+      "type": "core",
+      "icon": "8ed.svg"
+    }
+  },
+  {
+    "id": "eldritch-moon",
+    "name": "Eldritch Moon",
+    "playable": true,
+    "cardCount": 208,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "emn",
+      "releasedAt": "2016-07-22",
+      "type": "expansion",
+      "icon": "emn.svg"
+    }
+  },
+  {
+    "id": "eternal-masters",
+    "name": "Eternal Masters",
+    "playable": true,
+    "cardCount": 249,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "ema",
+      "releasedAt": "2016-06-10",
+      "type": "masters",
+      "icon": "ema.svg"
+    }
+  },
+  {
+    "id": "eventide",
+    "name": "Eventide",
+    "playable": true,
+    "cardCount": 180,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "eve",
+      "releasedAt": "2008-07-25",
+      "type": "expansion",
+      "icon": "eve.svg"
+    }
+  },
+  {
+    "id": "exodus",
+    "name": "Exodus",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "exo",
+      "releasedAt": "1998-06-15",
+      "type": "expansion",
+      "icon": "exo.svg"
+    }
+  },
+  {
+    "id": "explorers-of-ixalan",
+    "name": "Explorers of Ixalan",
+    "playable": true,
+    "cardCount": 47,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "e02",
+      "releasedAt": "2017-11-24",
+      "type": "box",
+      "icon": "e02.svg"
+    }
+  },
+  {
+    "id": "fallen-empires",
+    "name": "Fallen Empires",
+    "playable": true,
+    "cardCount": 102,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "fem",
+      "releasedAt": "1994-11-01",
+      "type": "expansion",
+      "icon": "fem.svg"
+    }
+  },
+  {
+    "id": "fate-reforged",
+    "name": "Fate Reforged",
+    "playable": true,
+    "cardCount": 180,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "frf",
+      "releasedAt": "2015-01-23",
+      "type": "expansion",
+      "icon": "frf.svg"
+    }
+  },
+  {
+    "id": "fifth-dawn",
+    "name": "Fifth Dawn",
+    "playable": true,
+    "cardCount": 165,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "5dn",
+      "releasedAt": "2004-06-04",
+      "type": "expansion",
+      "icon": "5dn.svg"
+    }
+  },
+  {
+    "id": "fifth-edition",
+    "name": "Fifth Edition",
+    "playable": true,
+    "cardCount": 434,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "5ed",
+      "releasedAt": "1997-03-24",
+      "type": "core",
+      "icon": "5ed.svg"
+    }
+  },
+  {
+    "id": "fourth-edition",
+    "name": "Fourth Edition",
+    "playable": true,
+    "cardCount": 368,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "4ed",
+      "releasedAt": "1995-04-01",
+      "type": "core",
+      "icon": "4ed.svg"
+    }
+  },
+  {
+    "id": "from-the-vault-angels",
+    "name": "From the Vault: Angels",
+    "playable": false,
+    "cardCount": 15,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "from-the-vault-annihilation-2014",
+    "name": "From the Vault: Annihilation (2014)",
+    "playable": false,
+    "cardCount": 15,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "from-the-vault-dragons",
+    "name": "From the Vault: Dragons",
+    "playable": false,
+    "cardCount": 15,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "from-the-vault-exiled",
+    "name": "From the Vault: Exiled",
+    "playable": false,
+    "cardCount": 15,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "from-the-vault-legends",
+    "name": "From the Vault: Legends",
+    "playable": false,
+    "cardCount": 15,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "from-the-vault-lore",
+    "name": "From the Vault: Lore",
+    "playable": false,
+    "cardCount": 15,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "from-the-vault-realms",
+    "name": "From the Vault: Realms",
+    "playable": false,
+    "cardCount": 15,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "from-the-vault-relics",
+    "name": "From the Vault: Relics",
+    "playable": false,
+    "cardCount": 15,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "from-the-vault-transform",
+    "name": "From the Vault: Transform",
+    "playable": false,
+    "cardCount": 29,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "from-the-vault-twenty",
+    "name": "From the Vault: Twenty",
+    "playable": false,
+    "cardCount": 20,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "future-sight",
+    "name": "Future Sight",
+    "playable": true,
+    "cardCount": 180,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "fut",
+      "releasedAt": "2007-05-04",
+      "type": "expansion",
+      "icon": "fut.svg"
+    }
+  },
+  {
+    "id": "game-night",
+    "name": "Game Night",
+    "playable": true,
+    "cardCount": 63,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "gnt",
+      "releasedAt": "2018-11-16",
+      "type": "box",
+      "icon": "gnt.svg"
+    }
+  },
+  {
+    "id": "game-night-2019",
+    "name": "Game Night 2019",
+    "playable": true,
+    "cardCount": 59,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "gn2",
+      "releasedAt": "2019-11-15",
+      "type": "box",
+      "icon": "gn2.svg"
+    }
+  },
+  {
+    "id": "gatecrash",
+    "name": "Gatecrash",
+    "playable": true,
+    "cardCount": 249,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "gtc",
+      "releasedAt": "2013-02-01",
+      "type": "expansion",
+      "icon": "gtc.svg"
+    }
+  },
+  {
+    "id": "gift-pack",
+    "name": "Gift Pack",
+    "playable": false,
+    "cardCount": 5,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Not listed in the legacy manifest"
+  },
+  {
+    "id": "guildpact",
+    "name": "Guildpact",
+    "playable": true,
+    "cardCount": 165,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "gpt",
+      "releasedAt": "2006-02-03",
+      "type": "expansion",
+      "icon": "gpt.svg"
+    }
+  },
+  {
+    "id": "guilds-of-ravnica",
+    "name": "Guilds of Ravnica",
+    "playable": true,
+    "cardCount": 268,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "grn",
+      "releasedAt": "2018-10-05",
+      "type": "expansion",
+      "icon": "grn.svg"
+    }
+  },
+  {
+    "id": "guilds-of-ravnica-mythic-edition",
+    "name": "Guilds of Ravnica Mythic Edition",
+    "playable": false,
+    "cardCount": 8,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "homelands",
+    "name": "Homelands",
+    "playable": true,
+    "cardCount": 115,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "hml",
+      "releasedAt": "1995-10-01",
+      "type": "expansion",
+      "icon": "hml.svg"
+    }
+  },
+  {
+    "id": "hour-of-devastation",
+    "name": "Hour of Devastation",
+    "playable": true,
+    "cardCount": 199,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "hou",
+      "releasedAt": "2017-07-14",
+      "type": "expansion",
+      "icon": "hou.svg"
+    }
+  },
+  {
+    "id": "ice-age",
+    "name": "Ice Age",
+    "playable": true,
+    "cardCount": 373,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "ice",
+      "releasedAt": "1995-06-03",
+      "type": "expansion",
+      "icon": "ice.svg"
+    }
+  },
+  {
+    "id": "iconic-masters",
+    "name": "Iconic Masters",
+    "playable": true,
+    "cardCount": 249,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "ima",
+      "releasedAt": "2017-11-17",
+      "type": "masters",
+      "icon": "ima.svg"
+    }
+  },
+  {
+    "id": "ikoria-commander",
+    "name": "Ikoria Commander",
+    "playable": false,
+    "cardCount": 322,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "excludedReason": "Cards are missing Scryfall ids"
+  },
+  {
+    "id": "ikoria-lair-of-behemoths",
+    "name": "Ikoria: Lair of Behemoths",
+    "playable": true,
+    "cardCount": 265,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "iko",
+      "releasedAt": "2020-04-24",
+      "type": "expansion",
+      "icon": "iko.svg"
+    }
+  },
+  {
+    "id": "innistrad",
+    "name": "Innistrad",
+    "playable": true,
+    "cardCount": 254,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "isd",
+      "releasedAt": "2011-09-30",
+      "type": "expansion",
+      "icon": "isd.svg"
+    }
+  },
+  {
+    "id": "invasion",
+    "name": "Invasion",
+    "playable": true,
+    "cardCount": 335,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "inv",
+      "releasedAt": "2000-10-02",
+      "type": "expansion",
+      "icon": "inv.svg"
+    }
+  },
+  {
+    "id": "ixalan",
+    "name": "Ixalan",
+    "playable": true,
+    "cardCount": 274,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "xln",
+      "releasedAt": "2017-09-29",
+      "type": "expansion",
+      "icon": "xln.svg"
+    }
+  },
+  {
+    "id": "journey-into-nyx",
+    "name": "Journey into Nyx",
+    "playable": true,
+    "cardCount": 165,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "jou",
+      "releasedAt": "2014-05-02",
+      "type": "expansion",
+      "icon": "jou.svg"
+    }
+  },
+  {
+    "id": "judgment",
+    "name": "Judgment",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "jud",
+      "releasedAt": "2002-05-27",
+      "type": "expansion",
+      "icon": "jud.svg"
+    }
+  },
+  {
+    "id": "jumpstart",
+    "name": "Jumpstart",
+    "playable": true,
+    "cardCount": 460,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "jmp",
+      "releasedAt": "2020-07-17",
+      "type": "draft_innovation",
+      "icon": "jmp.svg"
+    }
+  },
+  {
+    "id": "kaladesh",
+    "name": "Kaladesh",
+    "playable": true,
+    "cardCount": 264,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "kld",
+      "releasedAt": "2016-09-30",
+      "type": "expansion",
+      "icon": "kld.svg"
+    }
+  },
+  {
+    "id": "khans-of-tarkir",
+    "name": "Khans of Tarkir",
+    "playable": true,
+    "cardCount": 254,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "ktk",
+      "releasedAt": "2014-09-26",
+      "type": "expansion",
+      "icon": "ktk.svg"
+    }
+  },
+  {
+    "id": "legends",
+    "name": "Legends",
+    "playable": true,
+    "cardCount": 310,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "leg",
+      "releasedAt": "1994-06-01",
+      "type": "expansion",
+      "icon": "leg.svg"
+    }
+  },
+  {
+    "id": "legions",
+    "name": "Legions",
+    "playable": true,
+    "cardCount": 145,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "lgn",
+      "releasedAt": "2003-02-03",
+      "type": "expansion",
+      "icon": "lgn.svg"
+    }
+  },
+  {
+    "id": "limited-edition-alpha",
+    "name": "Limited Edition Alpha",
+    "playable": true,
+    "cardCount": 290,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "lea",
+      "releasedAt": "1993-08-05",
+      "type": "core",
+      "icon": "lea.svg"
+    }
+  },
+  {
+    "id": "limited-edition-beta",
+    "name": "Limited Edition Beta",
+    "playable": true,
+    "cardCount": 292,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "leb",
+      "releasedAt": "1993-10-04",
+      "type": "core",
+      "icon": "leb.svg"
+    }
+  },
+  {
+    "id": "lorwyn",
+    "name": "Lorwyn",
+    "playable": true,
+    "cardCount": 286,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "lrw",
+      "releasedAt": "2007-10-12",
+      "type": "expansion",
+      "icon": "lrw.svg"
+    }
+  },
+  {
+    "id": "magic-2010",
+    "name": "Magic 2010",
+    "playable": true,
+    "cardCount": 234,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "m10",
+      "releasedAt": "2009-07-17",
+      "type": "core",
+      "icon": "m10.svg"
+    }
+  },
+  {
+    "id": "magic-2011",
+    "name": "Magic 2011",
+    "playable": true,
+    "cardCount": 234,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "m11",
+      "releasedAt": "2010-07-16",
+      "type": "core",
+      "icon": "m11.svg"
+    }
+  },
+  {
+    "id": "magic-2012",
+    "name": "Magic 2012",
+    "playable": true,
+    "cardCount": 234,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "m12",
+      "releasedAt": "2011-07-15",
+      "type": "core",
+      "icon": "m12.svg"
+    }
+  },
+  {
+    "id": "magic-2013",
+    "name": "Magic 2013",
+    "playable": true,
+    "cardCount": 234,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "m13",
+      "releasedAt": "2012-07-13",
+      "type": "core",
+      "icon": "m13.svg"
+    }
+  },
+  {
+    "id": "magic-2014-core-set",
+    "name": "Magic 2014 Core Set",
+    "playable": false,
+    "cardCount": 234,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "excludedReason": "Cards are missing Scryfall ids"
+  },
+  {
+    "id": "magic-2015-core-set",
+    "name": "Magic 2015 Core Set",
+    "playable": false,
+    "cardCount": 269,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "excludedReason": "Cards are missing Scryfall ids"
+  },
+  {
+    "id": "magic-origins",
+    "name": "Magic Origins",
+    "playable": false,
+    "cardCount": 278,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "magic-the-gathering-commander",
+    "name": "Magic: The Gathering-Commander",
+    "playable": false,
+    "cardCount": 303,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "magic-the-gathering-conspiracy",
+    "name": "Magic: The Gathering—Conspiracy",
+    "playable": false,
+    "cardCount": 197,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "excludedReason": "Cards are missing Scryfall ids"
+  },
+  {
+    "id": "masterpiece-series-amonkhet-invocations",
+    "name": "Masterpiece Series: Amonkhet Invocations",
+    "playable": false,
+    "cardCount": 54,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Cards are missing Scryfall ids"
+  },
+  {
+    "id": "masterpiece-series-kaladesh-inventions",
+    "name": "Masterpiece Series: Kaladesh Inventions",
+    "playable": false,
+    "cardCount": 54,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "excludedReason": "Cards are missing Scryfall ids"
+  },
+  {
+    "id": "masters-edition",
+    "name": "Masters Edition",
+    "playable": false,
+    "cardCount": 185,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "masters-edition-ii",
+    "name": "Masters Edition II",
+    "playable": false,
+    "cardCount": 245,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "masters-edition-iii",
+    "name": "Masters Edition III",
+    "playable": false,
+    "cardCount": 220,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "masters-edition-iv",
+    "name": "Masters Edition IV",
+    "playable": false,
+    "cardCount": 260,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "mercadian-masques",
+    "name": "Mercadian Masques",
+    "playable": true,
+    "cardCount": 335,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "mmq",
+      "releasedAt": "1999-10-04",
+      "type": "expansion",
+      "icon": "mmq.svg"
+    }
+  },
+  {
+    "id": "mirage",
+    "name": "Mirage",
+    "playable": true,
+    "cardCount": 335,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "mir",
+      "releasedAt": "1996-10-08",
+      "type": "expansion",
+      "icon": "mir.svg"
+    }
+  },
+  {
+    "id": "mirrodin",
+    "name": "Mirrodin",
+    "playable": true,
+    "cardCount": 291,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "mrd",
+      "releasedAt": "2003-10-02",
+      "type": "expansion",
+      "icon": "mrd.svg"
+    }
+  },
+  {
+    "id": "mirrodin-besieged",
+    "name": "Mirrodin Besieged",
+    "playable": true,
+    "cardCount": 150,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "mbs",
+      "releasedAt": "2011-02-04",
+      "type": "expansion",
+      "icon": "mbs.svg"
+    }
+  },
+  {
+    "id": "modern-event-deck-2014",
+    "name": "Modern Event Deck 2014",
+    "playable": false,
+    "cardCount": 26,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "modern-horizons",
+    "name": "Modern Horizons",
+    "playable": true,
+    "cardCount": 255,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "mh1",
+      "releasedAt": "2019-06-14",
+      "type": "draft_innovation",
+      "icon": "mh1.svg"
+    }
+  },
+  {
+    "id": "modern-masters",
+    "name": "Modern Masters",
+    "playable": true,
+    "cardCount": 229,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "mma",
+      "releasedAt": "2013-06-07",
+      "type": "masters",
+      "icon": "mma.svg"
+    }
+  },
+  {
+    "id": "morningtide",
+    "name": "Morningtide",
+    "playable": true,
+    "cardCount": 150,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "mor",
+      "releasedAt": "2008-02-01",
+      "type": "expansion",
+      "icon": "mor.svg"
+    }
+  },
+  {
+    "id": "mystery-booster",
+    "name": "Mystery Booster",
+    "playable": false,
+    "cardCount": 0,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 52,
+      "x2": 243,
+      "y2": 185
+    },
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "nemesis",
+    "name": "Nemesis",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "nem",
+      "releasedAt": "2000-02-14",
+      "type": "expansion",
+      "icon": "nem.svg"
+    }
+  },
+  {
+    "id": "new-phyrexia",
+    "name": "New Phyrexia",
+    "playable": true,
+    "cardCount": 170,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "nph",
+      "releasedAt": "2011-05-13",
+      "type": "expansion",
+      "icon": "nph.svg"
+    }
+  },
+  {
+    "id": "ninth-edition",
+    "name": "Ninth Edition",
+    "playable": true,
+    "cardCount": 344,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "9ed",
+      "releasedAt": "2005-07-29",
+      "type": "core",
+      "icon": "9ed.svg"
+    }
+  },
+  {
+    "id": "oath-of-the-gatewatch",
+    "name": "Oath of the Gatewatch",
+    "playable": true,
+    "cardCount": 183,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "ogw",
+      "releasedAt": "2016-01-22",
+      "type": "expansion",
+      "icon": "ogw.svg"
+    }
+  },
+  {
+    "id": "odyssey",
+    "name": "Odyssey",
+    "playable": true,
+    "cardCount": 335,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "ody",
+      "releasedAt": "2001-10-01",
+      "type": "expansion",
+      "icon": "ody.svg"
+    }
+  },
+  {
+    "id": "onslaught",
+    "name": "Onslaught",
+    "playable": true,
+    "cardCount": 335,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "ons",
+      "releasedAt": "2002-10-07",
+      "type": "expansion",
+      "icon": "ons.svg"
+    }
+  },
+  {
+    "id": "planar-chaos",
+    "name": "Planar Chaos",
+    "playable": true,
+    "cardCount": 165,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "plc",
+      "releasedAt": "2007-02-02",
+      "type": "expansion",
+      "icon": "plc.svg"
+    }
+  },
+  {
+    "id": "planechase",
+    "name": "Planechase",
+    "playable": true,
+    "cardCount": 146,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "hop",
+      "releasedAt": "2009-09-04",
+      "type": "planechase",
+      "icon": "hop.svg"
+    }
+  },
+  {
+    "id": "planechase-2012-edition",
+    "name": "Planechase 2012 Edition",
+    "playable": false,
+    "cardCount": 136,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "planechase-anthology",
+    "name": "Planechase Anthology",
+    "playable": false,
+    "cardCount": 136,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "planeshift",
+    "name": "Planeshift",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "pls",
+      "releasedAt": "2001-02-05",
+      "type": "expansion",
+      "icon": "pls.svg"
+    }
+  },
+  {
+    "id": "portal",
+    "name": "Portal",
+    "playable": true,
+    "cardCount": 200,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "por",
+      "releasedAt": "1997-05-01",
+      "type": "starter",
+      "icon": "por.svg"
+    }
+  },
+  {
+    "id": "portal-second-age",
+    "name": "Portal Second Age",
+    "playable": true,
+    "cardCount": 155,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "p02",
+      "releasedAt": "1998-06-24",
+      "type": "starter",
+      "icon": "p02.svg"
+    }
+  },
+  {
+    "id": "portal-three-kingdoms",
+    "name": "Portal Three Kingdoms",
+    "playable": true,
+    "cardCount": 170,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "ptk",
+      "releasedAt": "1999-05-01",
+      "type": "starter",
+      "icon": "ptk.svg"
+    }
+  },
+  {
+    "id": "premium-deck-series-fire-and-lightning",
+    "name": "Premium Deck Series: Fire and Lightning",
+    "playable": false,
+    "cardCount": 31,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "premium-deck-series-graveborn",
+    "name": "Premium Deck Series: Graveborn",
+    "playable": false,
+    "cardCount": 27,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "premium-deck-series-slivers",
+    "name": "Premium Deck Series: Slivers",
+    "playable": false,
+    "cardCount": 41,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "promo-set-for-gatherer",
+    "name": "Promo set for Gatherer",
+    "playable": false,
+    "cardCount": 27,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "prophecy",
+    "name": "Prophecy",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "pcy",
+      "releasedAt": "2000-06-05",
+      "type": "expansion",
+      "icon": "pcy.svg"
+    }
+  },
+  {
+    "id": "ravnica-allegiance",
+    "name": "Ravnica Allegiance",
+    "playable": true,
+    "cardCount": 268,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "rna",
+      "releasedAt": "2019-01-25",
+      "type": "expansion",
+      "icon": "rna.svg"
+    }
+  },
+  {
+    "id": "ravnica-allegiance-mythic-edition",
+    "name": "Ravnica Allegiance Mythic Edition",
+    "playable": false,
+    "cardCount": 8,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "ravnica-city-of-guilds",
+    "name": "Ravnica: City of Guilds",
+    "playable": true,
+    "cardCount": 291,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "rav",
+      "releasedAt": "2005-10-07",
+      "type": "expansion",
+      "icon": "rav.svg"
+    }
+  },
+  {
+    "id": "return-to-ravnica",
+    "name": "Return to Ravnica",
+    "playable": true,
+    "cardCount": 254,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "rtr",
+      "releasedAt": "2012-10-05",
+      "type": "expansion",
+      "icon": "rtr.svg"
+    }
+  },
+  {
+    "id": "revised-edition",
+    "name": "Revised Edition",
+    "playable": true,
+    "cardCount": 296,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "3ed",
+      "releasedAt": "1994-04-11",
+      "type": "core",
+      "icon": "3ed.svg"
+    }
+  },
+  {
+    "id": "rise-of-the-eldrazi",
+    "name": "Rise of the Eldrazi",
+    "playable": true,
+    "cardCount": 233,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "roe",
+      "releasedAt": "2010-04-23",
+      "type": "expansion",
+      "icon": "roe.svg"
+    }
+  },
+  {
+    "id": "rivals-of-ixalan",
+    "name": "Rivals of Ixalan",
+    "playable": true,
+    "cardCount": 205,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "rix",
+      "releasedAt": "2018-01-19",
+      "type": "expansion",
+      "icon": "rix.svg"
+    }
+  },
+  {
+    "id": "saviors-of-kamigawa",
+    "name": "Saviors of Kamigawa",
+    "playable": true,
+    "cardCount": 165,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "sok",
+      "releasedAt": "2005-06-03",
+      "type": "expansion",
+      "icon": "sok.svg"
+    }
+  },
+  {
+    "id": "scars-of-mirrodin",
+    "name": "Scars of Mirrodin",
+    "playable": true,
+    "cardCount": 234,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "som",
+      "releasedAt": "2010-10-01",
+      "type": "expansion",
+      "icon": "som.svg"
+    }
+  },
+  {
+    "id": "scourge",
+    "name": "Scourge",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "scg",
+      "releasedAt": "2003-05-26",
+      "type": "expansion",
+      "icon": "scg.svg"
+    }
+  },
+  {
+    "id": "secret-lair-drop",
+    "name": "Secret Lair Drop",
+    "playable": true,
+    "cardCount": 117,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "sld",
+      "releasedAt": "2019-12-02",
+      "type": "box",
+      "icon": "star.svg"
+    }
+  },
+  {
+    "id": "seventh-edition",
+    "name": "Seventh Edition",
+    "playable": true,
+    "cardCount": 335,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "7ed",
+      "releasedAt": "2001-04-11",
+      "type": "core",
+      "icon": "7ed.svg"
+    }
+  },
+  {
+    "id": "shadowmoor",
+    "name": "Shadowmoor",
+    "playable": true,
+    "cardCount": 286,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "shm",
+      "releasedAt": "2008-05-02",
+      "type": "expansion",
+      "icon": "shm.svg"
+    }
+  },
+  {
+    "id": "shadows-over-innistrad",
+    "name": "Shadows over Innistrad",
+    "playable": true,
+    "cardCount": 287,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "soi",
+      "releasedAt": "2016-04-08",
+      "type": "expansion",
+      "icon": "soi.svg"
+    }
+  },
+  {
+    "id": "shards-of-alara",
+    "name": "Shards of Alara",
+    "playable": true,
+    "cardCount": 234,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "ala",
+      "releasedAt": "2008-10-03",
+      "type": "expansion",
+      "icon": "ala.svg"
+    }
+  },
+  {
+    "id": "starter-1999",
+    "name": "Starter 1999",
+    "playable": true,
+    "cardCount": 158,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "s99",
+      "releasedAt": "1999-07-01",
+      "type": "starter",
+      "icon": "s99.svg"
+    }
+  },
+  {
+    "id": "starter-2000",
+    "name": "Starter 2000",
+    "playable": true,
+    "cardCount": 19,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "s00",
+      "releasedAt": "2000-04-01",
+      "type": "starter",
+      "icon": "s00.svg"
+    }
+  },
+  {
+    "id": "stronghold",
+    "name": "Stronghold",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "sth",
+      "releasedAt": "1998-03-02",
+      "type": "expansion",
+      "icon": "sth.svg"
+    }
+  },
+  {
+    "id": "tempest",
+    "name": "Tempest",
+    "playable": true,
+    "cardCount": 335,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "tmp",
+      "releasedAt": "1997-10-14",
+      "type": "expansion",
+      "icon": "tmp.svg"
+    }
+  },
+  {
+    "id": "tempest-remastered",
+    "name": "Tempest Remastered",
+    "playable": true,
+    "cardCount": 254,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "tpr",
+      "releasedAt": "2015-05-06",
+      "type": "masters",
+      "icon": "tpr.svg"
+    }
+  },
+  {
+    "id": "tenth-edition",
+    "name": "Tenth Edition",
+    "playable": true,
+    "cardCount": 368,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "10e",
+      "releasedAt": "2007-07-13",
+      "type": "core",
+      "icon": "10e.svg"
+    }
+  },
+  {
+    "id": "the-dark",
+    "name": "The Dark",
+    "playable": true,
+    "cardCount": 119,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "drk",
+      "releasedAt": "1994-08-01",
+      "type": "expansion",
+      "icon": "drk.svg"
+    }
+  },
+  {
+    "id": "theros",
+    "name": "Theros",
+    "playable": true,
+    "cardCount": 234,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "ths",
+      "releasedAt": "2013-09-27",
+      "type": "expansion",
+      "icon": "ths.svg"
+    }
+  },
+  {
+    "id": "theros-beyond-death",
+    "name": "Theros Beyond Death",
+    "playable": true,
+    "cardCount": 273,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "thb",
+      "releasedAt": "2020-01-24",
+      "type": "expansion",
+      "icon": "thb.svg"
+    }
+  },
+  {
+    "id": "throne-of-eldraine",
+    "name": "Throne of Eldraine",
+    "playable": true,
+    "cardCount": 285,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "eld",
+      "releasedAt": "2019-10-04",
+      "type": "expansion",
+      "icon": "eld.svg"
+    }
+  },
+  {
+    "id": "time-spiral",
+    "name": "Time Spiral",
+    "playable": true,
+    "cardCount": 286,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "tsp",
+      "releasedAt": "2006-10-06",
+      "type": "expansion",
+      "icon": "tsp.svg"
+    }
+  },
+  {
+    "id": "torment",
+    "name": "Torment",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "tor",
+      "releasedAt": "2002-02-04",
+      "type": "expansion",
+      "icon": "tor.svg"
+    }
+  },
+  {
+    "id": "ugins-fate-promos",
+    "name": "Ugin's Fate promos",
+    "playable": false,
+    "cardCount": 26,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "ultimate-masters",
+    "name": "Ultimate Masters",
+    "playable": true,
+    "cardCount": 254,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "uma",
+      "releasedAt": "2018-12-07",
+      "type": "masters",
+      "icon": "uma.svg"
+    }
+  },
+  {
+    "id": "unglued",
+    "name": "Unglued",
+    "playable": true,
+    "cardCount": 87,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "ugl",
+      "releasedAt": "1998-08-11",
+      "type": "funny",
+      "icon": "ugl.svg"
+    }
+  },
+  {
+    "id": "unhinged",
+    "name": "Unhinged",
+    "playable": true,
+    "cardCount": 141,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "unh",
+      "releasedAt": "2004-11-19",
+      "type": "funny",
+      "icon": "unh.svg"
+    }
+  },
+  {
+    "id": "unlimited-edition",
+    "name": "Unlimited Edition",
+    "playable": true,
+    "cardCount": 292,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "2ed",
+      "releasedAt": "1993-12-01",
+      "type": "core",
+      "icon": "2ed.svg"
+    }
+  },
+  {
+    "id": "unsanctioned",
+    "name": "Unsanctioned",
+    "playable": true,
+    "cardCount": 91,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "und",
+      "releasedAt": "2020-02-29",
+      "type": "funny",
+      "icon": "und.svg"
+    }
+  },
+  {
+    "id": "unstable",
+    "name": "Unstable",
+    "playable": true,
+    "cardCount": 219,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "ust",
+      "releasedAt": "2017-12-08",
+      "type": "funny",
+      "icon": "ust.svg"
+    }
+  },
+  {
+    "id": "urzas-destiny",
+    "name": "Urza's Destiny",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "uds",
+      "releasedAt": "1999-06-07",
+      "type": "expansion",
+      "icon": "uds.svg"
+    }
+  },
+  {
+    "id": "urzas-legacy",
+    "name": "Urza's Legacy",
+    "playable": true,
+    "cardCount": 143,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "ulg",
+      "releasedAt": "1999-02-15",
+      "type": "expansion",
+      "icon": "ulg.svg"
+    }
+  },
+  {
+    "id": "urzas-saga",
+    "name": "Urza's Saga",
+    "playable": true,
+    "cardCount": 335,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "usg",
+      "releasedAt": "1998-10-12",
+      "type": "expansion",
+      "icon": "usg.svg"
+    }
+  },
+  {
+    "id": "vanguard",
+    "name": "Vanguard",
+    "playable": false,
+    "cardCount": 0,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "vintage-masters",
+    "name": "Vintage Masters",
+    "playable": false,
+    "cardCount": 325,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "visions",
+    "name": "Visions",
+    "playable": true,
+    "cardCount": 167,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "vis",
+      "releasedAt": "1997-02-03",
+      "type": "expansion",
+      "icon": "vis.svg"
+    }
+  },
+  {
+    "id": "war-of-the-spark",
+    "name": "War of the Spark",
+    "playable": true,
+    "cardCount": 265,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "war",
+      "releasedAt": "2019-05-03",
+      "type": "expansion",
+      "icon": "war.svg"
+    }
+  },
+  {
+    "id": "war-of-the-spark-mythic-edition",
+    "name": "War of the Spark Mythic Edition",
+    "playable": false,
+    "cardCount": 8,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "weatherlight",
+    "name": "Weatherlight",
+    "playable": true,
+    "cardCount": 167,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "set": {
+      "code": "wth",
+      "releasedAt": "1997-06-09",
+      "type": "expansion",
+      "icon": "wth.svg"
+    }
+  },
+  {
+    "id": "welcome-deck-2016",
+    "name": "Welcome Deck 2016",
+    "playable": false,
+    "cardCount": 16,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "welcome-deck-2017",
+    "name": "Welcome Deck 2017",
+    "playable": false,
+    "cardCount": 30,
+    "frame": {
+      "blank": "BlankCard-Smaller.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": null,
+    "excludedReason": "Disabled in the legacy manifest"
+  },
+  {
+    "id": "worldwake",
+    "name": "Worldwake",
+    "playable": true,
+    "cardCount": 145,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "wwk",
+      "releasedAt": "2010-02-05",
+      "type": "expansion",
+      "icon": "wwk.svg"
+    }
+  },
+  {
+    "id": "zendikar",
+    "name": "Zendikar",
+    "playable": true,
+    "cardCount": 234,
+    "frame": {
+      "blank": "SmallCardNoTransparency.svg",
+      "width": 223,
+      "height": 310
+    },
+    "art": {
+      "x1": 20,
+      "y1": 37,
+      "x2": 202,
+      "y2": 170
+    },
+    "set": {
+      "code": "zen",
+      "releasedAt": "2009-10-02",
+      "type": "expansion",
+      "icon": "zen.svg"
+    }
+  },
+  {
+    "id": "zendikar-expeditions",
+    "name": "Zendikar Expeditions",
+    "playable": true,
+    "cardCount": 45,
+    "frame": {
+      "blank": "SmallCardTransparency.svg",
+      "width": 223,
+      "height": 311
+    },
+    "art": {
+      "x1": 17,
+      "y1": 35,
+      "x2": 205,
+      "y2": 172
+    },
+    "set": {
+      "code": "exp",
+      "releasedAt": "2015-10-02",
+      "type": "masterpiece",
+      "icon": "exp.svg"
+    }
+  },
+  {
+    "id": "zendikar-rising",
+    "name": "Zendikar Rising",
+    "playable": true,
+    "cardCount": 270,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "znr",
+      "releasedAt": "2020-09-25",
+      "type": "expansion",
+      "icon": "znr.svg"
+    }
+  },
+  {
+    "id": "zendikar-rising-commander",
+    "name": "Zendikar Rising Commander",
+    "playable": true,
+    "cardCount": 140,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "znc",
+      "releasedAt": "2020-09-25",
+      "type": "commander",
+      "icon": "znc.svg"
+    }
+  },
+  {
+    "id": "zendikar-rising-expeditions",
+    "name": "Zendikar Rising Expeditions",
+    "playable": true,
+    "cardCount": 30,
+    "frame": {
+      "blank": "LargeCard.svg",
+      "width": 265,
+      "height": 370
+    },
+    "art": {
+      "x1": 21,
+      "y1": 42,
+      "x2": 243,
+      "y2": 205
+    },
+    "set": {
+      "code": "zne",
+      "releasedAt": "2020-09-25",
+      "type": "masterpiece",
+      "icon": "zne.svg"
+    }
+  }
+]

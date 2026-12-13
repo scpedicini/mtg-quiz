@@ -4,81 +4,87 @@ A dynamically generated Magic the Gathering card guessing game where you have to
 
 
 
-[![Demo](assets/demo.gif)](https://youtu.be/mYl4Ay8XPi8)
+[![Demo of the original version](docs/images/demo.gif)](https://youtu.be/mYl4Ay8XPi8)
+
+*A video of the original version; the screenshots below show the current one.*
 
 
 ## How does it work?
 
-*First the game shows you a random card from the selected edition:*
+Pick an edition, press Play, and the game shows the artwork of a random card from it. Type the card's name before the timer runs out; after two letters, suggestions narrow down as you type (with a physical keyboard, Tab fills in the first suggestion). Name it correctly, give up or run out of time, and the full card is revealed.
 
-![Blank card](assets/guess.png)
+<p>
+  <img src="docs/images/guess.webp" width="300" alt="A phone showing a card's artwork, the timer, a partly typed guess with suggestions, and the on-screen keyboard">
+  <img src="docs/images/answer.webp" width="300" alt="The same phone after the round, with the full card revealed and the answer in the field">
+</p>
 
+On a desktop everything sits in one column: edition, card, timer and guess.
 
-*As the time ticks down, the progress bar will indicate remaining time. If the time runs out, or you give up, it will reveal the card.*
+<img src="docs/images/desktop.webp" width="640" alt="The desktop layout: the edition picker above the card, the timer, guess field and suggestions below it">
 
-![Answered Card](assets/answer.png)
+After eight rounds, the cards flip to reveal your rank, from Chimney Imp to Planeswalker. **Play Again** clears your score and starts a fresh set of eight. **Play Forever** deals the next card and keeps updating your rank in the accuracy panel without interrupting you. Close the reveal to look at your last answer. **Next Card** then continues with your score intact.
 
-*After answering a set of questions, it will assign the player a ranking according to their proficiency.* 
+The game saves your totals in this browser and recalculates your rank when you return. **Reset score** in the accuracy panel starts the count over. If browser storage is unavailable, you can still play and keep score for the current visit.
 
+- 137 editions, from Limited Edition Alpha onwards, grouped by kind. On a desktop the picker also filters by name, set code or year; on a phone it opens as a sheet with a chip for each group.
+- On phones the card zooms in on its artwork while you guess, and the game's own keyboard replaces the phone's, so the card is never covered.
+- Card data is bundled with the game: the card lists come from the original version, enriched with [Scryfall](https://scryfall.com) metadata. The artwork and card images load from Scryfall's image servers as you play. During a round, the game preloads the next clue. The full card downloads only when the answer is revealed.
 
-You can also play the game online here:
-[MTG Quiz](https://mtg-quiz.specr.net)
+[Play MTG Quiz](https://mtg-quiz.specr.net/)
 
 ## Building the Project
 
 ### Prerequisites
-- Node.js (v12 or higher)
-- npm (comes with Node.js)
+- Node.js 22.18+, 24 or 26+ (`.nvmrc` selects 22; the data scripts run TypeScript directly, which needs 22.18)
+- pnpm 10.34.7, the version pinned in `package.json` (`npm install -g pnpm@10.34.7`; on Node 22/24 `corepack enable` also works, but Node 25+ no longer bundles Corepack)
 
-### Installation
-First, install the project dependencies:
+### Commands
 
 ```bash
-npm install
+pnpm install          # install dependencies
+pnpm dev              # Vite dev server on http://localhost:8266
+pnpm build            # type-check, then build to dist/
+pnpm preview          # serve dist/ on http://localhost:8267
+pnpm test             # Vitest unit tests (watch mode); pnpm test:run runs once
+pnpm e2e              # Playwright end-to-end tests (builds and previews first)
+pnpm check            # Biome format + lint with fixes
 ```
 
-### Build Commands
+### Browser tests
 
-Build the production version:
-```bash
-npm run build
-```
+Install the test browsers once with `pnpm exec playwright install chromium firefox webkit`, then run `pnpm e2e`. The suite builds the game, serves it on port 8267, and exercises phone, tablet and desktop layouts in Chromium, Firefox and WebKit. Playwright is pinned to 1.61.1 because in later versions WebKit fails while creating a page on macOS 14.
 
-Clean the build directory:
-```bash
-npm run clean
-```
+### Production build
 
-Clean and rebuild:
-```bash
-npm run clean-build
-```
+`pnpm build` produces the static site in `dist/`. Run `node scripts/check-build.mjs` to verify its files. Pushes to `prod` deploy the site with an atomic release switch and a live check. See [Deployment](docs/DEPLOYMENT.md) for local checks, first deployment and rollback.
 
-### Development
+The site icons and social previews are in `public/`. After editing the SVG icon, title or banner, run `node scripts/preview-images.mjs` with Playwright Chromium and ImageMagick installed. Review the generated files before committing them.
 
-The project uses Gulp for build tasks. The build process:
-- Minifies JavaScript files (main.js, editions.js)
-- Minifies CSS files
-- Minifies JSON card data files
-- Copies all assets and libraries to the build directory
+### Project layout
 
-To serve the built files locally for testing:
-```bash
-npm run serve
-```
+| Path | What's there |
+|---|---|
+| `index.html`, `src/main.ts` | The page and the code that wires it to the game |
+| `src/game/` | Game logic with no DOM: state machine, rounds and timer, guess matching, score and rankings |
+| `src/render/` | The card stage: frame, clue artwork and full card in one coordinate system |
+| `src/ui/` | Edition picker, guess field, on-screen keyboard, suggestion strip |
+| `src/data/` | Editions and one card pack per edition, generated by `pnpm data:update` |
+| `src/assets/` | SVG card frames, set symbols, fonts and banner images |
+| `tests/unit/`, `tests/e2e/` | Vitest and Playwright suites; `tests/MANUAL_CHECKS.md` is the real-device checklist |
 
-This will start a Python HTTP server on port 8000. Open http://localhost:8000 in your browser.
+### Card data
 
-Alternatively, you can use any static file server of your choice to serve the `build/` directory.
+`pnpm data:update` enriches the existing card packs from Scryfall: image links, card layouts and set details for the printings already listed, plus the set symbols. It's online and manual, never part of the build, and caches Scryfall's card and set responses in `tmp/` (`pnpm data:update --refresh` ignores the cache; set symbols are downloaded every time). It doesn't discover new editions or recreate a deleted pack. `pnpm data:verify` checks the packs offline (it doesn't check that images are reachable). Editions that can't be played are kept in `src/data/excluded/`.
 
-### Production Deployment
+## Credits and licence
 
-After running `npm run build`, the entire `build/` directory contains all the files needed for deployment. Simply upload the contents of the `build/` directory to your web server.
+The code is licensed under GPL-3.0-only (see `LICENSE`). Cinzel and Crimson Pro are under the SIL Open Font License (licences in [public/fonts/](public/fonts/)). The title font, Satans (`src/assets/satans.woff2`), is credited to Mickey Rossi (Loveless). Card metadata and images are served by Scryfall. Magic: The Gathering is © Wizards of the Coast; each card's illustration is credited to its artist on the card, and rights remain with their respective holders. This is unofficial fan content, not approved or endorsed by Wizards of the Coast.
 
-# TODO 
+# TODO
 
 - [ ] Ability to post high-scores
-- [ ] Account for on-screen keyboard for mobiles
+- [X] Keep the score and ranking between visits
+- [X] On-screen card-name keyboard for phones and tablets
 - [X] Fix autocomplete on mobiles
-- [X] Hyperlink canvas to link to WOTC site for card
-- [ ] Retry on images that have been removed by WOTC (using md5 hash b0284f3a137f1d8040f3a6d5055b307a) 
+- [X] Hyperlink the card to its page
+- [X] Edition picker with set symbols, grouped and searchable

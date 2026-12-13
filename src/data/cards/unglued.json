@@ -1,0 +1,701 @@
+{
+ "edition": "Unglued",
+ "cards": [
+  {
+   "name": "Ashnod's Coupon",
+   "scryfallId": "d420010f-5389-4aa2-a5f8-d9631249679a",
+   "multiverseId": 9769,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/4/d420010f-5389-4aa2-a5f8-d9631249679a.jpg?1783946420",
+   "image": "https://cards.scryfall.io/large/front/d/4/d420010f-5389-4aa2-a5f8-d9631249679a.jpg?1783946420",
+   "layout": "normal"
+  },
+  {
+   "name": "B.F.M. (Big Furry Monster)",
+   "scryfallId": "a9f9c279-e382-4feb-9575-196e7cf5d7dc",
+   "multiverseId": 9780,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/9/a9f9c279-e382-4feb-9575-196e7cf5d7dc.jpg?1783946432",
+   "image": "https://cards.scryfall.io/large/front/a/9/a9f9c279-e382-4feb-9575-196e7cf5d7dc.jpg?1783946432",
+   "layout": "normal"
+  },
+  {
+   "name": "Blacker Lotus",
+   "scryfallId": "4c85d097-e87b-41ee-93c6-0e54ec41b174",
+   "multiverseId": 9764,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/4/c/4c85d097-e87b-41ee-93c6-0e54ec41b174.jpg?1783946421",
+   "image": "https://cards.scryfall.io/large/front/4/c/4c85d097-e87b-41ee-93c6-0e54ec41b174.jpg?1783946421",
+   "layout": "normal"
+  },
+  {
+   "name": "Bronze Calendar",
+   "scryfallId": "21943fe2-3eeb-441a-a3ae-99866c6e76bd",
+   "multiverseId": 9730,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/1/21943fe2-3eeb-441a-a3ae-99866c6e76bd.jpg?1783946421",
+   "image": "https://cards.scryfall.io/large/front/2/1/21943fe2-3eeb-441a-a3ae-99866c6e76bd.jpg?1783946421",
+   "layout": "normal"
+  },
+  {
+   "name": "Bureaucracy",
+   "scryfallId": "43417d07-725e-4c3d-99d2-bbbfbdeee770",
+   "multiverseId": 9778,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/4/3/43417d07-725e-4c3d-99d2-bbbfbdeee770.jpg?1783946434",
+   "image": "https://cards.scryfall.io/large/front/4/3/43417d07-725e-4c3d-99d2-bbbfbdeee770.jpg?1783946434",
+   "layout": "normal"
+  },
+  {
+   "name": "Burning Cinder Fury of Crimson Chaos Fire",
+   "scryfallId": "17ed4800-dc0f-4681-9ae6-74bd0018e8dc",
+   "multiverseId": 9783,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/7/17ed4800-dc0f-4681-9ae6-74bd0018e8dc.jpg?1783946428",
+   "image": "https://cards.scryfall.io/large/front/1/7/17ed4800-dc0f-4681-9ae6-74bd0018e8dc.jpg?1783946428",
+   "layout": "normal"
+  },
+  {
+   "name": "Cardboard Carapace",
+   "scryfallId": "059fc73f-7a00-4014-9e92-75765798cf2d",
+   "multiverseId": 9762,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/0/5/059fc73f-7a00-4014-9e92-75765798cf2d.jpg?1783946424",
+   "image": "https://cards.scryfall.io/large/front/0/5/059fc73f-7a00-4014-9e92-75765798cf2d.jpg?1783946424",
+   "layout": "normal"
+  },
+  {
+   "name": "Censorship",
+   "scryfallId": "e24d4fba-cf12-4ad3-bca3-6824dbc639af",
+   "multiverseId": 9747,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/2/e24d4fba-cf12-4ad3-bca3-6824dbc639af.jpg?1783946435",
+   "image": "https://cards.scryfall.io/large/front/e/2/e24d4fba-cf12-4ad3-bca3-6824dbc639af.jpg?1783946435",
+   "layout": "normal"
+  },
+  {
+   "name": "Chaos Confetti",
+   "scryfallId": "a5cee00a-5ab5-43c3-8017-db20d37e69c4",
+   "multiverseId": 5712,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/5/a5cee00a-5ab5-43c3-8017-db20d37e69c4.jpg?1783946420",
+   "image": "https://cards.scryfall.io/large/front/a/5/a5cee00a-5ab5-43c3-8017-db20d37e69c4.jpg?1783946420",
+   "layout": "normal"
+  },
+  {
+   "name": "Charm School",
+   "scryfallId": "93b690ef-9fcb-42be-bbee-6aad516534a5",
+   "multiverseId": 9741,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/9/3/93b690ef-9fcb-42be-bbee-6aad516534a5.jpg?1783946438",
+   "image": "https://cards.scryfall.io/large/front/9/3/93b690ef-9fcb-42be-bbee-6aad516534a5.jpg?1783946438",
+   "layout": "normal"
+  },
+  {
+   "name": "Checks and Balances",
+   "scryfallId": "cc70457a-34dc-48a1-8643-4a78c1e6f2d3",
+   "multiverseId": 9746,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/c/cc70457a-34dc-48a1-8643-4a78c1e6f2d3.jpg?1783946434",
+   "image": "https://cards.scryfall.io/large/front/c/c/cc70457a-34dc-48a1-8643-4a78c1e6f2d3.jpg?1783946434",
+   "layout": "normal"
+  },
+  {
+   "name": "Chicken à la King",
+   "scryfallId": "3fcefcab-8988-47e8-89bb-9b76f14c9d8b",
+   "multiverseId": 9749,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/3/f/3fcefcab-8988-47e8-89bb-9b76f14c9d8b.jpg?1783946434",
+   "image": "https://cards.scryfall.io/large/front/3/f/3fcefcab-8988-47e8-89bb-9b76f14c9d8b.jpg?1783946434",
+   "layout": "normal"
+  },
+  {
+   "name": "Chicken Egg",
+   "scryfallId": "640ac565-331b-47e2-b2af-a8a94a96488a",
+   "multiverseId": 9667,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/4/640ac565-331b-47e2-b2af-a8a94a96488a.jpg?1783946428",
+   "image": "https://cards.scryfall.io/large/front/6/4/640ac565-331b-47e2-b2af-a8a94a96488a.jpg?1783946428",
+   "layout": "normal"
+  },
+  {
+   "name": "Clam Session",
+   "scryfallId": "1c2953cd-1b7e-41aa-959f-fb7ba2964bfb",
+   "multiverseId": 5824,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/c/1c2953cd-1b7e-41aa-959f-fb7ba2964bfb.jpg?1783946433",
+   "image": "https://cards.scryfall.io/large/front/1/c/1c2953cd-1b7e-41aa-959f-fb7ba2964bfb.jpg?1783946433",
+   "layout": "normal"
+  },
+  {
+   "name": "Clam-I-Am",
+   "scryfallId": "b57e1b62-df2b-48dc-9cb1-d86c9d3ab986",
+   "multiverseId": 5770,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/5/b57e1b62-df2b-48dc-9cb1-d86c9d3ab986.jpg?1783946433",
+   "image": "https://cards.scryfall.io/large/front/b/5/b57e1b62-df2b-48dc-9cb1-d86c9d3ab986.jpg?1783946433",
+   "layout": "normal"
+  },
+  {
+   "name": "Clambassadors",
+   "scryfallId": "349ba052-10f7-4612-91b7-a1528c188ec3",
+   "multiverseId": 5763,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/3/4/349ba052-10f7-4612-91b7-a1528c188ec3.jpg?1783946435",
+   "image": "https://cards.scryfall.io/large/front/3/4/349ba052-10f7-4612-91b7-a1528c188ec3.jpg?1783946435",
+   "layout": "normal"
+  },
+  {
+   "name": "Clay Pigeon",
+   "scryfallId": "4dfacc30-0acc-4b2d-bc7b-6ff72afc1077",
+   "multiverseId": 9766,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/4/d/4dfacc30-0acc-4b2d-bc7b-6ff72afc1077.jpg?1783946420",
+   "image": "https://cards.scryfall.io/large/front/4/d/4dfacc30-0acc-4b2d-bc7b-6ff72afc1077.jpg?1783946420",
+   "layout": "normal"
+  },
+  {
+   "name": "Common Courtesy",
+   "scryfallId": "9ad6b646-a2b2-4817-856c-580a5953d87e",
+   "multiverseId": 9748,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/9/a/9ad6b646-a2b2-4817-856c-580a5953d87e.jpg?1783946433",
+   "image": "https://cards.scryfall.io/large/front/9/a/9ad6b646-a2b2-4817-856c-580a5953d87e.jpg?1783946433",
+   "layout": "normal"
+  },
+  {
+   "name": "Deadhead",
+   "scryfallId": "cdb3998e-b4a1-4dd1-8e12-24579ec8938b",
+   "multiverseId": 5839,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/d/cdb3998e-b4a1-4dd1-8e12-24579ec8938b.jpg?1783946431",
+   "image": "https://cards.scryfall.io/large/front/c/d/cdb3998e-b4a1-4dd1-8e12-24579ec8938b.jpg?1783946431",
+   "layout": "normal"
+  },
+  {
+   "name": "Denied!",
+   "scryfallId": "1285c125-e145-4565-a029-352ac6adf688",
+   "multiverseId": 5800,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/2/1285c125-e145-4565-a029-352ac6adf688.jpg?1783946434",
+   "image": "https://cards.scryfall.io/large/front/1/2/1285c125-e145-4565-a029-352ac6adf688.jpg?1783946434",
+   "layout": "normal"
+  },
+  {
+   "name": "Double Cross",
+   "scryfallId": "e8f90e34-3736-42ed-aade-e31247b3472d",
+   "multiverseId": 5846,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/8/e8f90e34-3736-42ed-aade-e31247b3472d.jpg?1783946431",
+   "image": "https://cards.scryfall.io/large/front/e/8/e8f90e34-3736-42ed-aade-e31247b3472d.jpg?1783946431",
+   "layout": "normal"
+  },
+  {
+   "name": "Double Deal",
+   "scryfallId": "ed8b3def-30ee-4dd2-9a25-ecf7d5663f96",
+   "multiverseId": 8812,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/d/ed8b3def-30ee-4dd2-9a25-ecf7d5663f96.jpg?1783946428",
+   "image": "https://cards.scryfall.io/large/front/e/d/ed8b3def-30ee-4dd2-9a25-ecf7d5663f96.jpg?1783946428",
+   "layout": "normal"
+  },
+  {
+   "name": "Double Dip",
+   "scryfallId": "ebbdbd92-ec36-4fe9-b75d-13f55574db5e",
+   "multiverseId": 5726,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/b/ebbdbd92-ec36-4fe9-b75d-13f55574db5e.jpg?1783946439",
+   "image": "https://cards.scryfall.io/large/front/e/b/ebbdbd92-ec36-4fe9-b75d-13f55574db5e.jpg?1783946439",
+   "layout": "normal"
+  },
+  {
+   "name": "Double Play",
+   "scryfallId": "e35c66e0-0ca8-447f-b8d9-b03ce7ffaf7f",
+   "multiverseId": 9895,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/3/e35c66e0-0ca8-447f-b8d9-b03ce7ffaf7f.jpg?1783946424",
+   "image": "https://cards.scryfall.io/large/front/e/3/e35c66e0-0ca8-447f-b8d9-b03ce7ffaf7f.jpg?1783946424",
+   "layout": "normal"
+  },
+  {
+   "name": "Double Take",
+   "scryfallId": "71941f1f-b41e-4ec9-a7c6-61eccaa47b0e",
+   "multiverseId": 9894,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/7/1/71941f1f-b41e-4ec9-a7c6-61eccaa47b0e.jpg?1783946432",
+   "image": "https://cards.scryfall.io/large/front/7/1/71941f1f-b41e-4ec9-a7c6-61eccaa47b0e.jpg?1783946432",
+   "layout": "normal"
+  },
+  {
+   "name": "Elvish Impersonators",
+   "scryfallId": "922663f0-f444-4364-a706-eb6b91ac36ef",
+   "multiverseId": 9669,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/9/2/922663f0-f444-4364-a706-eb6b91ac36ef.jpg?1783946424",
+   "image": "https://cards.scryfall.io/large/front/9/2/922663f0-f444-4364-a706-eb6b91ac36ef.jpg?1783946424",
+   "layout": "normal"
+  },
+  {
+   "name": "Flock of Rabid Sheep",
+   "scryfallId": "1ce65cbd-e2cf-4fbf-8424-287cd87c97f1",
+   "multiverseId": 9759,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/c/1ce65cbd-e2cf-4fbf-8424-287cd87c97f1.jpg?1783946424",
+   "image": "https://cards.scryfall.io/large/front/1/c/1ce65cbd-e2cf-4fbf-8424-287cd87c97f1.jpg?1783946424",
+   "layout": "normal"
+  },
+  {
+   "name": "Forest",
+   "scryfallId": "b3ed8a17-ce32-4100-8ffc-fb8af1c35142",
+   "multiverseId": 9683,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/3/b3ed8a17-ce32-4100-8ffc-fb8af1c35142.jpg?1783946416",
+   "image": "https://cards.scryfall.io/large/front/b/3/b3ed8a17-ce32-4100-8ffc-fb8af1c35142.jpg?1783946416",
+   "layout": "normal"
+  },
+  {
+   "name": "Fowl Play",
+   "scryfallId": "2303a4e0-b8eb-4e8b-bc62-507eee52e7bc",
+   "multiverseId": 5822,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/3/2303a4e0-b8eb-4e8b-bc62-507eee52e7bc.jpg?1783946433",
+   "image": "https://cards.scryfall.io/large/front/2/3/2303a4e0-b8eb-4e8b-bc62-507eee52e7bc.jpg?1783946433",
+   "layout": "normal"
+  },
+  {
+   "name": "Free-for-All",
+   "scryfallId": "630efac8-3033-4c2d-9127-b3b2f78bb136",
+   "multiverseId": 9775,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/3/630efac8-3033-4c2d-9127-b3b2f78bb136.jpg?1783946431",
+   "image": "https://cards.scryfall.io/large/front/6/3/630efac8-3033-4c2d-9127-b3b2f78bb136.jpg?1783946431",
+   "layout": "normal"
+  },
+  {
+   "name": "Free-Range Chicken",
+   "scryfallId": "e59e6414-62ac-427e-8e37-690ed401b4dd",
+   "multiverseId": 9675,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/5/e59e6414-62ac-427e-8e37-690ed401b4dd.jpg?1783946424",
+   "image": "https://cards.scryfall.io/large/front/e/5/e59e6414-62ac-427e-8e37-690ed401b4dd.jpg?1783946424",
+   "layout": "normal"
+  },
+  {
+   "name": "Gerrymandering",
+   "scryfallId": "aea8ab0f-6898-4312-9989-915d6357515f",
+   "multiverseId": 9761,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/e/aea8ab0f-6898-4312-9989-915d6357515f.jpg?1783946423",
+   "image": "https://cards.scryfall.io/large/front/a/e/aea8ab0f-6898-4312-9989-915d6357515f.jpg?1783946423",
+   "layout": "normal"
+  },
+  {
+   "name": "Get a Life",
+   "scryfallId": "2757b582-d995-45f9-9482-0792b0f0784d",
+   "multiverseId": 9743,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/7/2757b582-d995-45f9-9482-0792b0f0784d.jpg?1783946438",
+   "image": "https://cards.scryfall.io/large/front/2/7/2757b582-d995-45f9-9482-0792b0f0784d.jpg?1783946438",
+   "layout": "normal"
+  },
+  {
+   "name": "Ghazbán Ogress",
+   "scryfallId": "17c18690-cf8c-4006-a981-6258d18ba538",
+   "multiverseId": 9668,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/7/17c18690-cf8c-4006-a981-6258d18ba538.jpg?1783946423",
+   "image": "https://cards.scryfall.io/large/front/1/7/17c18690-cf8c-4006-a981-6258d18ba538.jpg?1783946423",
+   "layout": "normal"
+  },
+  {
+   "name": "Giant Fan",
+   "scryfallId": "1cdb8678-3c0c-4ee3-aeff-52a4db4e09c4",
+   "multiverseId": 9767,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/c/1cdb8678-3c0c-4ee3-aeff-52a4db4e09c4.jpg?1783946419",
+   "image": "https://cards.scryfall.io/large/front/1/c/1cdb8678-3c0c-4ee3-aeff-52a4db4e09c4.jpg?1783946419",
+   "layout": "normal"
+  },
+  {
+   "name": "Goblin Bookie",
+   "scryfallId": "dc880e76-1e92-4af1-b89f-b5a2b60b86f0",
+   "multiverseId": 9665,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/c/dc880e76-1e92-4af1-b89f-b5a2b60b86f0.jpg?1783946428",
+   "image": "https://cards.scryfall.io/large/front/d/c/dc880e76-1e92-4af1-b89f-b5a2b60b86f0.jpg?1783946428",
+   "layout": "normal"
+  },
+  {
+   "name": "Goblin Bowling Team",
+   "scryfallId": "00325992-ec1c-469a-8df0-ffb9a197d221",
+   "multiverseId": 9666,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/0/0/00325992-ec1c-469a-8df0-ffb9a197d221.jpg?1783946426",
+   "image": "https://cards.scryfall.io/large/front/0/0/00325992-ec1c-469a-8df0-ffb9a197d221.jpg?1783946426",
+   "layout": "normal"
+  },
+  {
+   "name": "Goblin Tutor",
+   "scryfallId": "23bc822d-a028-4162-bf23-6ff4b9f43688",
+   "multiverseId": 9755,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/3/23bc822d-a028-4162-bf23-6ff4b9f43688.jpg?1783946428",
+   "image": "https://cards.scryfall.io/large/front/2/3/23bc822d-a028-4162-bf23-6ff4b9f43688.jpg?1783946428",
+   "layout": "normal"
+  },
+  {
+   "name": "Growth Spurt",
+   "scryfallId": "2905accf-ea94-48fa-8dbe-b4a7dd57a277",
+   "multiverseId": 9671,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/9/2905accf-ea94-48fa-8dbe-b4a7dd57a277.jpg?1783946423",
+   "image": "https://cards.scryfall.io/large/front/2/9/2905accf-ea94-48fa-8dbe-b4a7dd57a277.jpg?1783946423",
+   "layout": "normal"
+  },
+  {
+   "name": "Gus",
+   "scryfallId": "d9b05428-d9f3-42ec-bef4-286f1ad06901",
+   "multiverseId": 9670,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/9/d9b05428-d9f3-42ec-bef4-286f1ad06901.jpg?1783946422",
+   "image": "https://cards.scryfall.io/large/front/d/9/d9b05428-d9f3-42ec-bef4-286f1ad06901.jpg?1783946422",
+   "layout": "normal"
+  },
+  {
+   "name": "Handcuffs",
+   "scryfallId": "08ae92f5-4219-4194-b152-c2b2653aef3f",
+   "multiverseId": 9751,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/0/8/08ae92f5-4219-4194-b152-c2b2653aef3f.jpg?1783946430",
+   "image": "https://cards.scryfall.io/large/front/0/8/08ae92f5-4219-4194-b152-c2b2653aef3f.jpg?1783946430",
+   "layout": "normal"
+  },
+  {
+   "name": "Hungry Hungry Heifer",
+   "scryfallId": "3a17ecb8-cf64-420a-9038-609bfdb4c669",
+   "multiverseId": 9843,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/3/a/3a17ecb8-cf64-420a-9038-609bfdb4c669.jpg?1783946421",
+   "image": "https://cards.scryfall.io/large/front/3/a/3a17ecb8-cf64-420a-9038-609bfdb4c669.jpg?1783946421",
+   "layout": "normal"
+  },
+  {
+   "name": "Hurloon Wrangler",
+   "scryfallId": "d957abcb-ba56-42b4-9316-f30ac821ecf9",
+   "multiverseId": 8904,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/9/d957abcb-ba56-42b4-9316-f30ac821ecf9.jpg?1783946427",
+   "image": "https://cards.scryfall.io/large/front/d/9/d957abcb-ba56-42b4-9316-f30ac821ecf9.jpg?1783946427",
+   "layout": "normal"
+  },
+  {
+   "name": "I'm Rubber, You're Glue",
+   "scryfallId": "5979237f-ff41-4e87-b2e4-d09b81eca2dc",
+   "multiverseId": 9774,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/9/5979237f-ff41-4e87-b2e4-d09b81eca2dc.jpg?1783946438",
+   "image": "https://cards.scryfall.io/large/front/5/9/5979237f-ff41-4e87-b2e4-d09b81eca2dc.jpg?1783946438",
+   "layout": "normal"
+  },
+  {
+   "name": "Incoming!",
+   "scryfallId": "573cf5e6-35ee-4eb6-990a-524ba7335797",
+   "multiverseId": 9788,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/7/573cf5e6-35ee-4eb6-990a-524ba7335797.jpg?1783946422",
+   "image": "https://cards.scryfall.io/large/front/5/7/573cf5e6-35ee-4eb6-990a-524ba7335797.jpg?1783946422",
+   "layout": "normal"
+  },
+  {
+   "name": "Infernal Spawn of Evil",
+   "scryfallId": "99711b5b-3cb2-4d57-ac9a-f43cc86a7ca9",
+   "multiverseId": 9779,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/9/9/99711b5b-3cb2-4d57-ac9a-f43cc86a7ca9.jpg?1783946430",
+   "image": "https://cards.scryfall.io/large/front/9/9/99711b5b-3cb2-4d57-ac9a-f43cc86a7ca9.jpg?1783946430",
+   "layout": "normal"
+  },
+  {
+   "name": "Island",
+   "scryfallId": "547f89f2-30a0-493a-914e-6251d2574099",
+   "multiverseId": 9677,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/4/547f89f2-30a0-493a-914e-6251d2574099.jpg?1783946416",
+   "image": "https://cards.scryfall.io/large/front/5/4/547f89f2-30a0-493a-914e-6251d2574099.jpg?1783946416",
+   "layout": "normal"
+  },
+  {
+   "name": "Jack-in-the-Mox",
+   "scryfallId": "1834ac92-8b4e-4442-a834-acd580e1ef99",
+   "multiverseId": 9729,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/8/1834ac92-8b4e-4442-a834-acd580e1ef99.jpg?1783946419",
+   "image": "https://cards.scryfall.io/large/front/1/8/1834ac92-8b4e-4442-a834-acd580e1ef99.jpg?1783946419",
+   "layout": "normal"
+  },
+  {
+   "name": "Jalum Grifter",
+   "scryfallId": "9b5d0ead-7798-49a2-8106-418db1d4fd69",
+   "multiverseId": 9782,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/9/b/9b5d0ead-7798-49a2-8106-418db1d4fd69.jpg?1783946426",
+   "image": "https://cards.scryfall.io/large/front/9/b/9b5d0ead-7798-49a2-8106-418db1d4fd69.jpg?1783946426",
+   "layout": "normal"
+  },
+  {
+   "name": "Jester's Sombrero",
+   "scryfallId": "6e68f012-307f-4ffb-909e-1284fb39e64f",
+   "multiverseId": 9739,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/e/6e68f012-307f-4ffb-909e-1284fb39e64f.jpg?1783946419",
+   "image": "https://cards.scryfall.io/large/front/6/e/6e68f012-307f-4ffb-909e-1284fb39e64f.jpg?1783946419",
+   "layout": "normal"
+  },
+  {
+   "name": "Jumbo Imp",
+   "scryfallId": "a135b61b-eb8c-44d7-8227-bd268c3ca463",
+   "multiverseId": 9750,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/1/a135b61b-eb8c-44d7-8227-bd268c3ca463.jpg?1783946429",
+   "image": "https://cards.scryfall.io/large/front/a/1/a135b61b-eb8c-44d7-8227-bd268c3ca463.jpg?1783946429",
+   "layout": "normal"
+  },
+  {
+   "name": "Knight of the Hokey Pokey",
+   "scryfallId": "bd53daa7-9130-4187-9e53-1075c6ab67d0",
+   "multiverseId": 9742,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/d/bd53daa7-9130-4187-9e53-1075c6ab67d0.jpg?1783946437",
+   "image": "https://cards.scryfall.io/large/front/b/d/bd53daa7-9130-4187-9e53-1075c6ab67d0.jpg?1783946437",
+   "layout": "normal"
+  },
+  {
+   "name": "Krazy Kow",
+   "scryfallId": "e978fdf7-2243-49d0-b265-a3287f19b17d",
+   "multiverseId": 9758,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/9/e978fdf7-2243-49d0-b265-a3287f19b17d.jpg?1783946426",
+   "image": "https://cards.scryfall.io/large/front/e/9/e978fdf7-2243-49d0-b265-a3287f19b17d.jpg?1783946426",
+   "layout": "normal"
+  },
+  {
+   "name": "Landfill",
+   "scryfallId": "3ef5452d-b5cb-4772-a5ac-1b4c976e03a5",
+   "multiverseId": 9785,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/3/e/3ef5452d-b5cb-4772-a5ac-1b4c976e03a5.jpg?1783946425",
+   "image": "https://cards.scryfall.io/large/front/3/e/3ef5452d-b5cb-4772-a5ac-1b4c976e03a5.jpg?1783946425",
+   "layout": "normal"
+  },
+  {
+   "name": "Lexivore",
+   "scryfallId": "b39db7a3-028e-4c01-8ff9-64d2a1397379",
+   "multiverseId": 9760,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/3/b39db7a3-028e-4c01-8ff9-64d2a1397379.jpg?1783946436",
+   "image": "https://cards.scryfall.io/large/front/b/3/b39db7a3-028e-4c01-8ff9-64d2a1397379.jpg?1783946436",
+   "layout": "normal"
+  },
+  {
+   "name": "Look at Me, I'm the DCI",
+   "scryfallId": "14fb0d87-b086-4546-8f7f-786cb0b7b2f5",
+   "multiverseId": 9771,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/4/14fb0d87-b086-4546-8f7f-786cb0b7b2f5.jpg?1783946437",
+   "image": "https://cards.scryfall.io/large/front/1/4/14fb0d87-b086-4546-8f7f-786cb0b7b2f5.jpg?1783946437",
+   "layout": "normal"
+  },
+  {
+   "name": "Mesa Chicken",
+   "scryfallId": "cfd1edbc-ea37-42c4-8fb9-deac011372b5",
+   "multiverseId": 5725,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/f/cfd1edbc-ea37-42c4-8fb9-deac011372b5.jpg?1783946436",
+   "image": "https://cards.scryfall.io/large/front/c/f/cfd1edbc-ea37-42c4-8fb9-deac011372b5.jpg?1783946436",
+   "layout": "normal"
+  },
+  {
+   "name": "Mine, Mine, Mine!",
+   "scryfallId": "a91f28e0-867a-4713-955d-582201af63ae",
+   "multiverseId": 9787,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/9/a91f28e0-867a-4713-955d-582201af63ae.jpg?1783946422",
+   "image": "https://cards.scryfall.io/large/front/a/9/a91f28e0-867a-4713-955d-582201af63ae.jpg?1783946422",
+   "layout": "normal"
+  },
+  {
+   "name": "Mirror Mirror",
+   "scryfallId": "2abf208d-5fe6-4030-a19d-7505832dab3b",
+   "multiverseId": 9765,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/2/a/2abf208d-5fe6-4030-a19d-7505832dab3b.jpg?1783946419",
+   "image": "https://cards.scryfall.io/large/front/2/a/2abf208d-5fe6-4030-a19d-7505832dab3b.jpg?1783946419",
+   "layout": "normal"
+  },
+  {
+   "name": "Miss Demeanor",
+   "scryfallId": "747ff5d4-69cd-447e-a18d-edcf583d0539",
+   "multiverseId": 9745,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/7/4/747ff5d4-69cd-447e-a18d-edcf583d0539.jpg?1783946436",
+   "image": "https://cards.scryfall.io/large/front/7/4/747ff5d4-69cd-447e-a18d-edcf583d0539.jpg?1783946436",
+   "layout": "normal"
+  },
+  {
+   "name": "Mountain",
+   "scryfallId": "8e3c2e1a-181e-4275-ad09-51c9de039d32",
+   "multiverseId": 9707,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/8/e/8e3c2e1a-181e-4275-ad09-51c9de039d32.jpg?1783946416",
+   "image": "https://cards.scryfall.io/large/front/8/e/8e3c2e1a-181e-4275-ad09-51c9de039d32.jpg?1783946416",
+   "layout": "normal"
+  },
+  {
+   "name": "Once More with Feeling",
+   "scryfallId": "ba42881b-9275-4b54-a17f-dec87d21a270",
+   "multiverseId": 9772,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/a/ba42881b-9275-4b54-a17f-dec87d21a270.jpg?1783946436",
+   "image": "https://cards.scryfall.io/large/front/b/a/ba42881b-9275-4b54-a17f-dec87d21a270.jpg?1783946436",
+   "layout": "normal"
+  },
+  {
+   "name": "Organ Harvest",
+   "scryfallId": "05213eec-322f-4bc7-b607-217290447f40",
+   "multiverseId": 9752,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/0/5/05213eec-322f-4bc7-b607-217290447f40.jpg?1783946429",
+   "image": "https://cards.scryfall.io/large/front/0/5/05213eec-322f-4bc7-b607-217290447f40.jpg?1783946429",
+   "layout": "normal"
+  },
+  {
+   "name": "Ow",
+   "scryfallId": "dd26c2a6-7b08-4de6-afbf-e34d321995ab",
+   "multiverseId": 9781,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/d/dd26c2a6-7b08-4de6-afbf-e34d321995ab.jpg?1783946429",
+   "image": "https://cards.scryfall.io/large/front/d/d/dd26c2a6-7b08-4de6-afbf-e34d321995ab.jpg?1783946429",
+   "layout": "normal"
+  },
+  {
+   "name": "Paper Tiger",
+   "scryfallId": "6d1cb9ab-512e-4bb1-8d77-37a0b2d3e7f8",
+   "multiverseId": 5705,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/d/6d1cb9ab-512e-4bb1-8d77-37a0b2d3e7f8.jpg?1783946418",
+   "image": "https://cards.scryfall.io/large/front/6/d/6d1cb9ab-512e-4bb1-8d77-37a0b2d3e7f8.jpg?1783946418",
+   "layout": "normal"
+  },
+  {
+   "name": "Plains",
+   "scryfallId": "cb382733-ff3d-43e2-9b1e-efa2f7c28173",
+   "multiverseId": 9680,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/b/cb382733-ff3d-43e2-9b1e-efa2f7c28173.jpg?1783946417",
+   "image": "https://cards.scryfall.io/large/front/c/b/cb382733-ff3d-43e2-9b1e-efa2f7c28173.jpg?1783946417",
+   "layout": "normal"
+  },
+  {
+   "name": "Poultrygeist",
+   "scryfallId": "c6bec883-a2e0-49a5-8cdd-2755c0963a2d",
+   "multiverseId": 5864,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/6/c6bec883-a2e0-49a5-8cdd-2755c0963a2d.jpg?1783946428",
+   "image": "https://cards.scryfall.io/large/front/c/6/c6bec883-a2e0-49a5-8cdd-2755c0963a2d.jpg?1783946428",
+   "layout": "normal"
+  },
+  {
+   "name": "Prismatic Wardrobe",
+   "scryfallId": "79624ebe-7110-486d-82ff-b64c662dc6de",
+   "multiverseId": 9744,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/7/9/79624ebe-7110-486d-82ff-b64c662dc6de.jpg?1783946436",
+   "image": "https://cards.scryfall.io/large/front/7/9/79624ebe-7110-486d-82ff-b64c662dc6de.jpg?1783946436",
+   "layout": "normal"
+  },
+  {
+   "name": "Psychic Network",
+   "scryfallId": "60dfba09-9e75-4fb9-a163-40e3149f7785",
+   "multiverseId": 9777,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/0/60dfba09-9e75-4fb9-a163-40e3149f7785.jpg?1783946432",
+   "image": "https://cards.scryfall.io/large/front/6/0/60dfba09-9e75-4fb9-a163-40e3149f7785.jpg?1783946432",
+   "layout": "normal"
+  },
+  {
+   "name": "Ricochet",
+   "scryfallId": "ea993e57-b72f-48f8-9132-0693f2e78ce4",
+   "multiverseId": 9756,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/a/ea993e57-b72f-48f8-9132-0693f2e78ce4.jpg?1783946425",
+   "image": "https://cards.scryfall.io/large/front/e/a/ea993e57-b72f-48f8-9132-0693f2e78ce4.jpg?1783946425",
+   "layout": "normal"
+  },
+  {
+   "name": "Rock Lobster",
+   "scryfallId": "5ba96c2a-9ccf-4b28-8af5-f8c221fc6823",
+   "multiverseId": 5648,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/5/b/5ba96c2a-9ccf-4b28-8af5-f8c221fc6823.jpg?1783946417",
+   "image": "https://cards.scryfall.io/large/front/5/b/5ba96c2a-9ccf-4b28-8af5-f8c221fc6823.jpg?1783946417",
+   "layout": "normal"
+  },
+  {
+   "name": "Scissors Lizard",
+   "scryfallId": "c7b3502d-5519-4254-b946-226edc3bd7e4",
+   "multiverseId": 5698,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/c/7/c7b3502d-5519-4254-b946-226edc3bd7e4.jpg?1783946418",
+   "image": "https://cards.scryfall.io/large/front/c/7/c7b3502d-5519-4254-b946-226edc3bd7e4.jpg?1783946418",
+   "layout": "normal"
+  },
+  {
+   "name": "Sex Appeal",
+   "scryfallId": "97cfc18c-ed01-4016-86a2-162d7bc1bf33",
+   "multiverseId": 5755,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/9/7/97cfc18c-ed01-4016-86a2-162d7bc1bf33.jpg?1783946435",
+   "image": "https://cards.scryfall.io/large/front/9/7/97cfc18c-ed01-4016-86a2-162d7bc1bf33.jpg?1783946435",
+   "layout": "normal"
+  },
+  {
+   "name": "Sorry",
+   "scryfallId": "14606012-d57b-4fe7-908b-b5cfc272994b",
+   "multiverseId": 9776,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/1/4/14606012-d57b-4fe7-908b-b5cfc272994b.jpg?1783946431",
+   "image": "https://cards.scryfall.io/large/front/1/4/14606012-d57b-4fe7-908b-b5cfc272994b.jpg?1783946431",
+   "layout": "normal"
+  },
+  {
+   "name": "Spark Fiend",
+   "scryfallId": "ea73a7ef-e9da-4d5b-aa4d-a953cbacd6c2",
+   "multiverseId": 9754,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/a/ea73a7ef-e9da-4d5b-aa4d-a953cbacd6c2.jpg?1783946425",
+   "image": "https://cards.scryfall.io/large/front/e/a/ea73a7ef-e9da-4d5b-aa4d-a953cbacd6c2.jpg?1783946425",
+   "layout": "normal"
+  },
+  {
+   "name": "Spatula of the Ages",
+   "scryfallId": "777d1435-bde3-46f7-a35d-2a663e05fb97",
+   "multiverseId": 9740,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/7/7/777d1435-bde3-46f7-a35d-2a663e05fb97.jpg?1783946417",
+   "image": "https://cards.scryfall.io/large/front/7/7/777d1435-bde3-46f7-a35d-2a663e05fb97.jpg?1783946417",
+   "layout": "normal"
+  },
+  {
+   "name": "Squirrel Farm",
+   "scryfallId": "987ddd67-305a-4c95-9f1a-17eeeb058aaa",
+   "multiverseId": 9789,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/9/8/987ddd67-305a-4c95-9f1a-17eeeb058aaa.jpg?1783946423",
+   "image": "https://cards.scryfall.io/large/front/9/8/987ddd67-305a-4c95-9f1a-17eeeb058aaa.jpg?1783946423",
+   "layout": "normal"
+  },
+  {
+   "name": "Strategy, Schmategy",
+   "scryfallId": "a2996a63-9fb6-4455-906d-13f917a8bb29",
+   "multiverseId": 9784,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/a/2/a2996a63-9fb6-4455-906d-13f917a8bb29.jpg?1783946424",
+   "image": "https://cards.scryfall.io/large/front/a/2/a2996a63-9fb6-4455-906d-13f917a8bb29.jpg?1783946424",
+   "layout": "normal"
+  },
+  {
+   "name": "Swamp",
+   "scryfallId": "69384f97-3333-4aa7-bc4f-928ba49a2c80",
+   "multiverseId": 9676,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/9/69384f97-3333-4aa7-bc4f-928ba49a2c80.jpg?1783946417",
+   "image": "https://cards.scryfall.io/large/front/6/9/69384f97-3333-4aa7-bc4f-928ba49a2c80.jpg?1783946417",
+   "layout": "normal"
+  },
+  {
+   "name": "Team Spirit",
+   "scryfallId": "b8369211-e7e1-45e1-a142-274f4236e230",
+   "multiverseId": 9763,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/8/b8369211-e7e1-45e1-a142-274f4236e230.jpg?1783946422",
+   "image": "https://cards.scryfall.io/large/front/b/8/b8369211-e7e1-45e1-a142-274f4236e230.jpg?1783946422",
+   "layout": "normal"
+  },
+  {
+   "name": "Temp of the Damned",
+   "scryfallId": "b7105d13-798e-472b-bb00-d419886e9cc7",
+   "multiverseId": 10717,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/7/b7105d13-798e-472b-bb00-d419886e9cc7.jpg?1783946428",
+   "image": "https://cards.scryfall.io/large/front/b/7/b7105d13-798e-472b-bb00-d419886e9cc7.jpg?1783946428",
+   "layout": "normal"
+  },
+  {
+   "name": "The Cheese Stands Alone",
+   "scryfallId": "d01a114f-3349-4a62-bfad-0dc33b78a53f",
+   "multiverseId": 9773,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/d/0/d01a114f-3349-4a62-bfad-0dc33b78a53f.jpg?1783946437",
+   "image": "https://cards.scryfall.io/large/front/d/0/d01a114f-3349-4a62-bfad-0dc33b78a53f.jpg?1783946437",
+   "layout": "normal"
+  },
+  {
+   "name": "The Ultimate Nightmare of Wizards of the Coast® Customer Service",
+   "scryfallId": "616abc97-4276-4e96-bbe8-e47ba7cac075",
+   "multiverseId": 9757,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/6/1/616abc97-4276-4e96-bbe8-e47ba7cac075.jpg?1783946424",
+   "image": "https://cards.scryfall.io/large/front/6/1/616abc97-4276-4e96-bbe8-e47ba7cac075.jpg?1783946424",
+   "layout": "normal"
+  },
+  {
+   "name": "Timmy, Power Gamer",
+   "scryfallId": "e43ce658-12be-4eb2-b679-0aefea348de2",
+   "multiverseId": 9786,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/e/4/e43ce658-12be-4eb2-b679-0aefea348de2.jpg?1783946421",
+   "image": "https://cards.scryfall.io/large/front/e/4/e43ce658-12be-4eb2-b679-0aefea348de2.jpg?1783946421",
+   "layout": "normal"
+  },
+  {
+   "name": "Urza's Contact Lenses",
+   "scryfallId": "f386c088-fa37-4134-96bb-9fb784719101",
+   "multiverseId": 9770,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/f/3/f386c088-fa37-4134-96bb-9fb784719101.jpg?1783946417",
+   "image": "https://cards.scryfall.io/large/front/f/3/f386c088-fa37-4134-96bb-9fb784719101.jpg?1783946417",
+   "layout": "normal"
+  },
+  {
+   "name": "Urza's Science Fair Project",
+   "scryfallId": "8bfe56d0-c15f-4a68-a0b8-911e13b1bc9a",
+   "multiverseId": 9731,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/8/b/8bfe56d0-c15f-4a68-a0b8-911e13b1bc9a.jpg?1783946417",
+   "image": "https://cards.scryfall.io/large/front/8/b/8bfe56d0-c15f-4a68-a0b8-911e13b1bc9a.jpg?1783946417",
+   "layout": "normal"
+  },
+  {
+   "name": "Volrath's Motion Sensor",
+   "scryfallId": "b2b915b6-4436-4007-a014-415694117c7e",
+   "multiverseId": 9753,
+   "artCrop": "https://cards.scryfall.io/art_crop/front/b/2/b2b915b6-4436-4007-a014-415694117c7e.jpg?1783946428",
+   "image": "https://cards.scryfall.io/large/front/b/2/b2b915b6-4436-4007-a014-415694117c7e.jpg?1783946428",
+   "layout": "normal"
+  }
+ ]
+}

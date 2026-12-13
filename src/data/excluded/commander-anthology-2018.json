@@ -1,0 +1,1400 @@
+{
+ "edition": "Commander Anthology 2018",
+ "cards": [
+  {
+   "name": "Abzan Falconer",
+   "scryfallId": "",
+   "multiverseId": 446751
+  },
+  {
+   "name": "Acidic Slime",
+   "scryfallId": "",
+   "multiverseId": 446868
+  },
+  {
+   "name": "Ancient Amphitheater",
+   "scryfallId": "",
+   "multiverseId": 446968
+  },
+  {
+   "name": "Ancient Excavation",
+   "scryfallId": "",
+   "multiverseId": 446886
+  },
+  {
+   "name": "Angel of Serenity",
+   "scryfallId": "",
+   "multiverseId": 446752
+  },
+  {
+   "name": "Anya, Merciless Angel",
+   "scryfallId": "",
+   "multiverseId": 446744
+  },
+  {
+   "name": "Arbiter of Knollridge",
+   "scryfallId": "",
+   "multiverseId": 446753
+  },
+  {
+   "name": "Arcane Lighthouse",
+   "scryfallId": "",
+   "multiverseId": 446969
+  },
+  {
+   "name": "Arcane Sanctum",
+   "scryfallId": "",
+   "multiverseId": 446970
+  },
+  {
+   "name": "Artisan of Kozilek",
+   "scryfallId": "",
+   "multiverseId": 446750
+  },
+  {
+   "name": "Ash Barrens",
+   "scryfallId": "",
+   "multiverseId": 446971
+  },
+  {
+   "name": "Astral Cornucopia",
+   "scryfallId": "",
+   "multiverseId": 446908
+  },
+  {
+   "name": "Atraxa, Praetors' Voice",
+   "scryfallId": "",
+   "multiverseId": 446746
+  },
+  {
+   "name": "Avatar of Woe",
+   "scryfallId": "",
+   "multiverseId": 446793
+  },
+  {
+   "name": "Azorius Chancery",
+   "scryfallId": "",
+   "multiverseId": 446972
+  },
+  {
+   "name": "Bane of the Living",
+   "scryfallId": "",
+   "multiverseId": 446794
+  },
+  {
+   "name": "Banishing Light",
+   "scryfallId": "",
+   "multiverseId": 446754
+  },
+  {
+   "name": "Barren Moor",
+   "scryfallId": "",
+   "multiverseId": 446973
+  },
+  {
+   "name": "Basalt Monolith",
+   "scryfallId": "",
+   "multiverseId": 446909
+  },
+  {
+   "name": "Beetleback Chief",
+   "scryfallId": "",
+   "multiverseId": 446819
+  },
+  {
+   "name": "Bitter Feud",
+   "scryfallId": "",
+   "multiverseId": 446820
+  },
+  {
+   "name": "Blade of Selves",
+   "scryfallId": "",
+   "multiverseId": 446910
+  },
+  {
+   "name": "Blasphemous Act",
+   "scryfallId": "",
+   "multiverseId": 446821
+  },
+  {
+   "name": "Blasted Landscape",
+   "scryfallId": "",
+   "multiverseId": 446974
+  },
+  {
+   "name": "Bogardan Hellkite",
+   "scryfallId": "",
+   "multiverseId": 446822
+  },
+  {
+   "name": "Borderland Behemoth",
+   "scryfallId": "",
+   "multiverseId": 446823
+  },
+  {
+   "name": "Boros Cluestone",
+   "scryfallId": "",
+   "multiverseId": 446911
+  },
+  {
+   "name": "Boros Garrison",
+   "scryfallId": "",
+   "multiverseId": 446975
+  },
+  {
+   "name": "Boros Guildgate",
+   "scryfallId": "",
+   "multiverseId": 446976
+  },
+  {
+   "name": "Boros Signet",
+   "scryfallId": "",
+   "multiverseId": 446912
+  },
+  {
+   "name": "Bosh, Iron Golem",
+   "scryfallId": "",
+   "multiverseId": 446741
+  },
+  {
+   "name": "Bottle Gnomes",
+   "scryfallId": "",
+   "multiverseId": 446913
+  },
+  {
+   "name": "Brave the Sands",
+   "scryfallId": "",
+   "multiverseId": 446755
+  },
+  {
+   "name": "Brawn",
+   "scryfallId": "",
+   "multiverseId": 446869
+  },
+  {
+   "name": "Breath of Darigaaz",
+   "scryfallId": "",
+   "multiverseId": 446824
+  },
+  {
+   "name": "Bred for the Hunt",
+   "scryfallId": "",
+   "multiverseId": 446887
+  },
+  {
+   "name": "Buried Alive",
+   "scryfallId": "",
+   "multiverseId": 446795
+  },
+  {
+   "name": "Buried Ruin",
+   "scryfallId": "",
+   "multiverseId": 446977
+  },
+  {
+   "name": "Butcher of Malakir",
+   "scryfallId": "",
+   "multiverseId": 446796
+  },
+  {
+   "name": "Caged Sun",
+   "scryfallId": "",
+   "multiverseId": 446914
+  },
+  {
+   "name": "Cathars' Crusade",
+   "scryfallId": "",
+   "multiverseId": 446756
+  },
+  {
+   "name": "Cathodion",
+   "scryfallId": "",
+   "multiverseId": 446915
+  },
+  {
+   "name": "Cauldron of Souls",
+   "scryfallId": "",
+   "multiverseId": 446916
+  },
+  {
+   "name": "Champion of Lambholt",
+   "scryfallId": "",
+   "multiverseId": 446870
+  },
+  {
+   "name": "Chaos Warp",
+   "scryfallId": "",
+   "multiverseId": 446825
+  },
+  {
+   "name": "Citadel Siege",
+   "scryfallId": "",
+   "multiverseId": 446757
+  },
+  {
+   "name": "Coldsteel Heart",
+   "scryfallId": "",
+   "multiverseId": 446917
+  },
+  {
+   "name": "Command Tower",
+   "scryfallId": "",
+   "multiverseId": 446978
+  },
+  {
+   "name": "Commander's Sphere",
+   "scryfallId": "",
+   "multiverseId": 446918
+  },
+  {
+   "name": "Corpsejack Menace",
+   "scryfallId": "",
+   "multiverseId": 446888
+  },
+  {
+   "name": "Crib Swap",
+   "scryfallId": "",
+   "multiverseId": 446758
+  },
+  {
+   "name": "Crystalline Crawler",
+   "scryfallId": "",
+   "multiverseId": 446919
+  },
+  {
+   "name": "Cultivate",
+   "scryfallId": "",
+   "multiverseId": 446871
+  },
+  {
+   "name": "Curse of the Nightly Hunt",
+   "scryfallId": "",
+   "multiverseId": 446826
+  },
+  {
+   "name": "Custodi Soulbinders",
+   "scryfallId": "",
+   "multiverseId": 446759
+  },
+  {
+   "name": "Damia, Sage of Stone",
+   "scryfallId": "",
+   "multiverseId": 446738
+  },
+  {
+   "name": "Daretti, Scrap Savant",
+   "scryfallId": "",
+   "multiverseId": 446740
+  },
+  {
+   "name": "Dark Hatchling",
+   "scryfallId": "",
+   "multiverseId": 446797
+  },
+  {
+   "name": "Darksteel Citadel",
+   "scryfallId": "",
+   "multiverseId": 446979
+  },
+  {
+   "name": "Darksteel Ingot",
+   "scryfallId": "",
+   "multiverseId": 446920
+  },
+  {
+   "name": "Darkwater Catacombs",
+   "scryfallId": "",
+   "multiverseId": 446980
+  },
+  {
+   "name": "Dawnbreak Reclaimer",
+   "scryfallId": "",
+   "multiverseId": 446760
+  },
+  {
+   "name": "Dawnglare Invoker",
+   "scryfallId": "",
+   "multiverseId": 446761
+  },
+  {
+   "name": "Deepglow Skate",
+   "scryfallId": "",
+   "multiverseId": 446775
+  },
+  {
+   "name": "Desecrator Hag",
+   "scryfallId": "",
+   "multiverseId": 446889
+  },
+  {
+   "name": "Desolation Giant",
+   "scryfallId": "",
+   "multiverseId": 446827
+  },
+  {
+   "name": "Dimir Aqueduct",
+   "scryfallId": "",
+   "multiverseId": 446981
+  },
+  {
+   "name": "Dimir Signet",
+   "scryfallId": "",
+   "multiverseId": 446921
+  },
+  {
+   "name": "Disaster Radius",
+   "scryfallId": "",
+   "multiverseId": 446828
+  },
+  {
+   "name": "Disdainful Stroke",
+   "scryfallId": "",
+   "multiverseId": 446776
+  },
+  {
+   "name": "Dormant Volcano",
+   "scryfallId": "",
+   "multiverseId": 446982
+  },
+  {
+   "name": "Dreadship Reef",
+   "scryfallId": "",
+   "multiverseId": 446983
+  },
+  {
+   "name": "Dream Pillager",
+   "scryfallId": "",
+   "multiverseId": 446829
+  },
+  {
+   "name": "Dreamborn Muse",
+   "scryfallId": "",
+   "multiverseId": 446777
+  },
+  {
+   "name": "Dreamstone Hedron",
+   "scryfallId": "",
+   "multiverseId": 446922
+  },
+  {
+   "name": "Drifting Meadow",
+   "scryfallId": "",
+   "multiverseId": 446984
+  },
+  {
+   "name": "Dualcaster Mage",
+   "scryfallId": "",
+   "multiverseId": 446830
+  },
+  {
+   "name": "Duelist's Heritage",
+   "scryfallId": "",
+   "multiverseId": 446762
+  },
+  {
+   "name": "Duneblast",
+   "scryfallId": "",
+   "multiverseId": 446890
+  },
+  {
+   "name": "Earthquake",
+   "scryfallId": "",
+   "multiverseId": 446831
+  },
+  {
+   "name": "Elite Scaleguard",
+   "scryfallId": "",
+   "multiverseId": 446763
+  },
+  {
+   "name": "Enduring Scalelord",
+   "scryfallId": "",
+   "multiverseId": 446891
+  },
+  {
+   "name": "Epochrasite",
+   "scryfallId": "",
+   "multiverseId": 446923
+  },
+  {
+   "name": "Eternal Witness",
+   "scryfallId": "",
+   "multiverseId": 446872
+  },
+  {
+   "name": "Everflowing Chalice",
+   "scryfallId": "",
+   "multiverseId": 446924
+  },
+  {
+   "name": "Evolving Wilds",
+   "scryfallId": "",
+   "multiverseId": 446985
+  },
+  {
+   "name": "Exotic Orchard",
+   "scryfallId": "",
+   "multiverseId": 446986
+  },
+  {
+   "name": "Extractor Demon",
+   "scryfallId": "",
+   "multiverseId": 446798
+  },
+  {
+   "name": "Fact or Fiction",
+   "scryfallId": "",
+   "multiverseId": 446778
+  },
+  {
+   "name": "Faithless Looting",
+   "scryfallId": "",
+   "multiverseId": 446832
+  },
+  {
+   "name": "Faith's Fetters",
+   "scryfallId": "",
+   "multiverseId": 446764
+  },
+  {
+   "name": "Fall of the Hammer",
+   "scryfallId": "",
+   "multiverseId": 446833
+  },
+  {
+   "name": "Fathom Mage",
+   "scryfallId": "",
+   "multiverseId": 446892
+  },
+  {
+   "name": "Feldon of the Third Path",
+   "scryfallId": "",
+   "multiverseId": 446742
+  },
+  {
+   "name": "Fellwar Stone",
+   "scryfallId": "",
+   "multiverseId": 446925
+  },
+  {
+   "name": "Festercreep",
+   "scryfallId": "",
+   "multiverseId": 446799
+  },
+  {
+   "name": "Fiery Confluence",
+   "scryfallId": "",
+   "multiverseId": 446834
+  },
+  {
+   "name": "Fire Diamond",
+   "scryfallId": "",
+   "multiverseId": 446926
+  },
+  {
+   "name": "Flamekin Village",
+   "scryfallId": "",
+   "multiverseId": 446987
+  },
+  {
+   "name": "Flametongue Kavu",
+   "scryfallId": "",
+   "multiverseId": 446835
+  },
+  {
+   "name": "Fleshbag Marauder",
+   "scryfallId": "",
+   "multiverseId": 446800
+  },
+  {
+   "name": "Forest",
+   "scryfallId": "",
+   "multiverseId": 447044
+  },
+  {
+   "name": "Forgotten Ancient",
+   "scryfallId": "",
+   "multiverseId": 446873
+  },
+  {
+   "name": "Forgotten Cave",
+   "scryfallId": "",
+   "multiverseId": 446988
+  },
+  {
+   "name": "Fumiko the Lowblood",
+   "scryfallId": "",
+   "multiverseId": 446836
+  },
+  {
+   "name": "Ghave, Guru of Spores",
+   "scryfallId": "",
+   "multiverseId": 446893
+  },
+  {
+   "name": "Ghost Quarter",
+   "scryfallId": "",
+   "multiverseId": 446989
+  },
+  {
+   "name": "Gisela, Blade of Goldnight",
+   "scryfallId": "",
+   "multiverseId": 446745
+  },
+  {
+   "name": "Goblin Welder",
+   "scryfallId": "",
+   "multiverseId": 446837
+  },
+  {
+   "name": "Golgari Rot Farm",
+   "scryfallId": "",
+   "multiverseId": 446990
+  },
+  {
+   "name": "Golgari Signet",
+   "scryfallId": "",
+   "multiverseId": 446927
+  },
+  {
+   "name": "Grave Pact",
+   "scryfallId": "",
+   "multiverseId": 446801
+  },
+  {
+   "name": "Gravedigger",
+   "scryfallId": "",
+   "multiverseId": 446802
+  },
+  {
+   "name": "Great Furnace",
+   "scryfallId": "",
+   "multiverseId": 446991
+  },
+  {
+   "name": "Grip of Phyresis",
+   "scryfallId": "",
+   "multiverseId": 446779
+  },
+  {
+   "name": "Hamletback Goliath",
+   "scryfallId": "",
+   "multiverseId": 446838
+  },
+  {
+   "name": "Hammerfist Giant",
+   "scryfallId": "",
+   "multiverseId": 446839
+  },
+  {
+   "name": "Hardened Scales",
+   "scryfallId": "",
+   "multiverseId": 446874
+  },
+  {
+   "name": "Herald of the Host",
+   "scryfallId": "",
+   "multiverseId": 446765
+  },
+  {
+   "name": "Hoard-Smelter Dragon",
+   "scryfallId": "",
+   "multiverseId": 446840
+  },
+  {
+   "name": "Hostility",
+   "scryfallId": "",
+   "multiverseId": 446841
+  },
+  {
+   "name": "Hunted Dragon",
+   "scryfallId": "",
+   "multiverseId": 446842
+  },
+  {
+   "name": "Ichor Wellspring",
+   "scryfallId": "",
+   "multiverseId": 446929
+  },
+  {
+   "name": "Ikra Shidiqi, the Usurper",
+   "scryfallId": "",
+   "multiverseId": 446747
+  },
+  {
+   "name": "Impact Resonance",
+   "scryfallId": "",
+   "multiverseId": 446843
+  },
+  {
+   "name": "Incite Rebellion",
+   "scryfallId": "",
+   "multiverseId": 446844
+  },
+  {
+   "name": "Inferno Titan",
+   "scryfallId": "",
+   "multiverseId": 446845
+  },
+  {
+   "name": "Ingot Chewer",
+   "scryfallId": "",
+   "multiverseId": 446846
+  },
+  {
+   "name": "Inspiring Call",
+   "scryfallId": "",
+   "multiverseId": 446875
+  },
+  {
+   "name": "Ishai, Ojutai Dragonspeaker",
+   "scryfallId": "",
+   "multiverseId": 446748
+  },
+  {
+   "name": "Island",
+   "scryfallId": "",
+   "multiverseId": 447024
+  },
+  {
+   "name": "Jalum Tome",
+   "scryfallId": "",
+   "multiverseId": 446930
+  },
+  {
+   "name": "Jareth, Leonine Titan",
+   "scryfallId": "",
+   "multiverseId": 446766
+  },
+  {
+   "name": "Juniper Order Ranger",
+   "scryfallId": "",
+   "multiverseId": 446894
+  },
+  {
+   "name": "Junk Diver",
+   "scryfallId": "",
+   "multiverseId": 446931
+  },
+  {
+   "name": "Jwar Isle Refuge",
+   "scryfallId": "",
+   "multiverseId": 446992
+  },
+  {
+   "name": "Kalemne, Disciple of Iroas",
+   "scryfallId": "",
+   "multiverseId": 446743
+  },
+  {
+   "name": "Kalemne's Captain",
+   "scryfallId": "",
+   "multiverseId": 446767
+  },
+  {
+   "name": "Kalonian Hydra",
+   "scryfallId": "",
+   "multiverseId": 446876
+  },
+  {
+   "name": "Languish",
+   "scryfallId": "",
+   "multiverseId": 446803
+  },
+  {
+   "name": "Lhurgoyf",
+   "scryfallId": "",
+   "multiverseId": 446877
+  },
+  {
+   "name": "Lightning Greaves",
+   "scryfallId": "",
+   "multiverseId": 446932
+  },
+  {
+   "name": "Liquimetal Coating",
+   "scryfallId": "",
+   "multiverseId": 446933
+  },
+  {
+   "name": "Living Death",
+   "scryfallId": "",
+   "multiverseId": 446804
+  },
+  {
+   "name": "Lonely Sandbar",
+   "scryfallId": "",
+   "multiverseId": 446993
+  },
+  {
+   "name": "Loreseeker's Stone",
+   "scryfallId": "",
+   "multiverseId": 446934
+  },
+  {
+   "name": "Loxodon Warhammer",
+   "scryfallId": "",
+   "multiverseId": 446935
+  },
+  {
+   "name": "Magma Giant",
+   "scryfallId": "",
+   "multiverseId": 446847
+  },
+  {
+   "name": "Magmaquake",
+   "scryfallId": "",
+   "multiverseId": 446848
+  },
+  {
+   "name": "Magus of the Wheel",
+   "scryfallId": "",
+   "multiverseId": 446849
+  },
+  {
+   "name": "Manifold Insights",
+   "scryfallId": "",
+   "multiverseId": 446780
+  },
+  {
+   "name": "Master Biomancer",
+   "scryfallId": "",
+   "multiverseId": 446895
+  },
+  {
+   "name": "Memory Erosion",
+   "scryfallId": "",
+   "multiverseId": 446781
+  },
+  {
+   "name": "Merciless Eviction",
+   "scryfallId": "",
+   "multiverseId": 446896
+  },
+  {
+   "name": "Meteor Blast",
+   "scryfallId": "",
+   "multiverseId": 446850
+  },
+  {
+   "name": "Migratory Route",
+   "scryfallId": "",
+   "multiverseId": 446897
+  },
+  {
+   "name": "Mind Stone",
+   "scryfallId": "",
+   "multiverseId": 446936
+  },
+  {
+   "name": "Minds Aglow",
+   "scryfallId": "",
+   "multiverseId": 446782
+  },
+  {
+   "name": "Mirrorweave",
+   "scryfallId": "",
+   "multiverseId": 446898
+  },
+  {
+   "name": "Mortify",
+   "scryfallId": "",
+   "multiverseId": 446899
+  },
+  {
+   "name": "Mortivore",
+   "scryfallId": "",
+   "multiverseId": 446805
+  },
+  {
+   "name": "Mountain",
+   "scryfallId": "",
+   "multiverseId": 447038
+  },
+  {
+   "name": "Mulldrifter",
+   "scryfallId": "",
+   "multiverseId": 446783
+  },
+  {
+   "name": "Murmuring Bosk",
+   "scryfallId": "",
+   "multiverseId": 446994
+  },
+  {
+   "name": "Mycosynth Wellspring",
+   "scryfallId": "",
+   "multiverseId": 446937
+  },
+  {
+   "name": "Myr Battlesphere",
+   "scryfallId": "",
+   "multiverseId": 446938
+  },
+  {
+   "name": "Myr Retriever",
+   "scryfallId": "",
+   "multiverseId": 446939
+  },
+  {
+   "name": "Myr Sire",
+   "scryfallId": "",
+   "multiverseId": 446940
+  },
+  {
+   "name": "Necroplasm",
+   "scryfallId": "",
+   "multiverseId": 446806
+  },
+  {
+   "name": "Nezumi Graverobber",
+   "scryfallId": "",
+   "multiverseId": 446807
+  },
+  {
+   "name": "Oblivion Stone",
+   "scryfallId": "",
+   "multiverseId": 446941
+  },
+  {
+   "name": "Opal Palace",
+   "scryfallId": "",
+   "multiverseId": 446995
+  },
+  {
+   "name": "Opulent Palace",
+   "scryfallId": "",
+   "multiverseId": 446996
+  },
+  {
+   "name": "Oreskos Explorer",
+   "scryfallId": "",
+   "multiverseId": 446768
+  },
+  {
+   "name": "Orim's Thunder",
+   "scryfallId": "",
+   "multiverseId": 446769
+  },
+  {
+   "name": "Orzhov Advokist",
+   "scryfallId": "",
+   "multiverseId": 446770
+  },
+  {
+   "name": "Orzhov Signet",
+   "scryfallId": "",
+   "multiverseId": 446942
+  },
+  {
+   "name": "Palladium Myr",
+   "scryfallId": "",
+   "multiverseId": 446943
+  },
+  {
+   "name": "Panic Spellbomb",
+   "scryfallId": "",
+   "multiverseId": 446944
+  },
+  {
+   "name": "Patron of the Nezumi",
+   "scryfallId": "",
+   "multiverseId": 446808
+  },
+  {
+   "name": "Pentavus",
+   "scryfallId": "",
+   "multiverseId": 446945
+  },
+  {
+   "name": "Phyrexia's Core",
+   "scryfallId": "",
+   "multiverseId": 446997
+  },
+  {
+   "name": "Pilgrim's Eye",
+   "scryfallId": "",
+   "multiverseId": 446946
+  },
+  {
+   "name": "Plains",
+   "scryfallId": "",
+   "multiverseId": 447017
+  },
+  {
+   "name": "Pristine Talisman",
+   "scryfallId": "",
+   "multiverseId": 446947
+  },
+  {
+   "name": "Putrefy",
+   "scryfallId": "",
+   "multiverseId": 446900
+  },
+  {
+   "name": "Relic Crush",
+   "scryfallId": "",
+   "multiverseId": 446878
+  },
+  {
+   "name": "Reliquary Tower",
+   "scryfallId": "",
+   "multiverseId": 446998
+  },
+  {
+   "name": "Reveillark",
+   "scryfallId": "",
+   "multiverseId": 446771
+  },
+  {
+   "name": "Reyhan, Last of the Abzan",
+   "scryfallId": "",
+   "multiverseId": 446749
+  },
+  {
+   "name": "Riddlekeeper",
+   "scryfallId": "",
+   "multiverseId": 446784
+  },
+  {
+   "name": "Rise from the Grave",
+   "scryfallId": "",
+   "multiverseId": 446809
+  },
+  {
+   "name": "Rite of the Raging Storm",
+   "scryfallId": "",
+   "multiverseId": 446851
+  },
+  {
+   "name": "Ruby Medallion",
+   "scryfallId": "",
+   "multiverseId": 446948
+  },
+  {
+   "name": "Rupture Spire",
+   "scryfallId": "",
+   "multiverseId": 446999
+  },
+  {
+   "name": "Sandsteppe Citadel",
+   "scryfallId": "",
+   "multiverseId": 447000
+  },
+  {
+   "name": "Sandstone Oracle",
+   "scryfallId": "",
+   "multiverseId": 446949
+  },
+  {
+   "name": "Scavenging Ooze",
+   "scryfallId": "",
+   "multiverseId": 446879
+  },
+  {
+   "name": "Scrap Mastery",
+   "scryfallId": "",
+   "multiverseId": 446852
+  },
+  {
+   "name": "Scythe Specter",
+   "scryfallId": "",
+   "multiverseId": 446810
+  },
+  {
+   "name": "Seaside Citadel",
+   "scryfallId": "",
+   "multiverseId": 447001
+  },
+  {
+   "name": "Secluded Steppe",
+   "scryfallId": "",
+   "multiverseId": 447002
+  },
+  {
+   "name": "Seer's Sundial",
+   "scryfallId": "",
+   "multiverseId": 446950
+  },
+  {
+   "name": "Sewer Nemesis",
+   "scryfallId": "",
+   "multiverseId": 446811
+  },
+  {
+   "name": "Shared Trauma",
+   "scryfallId": "",
+   "multiverseId": 446812
+  },
+  {
+   "name": "Sign in Blood",
+   "scryfallId": "",
+   "multiverseId": 446813
+  },
+  {
+   "name": "Simic Growth Chamber",
+   "scryfallId": "",
+   "multiverseId": 447003
+  },
+  {
+   "name": "Simic Signet",
+   "scryfallId": "",
+   "multiverseId": 446951
+  },
+  {
+   "name": "Skullbriar, the Walking Grave",
+   "scryfallId": "",
+   "multiverseId": 446901
+  },
+  {
+   "name": "Slipstream Eel",
+   "scryfallId": "",
+   "multiverseId": 446785
+  },
+  {
+   "name": "Smoldering Crater",
+   "scryfallId": "",
+   "multiverseId": 447004
+  },
+  {
+   "name": "Sol Ring",
+   "scryfallId": "",
+   "multiverseId": 446953
+  },
+  {
+   "name": "Solemn Simulacrum",
+   "scryfallId": "",
+   "multiverseId": 446954
+  },
+  {
+   "name": "Solidarity of Heroes",
+   "scryfallId": "",
+   "multiverseId": 446880
+  },
+  {
+   "name": "Spell Crumple",
+   "scryfallId": "",
+   "multiverseId": 446786
+  },
+  {
+   "name": "Spine of Ish Sah",
+   "scryfallId": "",
+   "multiverseId": 446956
+  },
+  {
+   "name": "Spitebellows",
+   "scryfallId": "",
+   "multiverseId": 446853
+  },
+  {
+   "name": "Spitting Image",
+   "scryfallId": "",
+   "multiverseId": 446902
+  },
+  {
+   "name": "Staff of Nin",
+   "scryfallId": "",
+   "multiverseId": 446957
+  },
+  {
+   "name": "Starstorm",
+   "scryfallId": "",
+   "multiverseId": 446854
+  },
+  {
+   "name": "Steel Hellkite",
+   "scryfallId": "",
+   "multiverseId": 446958
+  },
+  {
+   "name": "Stinkdrinker Daredevil",
+   "scryfallId": "",
+   "multiverseId": 446855
+  },
+  {
+   "name": "Stitch Together",
+   "scryfallId": "",
+   "multiverseId": 446814
+  },
+  {
+   "name": "Stoneshock Giant",
+   "scryfallId": "",
+   "multiverseId": 446856
+  },
+  {
+   "name": "Sublime Exhalation",
+   "scryfallId": "",
+   "multiverseId": 446772
+  },
+  {
+   "name": "Sun Titan",
+   "scryfallId": "",
+   "multiverseId": 446773
+  },
+  {
+   "name": "Sungrass Prairie",
+   "scryfallId": "",
+   "multiverseId": 447005
+  },
+  {
+   "name": "Sunrise Sovereign",
+   "scryfallId": "",
+   "multiverseId": 446857
+  },
+  {
+   "name": "Svogthos, the Restless Tomb",
+   "scryfallId": "",
+   "multiverseId": 447006
+  },
+  {
+   "name": "Swamp",
+   "scryfallId": "",
+   "multiverseId": 447031
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "scryfallId": "",
+   "multiverseId": 446959
+  },
+  {
+   "name": "Sylvan Reclamation",
+   "scryfallId": "",
+   "multiverseId": 446903
+  },
+  {
+   "name": "Syphon Flesh",
+   "scryfallId": "",
+   "multiverseId": 446815
+  },
+  {
+   "name": "Syphon Mind",
+   "scryfallId": "",
+   "multiverseId": 446816
+  },
+  {
+   "name": "Szadek, Lord of Secrets",
+   "scryfallId": "",
+   "multiverseId": 446904
+  },
+  {
+   "name": "Taurean Mauler",
+   "scryfallId": "",
+   "multiverseId": 446858
+  },
+  {
+   "name": "Temple of the False God",
+   "scryfallId": "",
+   "multiverseId": 447007
+  },
+  {
+   "name": "Terramorphic Expanse",
+   "scryfallId": "",
+   "multiverseId": 447009
+  },
+  {
+   "name": "Tezzeret's Gambit",
+   "scryfallId": "",
+   "multiverseId": 446787
+  },
+  {
+   "name": "The Mimeoplasm",
+   "scryfallId": "",
+   "multiverseId": 446737
+  },
+  {
+   "name": "Thought Vessel",
+   "scryfallId": "",
+   "multiverseId": 446960
+  },
+  {
+   "name": "Thrummingbird",
+   "scryfallId": "",
+   "multiverseId": 446788
+  },
+  {
+   "name": "Thundercloud Shaman",
+   "scryfallId": "",
+   "multiverseId": 446859
+  },
+  {
+   "name": "Trading Post",
+   "scryfallId": "",
+   "multiverseId": 446961
+  },
+  {
+   "name": "Tranquil Thicket",
+   "scryfallId": "",
+   "multiverseId": 447010
+  },
+  {
+   "name": "Treasure Cruise",
+   "scryfallId": "",
+   "multiverseId": 446789
+  },
+  {
+   "name": "Tribute to the Wild",
+   "scryfallId": "",
+   "multiverseId": 446881
+  },
+  {
+   "name": "Triskelavus",
+   "scryfallId": "",
+   "multiverseId": 446962
+  },
+  {
+   "name": "Troll Ascetic",
+   "scryfallId": "",
+   "multiverseId": 446882
+  },
+  {
+   "name": "Tuktuk the Explorer",
+   "scryfallId": "",
+   "multiverseId": 446860
+  },
+  {
+   "name": "Tuskguard Captain",
+   "scryfallId": "",
+   "multiverseId": 446883
+  },
+  {
+   "name": "Tyrant's Familiar",
+   "scryfallId": "",
+   "multiverseId": 446861
+  },
+  {
+   "name": "Underground River",
+   "scryfallId": "",
+   "multiverseId": 447011
+  },
+  {
+   "name": "Unnerve",
+   "scryfallId": "",
+   "multiverseId": 446817
+  },
+  {
+   "name": "Unstable Obelisk",
+   "scryfallId": "",
+   "multiverseId": 446963
+  },
+  {
+   "name": "Urza's Incubator",
+   "scryfallId": "",
+   "multiverseId": 446964
+  },
+  {
+   "name": "Victory's Herald",
+   "scryfallId": "",
+   "multiverseId": 446774
+  },
+  {
+   "name": "Vivid Crag",
+   "scryfallId": "",
+   "multiverseId": 447012
+  },
+  {
+   "name": "Vivid Meadow",
+   "scryfallId": "",
+   "multiverseId": 447013
+  },
+  {
+   "name": "Volcanic Offering",
+   "scryfallId": "",
+   "multiverseId": 446862
+  },
+  {
+   "name": "Vorel of the Hull Clade",
+   "scryfallId": "",
+   "multiverseId": 446905
+  },
+  {
+   "name": "Vorosh, the Hunter",
+   "scryfallId": "",
+   "multiverseId": 446739
+  },
+  {
+   "name": "Vow of Flight",
+   "scryfallId": "",
+   "multiverseId": 446790
+  },
+  {
+   "name": "Vow of Malice",
+   "scryfallId": "",
+   "multiverseId": 446818
+  },
+  {
+   "name": "Vow of Wildness",
+   "scryfallId": "",
+   "multiverseId": 446884
+  },
+  {
+   "name": "Vulturous Zombie",
+   "scryfallId": "",
+   "multiverseId": 446906
+  },
+  {
+   "name": "Warchief Giant",
+   "scryfallId": "",
+   "multiverseId": 446863
+  },
+  {
+   "name": "Warmonger Hellkite",
+   "scryfallId": "",
+   "multiverseId": 446864
+  },
+  {
+   "name": "Warstorm Surge",
+   "scryfallId": "",
+   "multiverseId": 446865
+  },
+  {
+   "name": "Wayfarer's Bauble",
+   "scryfallId": "",
+   "multiverseId": 446965
+  },
+  {
+   "name": "Whipflare",
+   "scryfallId": "",
+   "multiverseId": 446866
+  },
+  {
+   "name": "Windfall",
+   "scryfallId": "",
+   "multiverseId": 446791
+  },
+  {
+   "name": "Wind-Scarred Crag",
+   "scryfallId": "",
+   "multiverseId": 447014
+  },
+  {
+   "name": "Wonder",
+   "scryfallId": "",
+   "multiverseId": 446792
+  },
+  {
+   "name": "Word of Seizing",
+   "scryfallId": "",
+   "multiverseId": 446867
+  },
+  {
+   "name": "Worn Powerstone",
+   "scryfallId": "",
+   "multiverseId": 446966
+  },
+  {
+   "name": "Wrexial, the Risen Deep",
+   "scryfallId": "",
+   "multiverseId": 446907
+  },
+  {
+   "name": "Wurmcoil Engine",
+   "scryfallId": "",
+   "multiverseId": 446967
+  },
+  {
+   "name": "Yavimaya Elder",
+   "scryfallId": "",
+   "multiverseId": 446885
+  }
+ ]
+}

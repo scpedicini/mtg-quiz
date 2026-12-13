@@ -1,0 +1,927 @@
+{
+  "Aether Revolt": {
+    "playable": true,
+    "count": 194,
+    "idsSha256": "45fb97a98507ec8f"
+  },
+  "Alara Reborn": {
+    "playable": true,
+    "count": 145,
+    "idsSha256": "df2052abb24f6642"
+  },
+  "Alliances": {
+    "playable": true,
+    "count": 144,
+    "idsSha256": "b51fb63374a1a81c"
+  },
+  "Amonkhet": {
+    "playable": true,
+    "count": 272,
+    "idsSha256": "a7061b56bbf52210"
+  },
+  "Antiquities": {
+    "playable": true,
+    "count": 85,
+    "idsSha256": "e134f79ecc1cc1a2"
+  },
+  "Apocalypse": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "aea7ac18166724b6"
+  },
+  "Arabian Nights": {
+    "playable": true,
+    "count": 78,
+    "idsSha256": "42044f2923cd51f2"
+  },
+  "Archenemy": {
+    "playable": true,
+    "count": 141,
+    "idsSha256": "7a66e9e9058c321b"
+  },
+  "Archenemy: Nicol Bolas": {
+    "playable": true,
+    "count": 101,
+    "idsSha256": "4146df8c322b812d"
+  },
+  "Avacyn Restored": {
+    "playable": true,
+    "count": 234,
+    "idsSha256": "22da29f86e23db8e"
+  },
+  "Battle for Zendikar": {
+    "playable": true,
+    "count": 254,
+    "idsSha256": "2fbedd3588b4c70d"
+  },
+  "Battle Royale Box Set": {
+    "playable": false,
+    "count": 105,
+    "idsSha256": "08328bc030da3a0e"
+  },
+  "Battlebond": {
+    "playable": true,
+    "count": 254,
+    "idsSha256": "0372ebbc7e459184"
+  },
+  "Beatdown Box Set": {
+    "playable": false,
+    "count": 82,
+    "idsSha256": "10c2c987f6ed558f"
+  },
+  "Betrayers of Kamigawa": {
+    "playable": true,
+    "count": 165,
+    "idsSha256": "4994c45de66629c4"
+  },
+  "Born of the Gods": {
+    "playable": true,
+    "count": 165,
+    "idsSha256": "9d38c452f5188ffc"
+  },
+  "Champions of Kamigawa": {
+    "playable": true,
+    "count": 291,
+    "idsSha256": "37b2dcbf031e5d49"
+  },
+  "Chronicles": {
+    "playable": true,
+    "count": 116,
+    "idsSha256": "2704738b937c781b"
+  },
+  "Classic Sixth Edition": {
+    "playable": true,
+    "count": 335,
+    "idsSha256": "2bc99efdce946603"
+  },
+  "Coldsnap": {
+    "playable": true,
+    "count": 155,
+    "idsSha256": "f5e7149899bcce3e"
+  },
+  "Commander 2013 Edition": {
+    "playable": false,
+    "count": 341,
+    "idsSha256": "0585273b78954486"
+  },
+  "Commander 2014": {
+    "playable": true,
+    "count": 322,
+    "idsSha256": "d0052e963fd12d73"
+  },
+  "Commander 2015": {
+    "playable": true,
+    "count": 327,
+    "idsSha256": "293aaa6ab92f120d"
+  },
+  "Commander 2016": {
+    "playable": true,
+    "count": 341,
+    "idsSha256": "42100662f4636383"
+  },
+  "Commander 2017": {
+    "playable": true,
+    "count": 299,
+    "idsSha256": "249874960ff21f04"
+  },
+  "Commander 2018": {
+    "playable": true,
+    "count": 297,
+    "idsSha256": "45631d88ac890572"
+  },
+  "Commander 2019": {
+    "playable": true,
+    "count": 292,
+    "idsSha256": "f48bcbf05dd5b6cc"
+  },
+  "Commander Anthology": {
+    "playable": false,
+    "count": 289,
+    "idsSha256": "d55915769537418f"
+  },
+  "Commander Anthology 2018": {
+    "playable": false,
+    "count": 279,
+    "idsSha256": "8de18df3c2f3939c"
+  },
+  "Commander Legends": {
+    "playable": true,
+    "count": 530,
+    "idsSha256": "4afbb9ceeb0cd63a"
+  },
+  "Commander's Arsenal": {
+    "playable": true,
+    "count": 18,
+    "idsSha256": "e1119a2dfb9ea840"
+  },
+  "Conflux": {
+    "playable": true,
+    "count": 145,
+    "idsSha256": "f9468334558326b1"
+  },
+  "Conspiracy: Take the Crown": {
+    "playable": true,
+    "count": 221,
+    "idsSha256": "3fa576bf9162b8c4"
+  },
+  "Core Set 2019": {
+    "playable": false,
+    "count": 300,
+    "idsSha256": "fcc4888f92dd109e"
+  },
+  "Core Set 2020": {
+    "playable": false,
+    "count": 329,
+    "idsSha256": "d9d8b3764e01c6c4"
+  },
+  "Core Set 2021": {
+    "playable": false,
+    "count": 285,
+    "idsSha256": "f0147d2c002b0d0a"
+  },
+  "Dark Ascension": {
+    "playable": true,
+    "count": 158,
+    "idsSha256": "c39b159f686badd6"
+  },
+  "Darksteel": {
+    "playable": true,
+    "count": 165,
+    "idsSha256": "25403ae8c461418d"
+  },
+  "Dissension": {
+    "playable": true,
+    "count": 180,
+    "idsSha256": "09f2709e43d3ce92"
+  },
+  "Dominaria": {
+    "playable": true,
+    "count": 265,
+    "idsSha256": "59e436b909f642b2"
+  },
+  "Double Masters": {
+    "playable": false,
+    "count": 337,
+    "idsSha256": "7633841aa1ced03f"
+  },
+  "Dragon's Maze": {
+    "playable": true,
+    "count": 156,
+    "idsSha256": "a3d7ee6af81ca361"
+  },
+  "Dragons of Tarkir": {
+    "playable": true,
+    "count": 254,
+    "idsSha256": "14bd38e883085d11"
+  },
+  "Eighth Edition": {
+    "playable": true,
+    "count": 342,
+    "idsSha256": "b69c5fd7b87605ff"
+  },
+  "Eldritch Moon": {
+    "playable": true,
+    "count": 208,
+    "idsSha256": "1de4da7b0f67548b"
+  },
+  "Eternal Masters": {
+    "playable": true,
+    "count": 249,
+    "idsSha256": "92b61391f3912e44"
+  },
+  "Eventide": {
+    "playable": true,
+    "count": 180,
+    "idsSha256": "87a3a3efe24f4fa4"
+  },
+  "Exodus": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "f6a0baf0aa7aeeaf"
+  },
+  "Explorers of Ixalan": {
+    "playable": true,
+    "count": 47,
+    "idsSha256": "013d0c9b991f7c51"
+  },
+  "Fallen Empires": {
+    "playable": true,
+    "count": 102,
+    "idsSha256": "0c1c9f9c4be3db75"
+  },
+  "Fate Reforged": {
+    "playable": true,
+    "count": 180,
+    "idsSha256": "8912579a83d19497"
+  },
+  "Fifth Dawn": {
+    "playable": true,
+    "count": 165,
+    "idsSha256": "5999af455b5da199"
+  },
+  "Fifth Edition": {
+    "playable": true,
+    "count": 434,
+    "idsSha256": "ec4137315f1f6ae6"
+  },
+  "Fourth Edition": {
+    "playable": true,
+    "count": 368,
+    "idsSha256": "132a99f4f6284b24"
+  },
+  "From the Vault: Angels": {
+    "playable": false,
+    "count": 15,
+    "idsSha256": "f9796f10051646d5"
+  },
+  "From the Vault: Annihilation (2014)": {
+    "playable": false,
+    "count": 15,
+    "idsSha256": "f9796f10051646d5"
+  },
+  "From the Vault: Dragons": {
+    "playable": false,
+    "count": 15,
+    "idsSha256": "f9796f10051646d5"
+  },
+  "From the Vault: Exiled": {
+    "playable": false,
+    "count": 15,
+    "idsSha256": "f9796f10051646d5"
+  },
+  "From the Vault: Legends": {
+    "playable": false,
+    "count": 15,
+    "idsSha256": "f9796f10051646d5"
+  },
+  "From the Vault: Lore": {
+    "playable": false,
+    "count": 15,
+    "idsSha256": "f9796f10051646d5"
+  },
+  "From the Vault: Realms": {
+    "playable": false,
+    "count": 15,
+    "idsSha256": "f9796f10051646d5"
+  },
+  "From the Vault: Relics": {
+    "playable": false,
+    "count": 15,
+    "idsSha256": "f9796f10051646d5"
+  },
+  "From the Vault: Transform": {
+    "playable": false,
+    "count": 29,
+    "idsSha256": "9e2a078724c35cb2"
+  },
+  "From the Vault: Twenty": {
+    "playable": false,
+    "count": 20,
+    "idsSha256": "49845c4836a1476d"
+  },
+  "Future Sight": {
+    "playable": true,
+    "count": 180,
+    "idsSha256": "a0babba48fa05f95"
+  },
+  "Game Night": {
+    "playable": true,
+    "count": 63,
+    "idsSha256": "ef3323162a064f3f"
+  },
+  "Game Night 2019": {
+    "playable": true,
+    "count": 59,
+    "idsSha256": "23bbd1d1f0ba01f5"
+  },
+  "Gatecrash": {
+    "playable": true,
+    "count": 249,
+    "idsSha256": "15617c40bb0fe238"
+  },
+  "Gift Pack": {
+    "playable": false,
+    "count": 5,
+    "idsSha256": "545c38b0922de197"
+  },
+  "Guildpact": {
+    "playable": true,
+    "count": 165,
+    "idsSha256": "ecb8b2444e7b3606"
+  },
+  "Guilds of Ravnica": {
+    "playable": true,
+    "count": 268,
+    "idsSha256": "e1e187fe178f2bae"
+  },
+  "Guilds of Ravnica Mythic Edition": {
+    "playable": false,
+    "count": 8,
+    "idsSha256": "538d6440534fa5f6"
+  },
+  "Homelands": {
+    "playable": true,
+    "count": 115,
+    "idsSha256": "17a9ae4a7efeaf6a"
+  },
+  "Hour of Devastation": {
+    "playable": true,
+    "count": 199,
+    "idsSha256": "3e08990f44a6d95a"
+  },
+  "Ice Age": {
+    "playable": true,
+    "count": 373,
+    "idsSha256": "dd67a6cfd9f4968a"
+  },
+  "Iconic Masters": {
+    "playable": true,
+    "count": 249,
+    "idsSha256": "2377990b2b1b0af9"
+  },
+  "Ikoria Commander": {
+    "playable": false,
+    "count": 322,
+    "idsSha256": "05273a430e6381a4"
+  },
+  "Ikoria: Lair of Behemoths": {
+    "playable": true,
+    "count": 265,
+    "idsSha256": "6877dcebe5efc947"
+  },
+  "Innistrad": {
+    "playable": true,
+    "count": 254,
+    "idsSha256": "157192e8f6d87198"
+  },
+  "Invasion": {
+    "playable": true,
+    "count": 335,
+    "idsSha256": "bb8e0b7883fd1229"
+  },
+  "Ixalan": {
+    "playable": true,
+    "count": 274,
+    "idsSha256": "59f2589188f1549b"
+  },
+  "Journey into Nyx": {
+    "playable": true,
+    "count": 165,
+    "idsSha256": "fb08bf539f863ccd"
+  },
+  "Judgment": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "9fc2f4c01fbcbbbf"
+  },
+  "Jumpstart": {
+    "playable": true,
+    "count": 460,
+    "idsSha256": "c17f039b450075e3"
+  },
+  "Kaladesh": {
+    "playable": true,
+    "count": 264,
+    "idsSha256": "ac23e18662b34770"
+  },
+  "Khans of Tarkir": {
+    "playable": true,
+    "count": 254,
+    "idsSha256": "dd5ca8880e9c028b"
+  },
+  "Legends": {
+    "playable": true,
+    "count": 310,
+    "idsSha256": "7a86e88c618ef00b"
+  },
+  "Legions": {
+    "playable": true,
+    "count": 145,
+    "idsSha256": "47b3350a28e275bf"
+  },
+  "Limited Edition Alpha": {
+    "playable": true,
+    "count": 290,
+    "idsSha256": "729abf2d90d91dc0"
+  },
+  "Limited Edition Beta": {
+    "playable": true,
+    "count": 292,
+    "idsSha256": "109caf10eeb673cf"
+  },
+  "Lorwyn": {
+    "playable": true,
+    "count": 286,
+    "idsSha256": "955ef2cfa69be953"
+  },
+  "Magic 2010": {
+    "playable": true,
+    "count": 234,
+    "idsSha256": "b6dde837a3360e88"
+  },
+  "Magic 2011": {
+    "playable": true,
+    "count": 234,
+    "idsSha256": "c21b4bca39ffefb0"
+  },
+  "Magic 2012": {
+    "playable": true,
+    "count": 234,
+    "idsSha256": "f0225fb26bd5c1a3"
+  },
+  "Magic 2013": {
+    "playable": true,
+    "count": 234,
+    "idsSha256": "a49556e4bdcbdcca"
+  },
+  "Magic 2014 Core Set": {
+    "playable": false,
+    "count": 234,
+    "idsSha256": "7963510e46b37bc2"
+  },
+  "Magic 2015 Core Set": {
+    "playable": false,
+    "count": 269,
+    "idsSha256": "587d5e89ee83eac4"
+  },
+  "Magic Origins": {
+    "playable": false,
+    "count": 278,
+    "idsSha256": "f64240eb9e9e1482"
+  },
+  "Magic: The Gathering-Commander": {
+    "playable": false,
+    "count": 303,
+    "idsSha256": "4e0ceb1fb230acff"
+  },
+  "Magic: The Gathering—Conspiracy": {
+    "playable": false,
+    "count": 197,
+    "idsSha256": "610c17b45d98002f"
+  },
+  "Masterpiece Series: Amonkhet Invocations": {
+    "playable": false,
+    "count": 54,
+    "idsSha256": "296f8fef4d78150f"
+  },
+  "Masterpiece Series: Kaladesh Inventions": {
+    "playable": false,
+    "count": 54,
+    "idsSha256": "296f8fef4d78150f"
+  },
+  "Masters Edition": {
+    "playable": false,
+    "count": 185,
+    "idsSha256": "2b595ff269f4ee32"
+  },
+  "Masters Edition II": {
+    "playable": false,
+    "count": 245,
+    "idsSha256": "db94a54779c4ebb9"
+  },
+  "Masters Edition III": {
+    "playable": false,
+    "count": 220,
+    "idsSha256": "165050c96df3b262"
+  },
+  "Masters Edition IV": {
+    "playable": false,
+    "count": 260,
+    "idsSha256": "9ec0b934cc078f2d"
+  },
+  "Mercadian Masques": {
+    "playable": true,
+    "count": 335,
+    "idsSha256": "703e22b2502c081a"
+  },
+  "Mirage": {
+    "playable": true,
+    "count": 335,
+    "idsSha256": "d1daf33496e3f110"
+  },
+  "Mirrodin": {
+    "playable": true,
+    "count": 291,
+    "idsSha256": "72e9c4e06590f67e"
+  },
+  "Mirrodin Besieged": {
+    "playable": true,
+    "count": 150,
+    "idsSha256": "9697296a372ff854"
+  },
+  "Modern Event Deck 2014": {
+    "playable": false,
+    "count": 26,
+    "idsSha256": "6a33fe9ef156c570"
+  },
+  "Modern Horizons": {
+    "playable": true,
+    "count": 255,
+    "idsSha256": "f23f61d3f8b5a891"
+  },
+  "Modern Masters": {
+    "playable": true,
+    "count": 229,
+    "idsSha256": "4e3a0bebfcd17de3"
+  },
+  "Morningtide": {
+    "playable": true,
+    "count": 150,
+    "idsSha256": "f75614df7215e97c"
+  },
+  "Mystery Booster": {
+    "playable": false,
+    "count": 0,
+    "idsSha256": "e3b0c44298fc1c14"
+  },
+  "Nemesis": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "3b9cd223f2f84f19"
+  },
+  "New Phyrexia": {
+    "playable": true,
+    "count": 170,
+    "idsSha256": "9e513711eec2677f"
+  },
+  "Ninth Edition": {
+    "playable": true,
+    "count": 344,
+    "idsSha256": "4df8f8327bb57d8c"
+  },
+  "Oath of the Gatewatch": {
+    "playable": true,
+    "count": 183,
+    "idsSha256": "0c0b771860eb3b17"
+  },
+  "Odyssey": {
+    "playable": true,
+    "count": 335,
+    "idsSha256": "2747a95988e1636f"
+  },
+  "Onslaught": {
+    "playable": true,
+    "count": 335,
+    "idsSha256": "219e13f833caa594"
+  },
+  "Planar Chaos": {
+    "playable": true,
+    "count": 165,
+    "idsSha256": "34528adb324f431f"
+  },
+  "Planechase": {
+    "playable": true,
+    "count": 146,
+    "idsSha256": "df6535c30a99fa91"
+  },
+  "Planechase 2012 Edition": {
+    "playable": false,
+    "count": 136,
+    "idsSha256": "75e29798bd139d70"
+  },
+  "Planechase Anthology": {
+    "playable": false,
+    "count": 136,
+    "idsSha256": "75e29798bd139d70"
+  },
+  "Planeshift": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "238b1bb05d0eb9ff"
+  },
+  "Portal": {
+    "playable": true,
+    "count": 200,
+    "idsSha256": "b5af1d8b6ab9a403"
+  },
+  "Portal Second Age": {
+    "playable": true,
+    "count": 155,
+    "idsSha256": "cd2be1cd264d794f"
+  },
+  "Portal Three Kingdoms": {
+    "playable": true,
+    "count": 170,
+    "idsSha256": "c9894b073b8a7212"
+  },
+  "Premium Deck Series: Fire and Lightning": {
+    "playable": false,
+    "count": 31,
+    "idsSha256": "1374c0ecff9f5520"
+  },
+  "Premium Deck Series: Graveborn": {
+    "playable": false,
+    "count": 27,
+    "idsSha256": "a1f856adee1d3ba5"
+  },
+  "Premium Deck Series: Slivers": {
+    "playable": false,
+    "count": 41,
+    "idsSha256": "230e71cf46470f53"
+  },
+  "Promo set for Gatherer": {
+    "playable": false,
+    "count": 27,
+    "idsSha256": "a1f856adee1d3ba5"
+  },
+  "Prophecy": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "e52b31aa64c2e6ed"
+  },
+  "Ravnica Allegiance": {
+    "playable": true,
+    "count": 268,
+    "idsSha256": "502cb34c32770b65"
+  },
+  "Ravnica Allegiance Mythic Edition": {
+    "playable": false,
+    "count": 8,
+    "idsSha256": "538d6440534fa5f6"
+  },
+  "Ravnica: City of Guilds": {
+    "playable": true,
+    "count": 291,
+    "idsSha256": "7a9f624f6dad475f"
+  },
+  "Return to Ravnica": {
+    "playable": true,
+    "count": 254,
+    "idsSha256": "b9480cd025c75cc6"
+  },
+  "Revised Edition": {
+    "playable": true,
+    "count": 296,
+    "idsSha256": "f7b039ad7d023ae5"
+  },
+  "Rise of the Eldrazi": {
+    "playable": true,
+    "count": 233,
+    "idsSha256": "7f680d1bfa158696"
+  },
+  "Rivals of Ixalan": {
+    "playable": true,
+    "count": 205,
+    "idsSha256": "29e845b59470e40a"
+  },
+  "Saviors of Kamigawa": {
+    "playable": true,
+    "count": 165,
+    "idsSha256": "c002415b6b6a090e"
+  },
+  "Scars of Mirrodin": {
+    "playable": true,
+    "count": 234,
+    "idsSha256": "59b44a2247b7d7d6"
+  },
+  "Scourge": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "e6dfeeab2a1837e9"
+  },
+  "Secret Lair Drop": {
+    "playable": true,
+    "count": 117,
+    "idsSha256": "7d460f7a7b814a51"
+  },
+  "Seventh Edition": {
+    "playable": true,
+    "count": 335,
+    "idsSha256": "fa6072aeb002e9f5"
+  },
+  "Shadowmoor": {
+    "playable": true,
+    "count": 286,
+    "idsSha256": "fdb68af6ae922492"
+  },
+  "Shadows over Innistrad": {
+    "playable": true,
+    "count": 287,
+    "idsSha256": "269f54178430e83f"
+  },
+  "Shards of Alara": {
+    "playable": true,
+    "count": 234,
+    "idsSha256": "9cd1997e7a759130"
+  },
+  "Starter 1999": {
+    "playable": true,
+    "count": 158,
+    "idsSha256": "77ef54c25c4055c1"
+  },
+  "Starter 2000": {
+    "playable": true,
+    "count": 19,
+    "idsSha256": "967e39898cf8e234"
+  },
+  "Stronghold": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "11a6e6a1878a3dfc"
+  },
+  "Tempest": {
+    "playable": true,
+    "count": 335,
+    "idsSha256": "3ba7b70491919881"
+  },
+  "Tempest Remastered": {
+    "playable": true,
+    "count": 254,
+    "idsSha256": "ae054f0bef346445"
+  },
+  "Tenth Edition": {
+    "playable": true,
+    "count": 368,
+    "idsSha256": "4b4ca0a27815a636"
+  },
+  "The Dark": {
+    "playable": true,
+    "count": 119,
+    "idsSha256": "ed01e0c6170fecf0"
+  },
+  "Theros": {
+    "playable": true,
+    "count": 234,
+    "idsSha256": "d189f0c9169f10dc"
+  },
+  "Theros Beyond Death": {
+    "playable": true,
+    "count": 273,
+    "idsSha256": "a9913aa0f1493eb3"
+  },
+  "Throne of Eldraine": {
+    "playable": true,
+    "count": 285,
+    "idsSha256": "aa13177e90bcb1f4"
+  },
+  "Time Spiral": {
+    "playable": true,
+    "count": 286,
+    "idsSha256": "7093009576497478"
+  },
+  "Torment": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "5ecb5584ec7f372c"
+  },
+  "Ugin's Fate promos": {
+    "playable": false,
+    "count": 26,
+    "idsSha256": "6a33fe9ef156c570"
+  },
+  "Ultimate Masters": {
+    "playable": true,
+    "count": 254,
+    "idsSha256": "24c2df9a60b13905"
+  },
+  "Unglued": {
+    "playable": true,
+    "count": 87,
+    "idsSha256": "2b80402daecc494f"
+  },
+  "Unhinged": {
+    "playable": true,
+    "count": 141,
+    "idsSha256": "b87a8952c5fc0f74"
+  },
+  "Unlimited Edition": {
+    "playable": true,
+    "count": 292,
+    "idsSha256": "81ec42db2ea83a3b"
+  },
+  "Unsanctioned": {
+    "playable": true,
+    "count": 91,
+    "idsSha256": "37830274949b6fef"
+  },
+  "Unstable": {
+    "playable": true,
+    "count": 219,
+    "idsSha256": "def49a7978a86a5c"
+  },
+  "Urza's Destiny": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "7c97cb48b390190e"
+  },
+  "Urza's Legacy": {
+    "playable": true,
+    "count": 143,
+    "idsSha256": "cec8315450244e84"
+  },
+  "Urza's Saga": {
+    "playable": true,
+    "count": 335,
+    "idsSha256": "60a0412dd3805ad3"
+  },
+  "Vanguard": {
+    "playable": false,
+    "count": 0,
+    "idsSha256": "e3b0c44298fc1c14"
+  },
+  "Vintage Masters": {
+    "playable": false,
+    "count": 325,
+    "idsSha256": "638af538d794c97a"
+  },
+  "Visions": {
+    "playable": true,
+    "count": 167,
+    "idsSha256": "253a7dcd8008fabe"
+  },
+  "War of the Spark": {
+    "playable": true,
+    "count": 265,
+    "idsSha256": "183644f5242e3fe4"
+  },
+  "War of the Spark Mythic Edition": {
+    "playable": false,
+    "count": 8,
+    "idsSha256": "538d6440534fa5f6"
+  },
+  "Weatherlight": {
+    "playable": true,
+    "count": 167,
+    "idsSha256": "660c477a977a62ac"
+  },
+  "Welcome Deck 2016": {
+    "playable": false,
+    "count": 16,
+    "idsSha256": "886760af89838162"
+  },
+  "Welcome Deck 2017": {
+    "playable": false,
+    "count": 30,
+    "idsSha256": "a0bdb7e71846a959"
+  },
+  "Worldwake": {
+    "playable": true,
+    "count": 145,
+    "idsSha256": "5d0cec6f7bec38cf"
+  },
+  "Zendikar": {
+    "playable": true,
+    "count": 234,
+    "idsSha256": "5d63be10030f81b9"
+  },
+  "Zendikar Expeditions": {
+    "playable": true,
+    "count": 45,
+    "idsSha256": "5e4738dccdd33d00"
+  },
+  "Zendikar Rising": {
+    "playable": true,
+    "count": 270,
+    "idsSha256": "38f5f097eec4d998"
+  },
+  "Zendikar Rising Commander": {
+    "playable": true,
+    "count": 140,
+    "idsSha256": "7c75a4065c839d96"
+  },
+  "Zendikar Rising Expeditions": {
+    "playable": true,
+    "count": 30,
+    "idsSha256": "ad0eb4236dfe3d12"
+  }
+}

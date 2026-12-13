@@ -1,0 +1,1242 @@
+/*
+ * Name That Card: one app-shell grid.
+ * Touch devices (html.touch-layout): the whole game fits 100dvh with the on-screen keyboard at the
+ * bottom. Desktop: one centred column, every row the card's width.
+ * Every box is reserved at its final size, and state changes only swap content inside it.
+ */
+
+@import "./rank.css";
+
+@font-face {
+  font-family: "Satans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+  src: url("../assets/satans.woff2") format("woff2");
+}
+/* Headings and labels: Cinzel; text: Crimson Pro (both SIL OFL, Latin subset, self-hosted).
+   Text is held back until these fonts load (the script at the top of <body>, at most 3 s); a font
+   that misses the deadline is swapped for its fallback stack for that page view, so no text ever
+   changes typeface once shown. "block" only matters for text that isn't held back. */
+@font-face {
+  font-family: "Cinzel";
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+  src: url("../assets/fonts/cinzel-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Crimson Pro";
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+  src: url("../assets/fonts/crimson-pro-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Crimson Pro";
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: block;
+  src: url("../assets/fonts/crimson-pro-latin-600-normal.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: dark;
+  /* The page: the original game's slate blue, lighter at the top. A mid-tone, so black-,
+     white-, silver- and gold-bordered cards all stand out against it. */
+  --page-hi: #4a6190;
+  --page-lo: #36435f;
+  /* Surfaces on it: dialogs, panels and controls in deep navy. */
+  --bg-2: #222c43;
+  --panel: #2b3753;
+  --line: #62759c;
+  --ink: #f2e9d8;
+  --muted: #e2e7f1;
+  --gold: #c99b45;
+  --gold-hi: #ecc878;
+  --field-bg: #f4ecdc;
+  --field-ink: #1d150d;
+  --field-muted: #6a5945;
+  --ok: #2f8a4f;
+  --bad: #b3261e;
+  --key-bg: #efe6d4;
+  --key-ink: #1d150d;
+  --key-alt: #c8b796;
+  /* The action button: one flat colour. */
+  --action: #a5302a;
+  --action-hover: #b83a33;
+  --action-active: #8a2621;
+  /* The five colours of mana, saturated so each one reads at a glance, in wheel order. */
+  --mana-w: #f6ecc4;
+  --mana-u: #1f6fc5;
+  --mana-b: #1c1517;
+  --mana-r: #d4382c;
+  --mana-g: #16884a;
+
+  --pad: max(8px, env(safe-area-inset-left));
+  --pad-r: max(8px, env(safe-area-inset-right));
+  --kb-clearance: 12px;
+  --key-h: clamp(44px, 5dvh, 48px);
+  --key-gap: 4px;
+  /* Rows grow with the text size (200% text), but never below a 44 px touch target. */
+  --row-h: max(44px, 2.75rem);
+  --toolbar-h: max(36px, 2.25rem);
+  --stage-min: 140px;
+  --title-size: clamp(1.9rem, 10.2vw, 2.65rem);
+  --card-ratio: 0.7194;
+  --title-font: "Satans", Georgia, serif;
+  --heading-font: "Cinzel", Georgia, serif;
+  --text-font: "Crimson Pro", Georgia, serif;
+  --card-aspect: 223 / 310;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(90% 75% at 50% 25%, var(--page-hi), var(--page-lo)) fixed,
+    var(--page-lo);
+  color: var(--ink);
+  font:
+    100% / 1.4 system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid var(--gold-hi);
+  outline-offset: 2px;
+}
+
+/* Fonts that missed their deadline: their fallback stack for the rest of this page view. */
+html.font-fallback-title {
+  --title-font: Georgia, serif;
+}
+html.font-fallback-heading {
+  --heading-font: Georgia, serif;
+}
+html.font-fallback-text {
+  --text-font: Georgia, serif;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Header ---------- */
+
+.banner {
+  display: grid;
+  place-items: center;
+  container: banner / inline-size;
+  font-size: var(--title-size);
+  padding: calc(env(safe-area-inset-top) + 5px) var(--pad-r) 5px var(--pad);
+  /* A 4:1 strip cut from banner-image.jpg (rows 84–564), as AVIF (q55) and WebP (q72). */
+  background:
+    linear-gradient(rgb(0 0 0 / 0.55), rgb(0 0 0 / 0.3)),
+    image-set(
+      url("../assets/banner/banner-1280.avif") type("image/avif"),
+      url("../assets/banner/banner-1280.webp") type("image/webp")
+    )
+    center 55% / cover;
+  box-shadow: 0 1px 12px #000;
+}
+@media (min-width: 1000px) {
+  .banner {
+    background-image:
+      linear-gradient(rgb(0 0 0 / 0.55), rgb(0 0 0 / 0.3)),
+      image-set(
+        url("../assets/banner/banner-1920.avif") type("image/avif"),
+        url("../assets/banner/banner-1920.webp") type("image/webp")
+      );
+  }
+}
+.title {
+  margin: 0;
+  color: #fff;
+  font: 400 var(--title-size) / 1 var(--title-font);
+  text-align: center;
+  text-shadow: 0 2px 8px #000;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+/* At enlarged text sizes the decorative face needs more lines than Georgia.
+   Reserve the same height from first paint, even if the fallback wins. */
+@container banner (width < 9.1em) {
+  .title {
+    display: grid;
+    place-items: center;
+    min-height: 2lh;
+  }
+}
+@container banner (width < 5.7em) {
+  .title {
+    min-height: 3lh;
+  }
+}
+
+/* ---------- Game grid ---------- */
+
+.game {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "toolbar" "stage" "timer" "guess" "suggest" "keys";
+  grid-template-rows: auto minmax(0, 1fr) auto auto auto auto;
+  min-height: 0;
+  padding-top: 4px;
+}
+.game > :not(.keyboard) {
+  margin-inline: var(--pad) var(--pad-r);
+}
+
+/* At large text sizes the edition takes a line of its own, so its name never shrinks away. */
+.toolbar {
+  grid-area: toolbar;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+/* A set symbol, drawn in the current text colour (the SVG is used as a mask). */
+.set-icon {
+  --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E");
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  background: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+/* The edition trigger, styled like a card's type line. */
+.edition {
+  /* Above the stage, which would otherwise cover the bottom of the enlarged touch target. */
+  position: relative;
+  z-index: 1;
+  flex: 1 1 8em;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  height: var(--toolbar-h);
+  padding: 0 1.75rem 0 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23ecc878' stroke-width='2' fill='none'/%3E%3C/svg%3E")
+    right 0.7rem center no-repeat var(--panel);
+  color: var(--ink);
+  text-align: left;
+}
+/* A 44 px tall touch target around the shorter trigger. */
+.edition::after {
+  content: "";
+  position: absolute;
+  /* Measured from inside the 1 px border. */
+  inset: min(0px, (var(--toolbar-h) - 46px) / 2) 0;
+}
+.edition[aria-disabled="true"] {
+  cursor: default;
+  opacity: 0.7;
+}
+.edition .set-icon {
+  color: var(--gold-hi);
+}
+.edition-name {
+  overflow: hidden;
+  font: 600 1.15rem var(--text-font);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.icon-btn {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--panel);
+  color: var(--gold-hi);
+  font:
+    italic 700 1.05rem / 1 Georgia,
+    serif;
+}
+/* A 44 px touch target around the 36 px visual button. */
+.icon-btn::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+}
+html:not(.touch-layout) .info-btn {
+  display: none;
+}
+
+/* ---------- Card stage ---------- */
+
+.stage {
+  grid-area: stage;
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  margin-top: 4px;
+  container-type: size;
+  /* The zoomed card is scaled past the stage; clip-path hides it, but it still counts as overflow. */
+  overflow: clip;
+}
+.card {
+  position: relative;
+  width: min(100cqw, calc(100cqh * var(--card-ratio)));
+  aspect-ratio: var(--card-aspect);
+  transform-origin: 0 0;
+}
+.face {
+  position: absolute;
+  inset: 0;
+}
+.layer {
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.layer[hidden] {
+  display: none;
+}
+.art {
+  object-fit: cover;
+}
+/* No shadows on the card layers: the stage clips them, which squares off the card's corners. */
+.frame,
+.full {
+  border-radius: 4.5% / 3.3%;
+}
+/* Five mana dots on one ring. Each dot is centred on the ring's centre, turned by i × 72°
+   and pushed out by the same radius, so the ring turns about its true centre. Sizes are
+   percentages of the (square) spinner box, which the stage fits to the art opening. */
+.spinner {
+  animation: spin 1.4s linear infinite;
+}
+.spinner > span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 22%;
+  height: 22%;
+  margin: -11% 0 0 -11%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, rgb(255 255 255 / 0.4), transparent 50%), var(--c);
+  /* A light rim, so the black orb shows on the dark opening. */
+  box-shadow:
+    0 0 0 1.5px rgb(255 255 255 / 0.45),
+    0 2px 3px rgb(0 0 0 / 0.35);
+  /* Radius (100% − 22%) / 2 of the box = 39 / 22 of the dot's own size. */
+  transform: rotate(calc(var(--i) * 72deg)) translateY(calc(-100% * 39 / 22));
+}
+@keyframes spin {
+  to {
+    rotate: 360deg;
+  }
+}
+.card-link {
+  position: absolute;
+  inset: 0;
+  border-radius: 4.5% / 3.3%;
+}
+/* The stage clips overflow, so the focus ring sits inside the card. */
+.card-link:focus-visible {
+  outline-offset: -4px;
+}
+.card-link[hidden] {
+  display: none;
+}
+
+/* The bevelled window around the art while zoomed (phones). */
+.stage::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--window-w, 0);
+  height: var(--window-h, 0);
+  translate: -50% -50%;
+  border-radius: 6px;
+  box-shadow:
+    0 0 0 2px #10162a,
+    0 0 0 4px var(--gold),
+    0 3px 8px rgb(0 0 0 / 0.45);
+  opacity: 0;
+  pointer-events: none;
+}
+.stage.zoomed::after {
+  opacity: 1;
+}
+/* The link's own focus ring is clipped to the art window while zoomed; the window's ring shows it. */
+.stage.zoomed:has(.card-link:focus-visible)::after {
+  box-shadow:
+    0 0 0 2px #10162a,
+    0 0 0 6px var(--gold-hi),
+    0 3px 8px rgb(0 0 0 / 0.45);
+}
+
+/* ---------- Timer ---------- */
+
+.timer {
+  grid-area: timer;
+  height: 5px;
+  margin-top: 5px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #0008;
+}
+.timer-bar {
+  height: 100%;
+  border-radius: inherit;
+  background: #4c7fa8;
+  transform-origin: left center;
+  transition: transform 0.1s linear;
+}
+.timer-bar[data-level="ok"] {
+  background: #3f9a5a;
+}
+.timer-bar[data-level="warn"] {
+  background: #d39a2c;
+}
+.timer-bar[data-level="low"] {
+  background: #e05a4a;
+}
+/* The last seconds pulse. */
+.timer-bar[data-urgent] {
+  animation: urgent 0.5s ease-in-out infinite alternate;
+}
+/* Brighter, not dimmer, so the bar keeps its contrast against the track throughout. */
+@keyframes urgent {
+  to {
+    filter: brightness(1.7);
+  }
+}
+.timer-bar[data-level="full"] {
+  transition: none;
+}
+
+/* ---------- Guess field and action ---------- */
+
+.guess-row {
+  grid-area: guess;
+  display: grid;
+  /* At large text sizes the button narrows (and wraps) so the guess keeps room. */
+  grid-template-columns: minmax(0, 1fr) min(6.75rem, 40%);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 6px;
+  height: var(--row-h);
+  margin-top: 7px;
+}
+.field {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  background: var(--field-bg);
+  color: var(--field-ink);
+}
+.guess-input,
+.guess-display {
+  width: 100%;
+  height: 100%;
+  padding: 0 min(2.2rem, 22%) 0 min(0.7rem, 6%);
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--field-ink);
+  font-size: 1.1rem;
+}
+.guess-input:focus {
+  outline: none;
+}
+.field:focus-within {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgb(201 155 69 / 0.35);
+}
+.guess-input::placeholder {
+  color: var(--field-muted);
+}
+.guess-display {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  cursor: default;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.guess-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.guess-display.empty .guess-text {
+  color: var(--field-muted);
+}
+.guess-caret {
+  flex: none;
+  width: 2px;
+  height: 1.3em;
+  margin-left: 1px;
+  background: var(--field-ink);
+  visibility: hidden;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+.field.typing .guess-caret {
+  visibility: visible;
+}
+/* An empty field keeps the caret's place before the placeholder, so the text doesn't nudge
+   sideways when the caret appears. */
+.guess-display.empty .guess-caret {
+  order: -1;
+  margin: 0 1px 0 0;
+}
+
+/* Touch: the display shows the guess; the input is used only with a hardware keyboard. */
+html:not(.hardware-input) .guess-input {
+  display: none;
+}
+html.hardware-input .guess-display {
+  display: none;
+}
+
+/* The answer always shows in the display, wrapping as needed; if it still doesn't fit (a long
+   name, or large text) it scrolls inside the field rather than losing words. */
+.field[data-result] .guess-input {
+  display: none;
+}
+.field[data-result] .guess-display {
+  display: flex;
+  align-items: safe center;
+  padding-block: 4px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  white-space: normal;
+  line-height: 1.15;
+  font-weight: 600;
+}
+.field[data-result] .guess-text {
+  overflow: visible;
+}
+/* A long answer gets a smaller font. */
+.field[data-result].long .guess-display {
+  font-size: 0.8rem;
+}
+.field[data-result="correct"] {
+  border-color: var(--ok);
+  background: #e3f3e6;
+}
+.field[data-result="wrong"] {
+  border-color: var(--bad);
+  background: #f8e5e2;
+}
+.result-icon {
+  position: absolute;
+  right: 0.6rem;
+  top: 50%;
+  translate: 0 -50%;
+  font-weight: 700;
+  pointer-events: none;
+}
+.field[data-result="correct"] .result-icon::before {
+  content: "✓";
+  color: var(--ok);
+}
+.field[data-result="wrong"] .result-icon::before {
+  content: "✗";
+  color: var(--bad);
+}
+
+/* A flat, solid button: one colour, no gradient or sheen. */
+.action {
+  height: 100%;
+  padding: 0 0.4rem;
+  border: 0;
+  border-radius: 8px;
+  background: var(--action);
+  color: #fff6e8;
+  font: 700 0.92rem / 1.1 var(--heading-font);
+  letter-spacing: 0.02em;
+}
+.action:disabled {
+  background: var(--panel);
+  color: #9fabc4;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+@media (hover: hover) {
+  .action:hover:enabled {
+    background: var(--action-hover);
+  }
+}
+.action:active:enabled {
+  background: var(--action-active);
+}
+
+/* ---------- Suggestions ---------- */
+
+.suggestions {
+  grid-area: suggest;
+  height: var(--row-h);
+  margin-top: 4px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  touch-action: pan-x;
+}
+.suggestions::-webkit-scrollbar {
+  display: none;
+}
+.suggestion-list {
+  display: flex;
+  gap: 6px;
+  height: 100%;
+}
+.suggestion {
+  flex: none;
+  max-width: 85%;
+  height: 100%;
+  padding: 0 0.8rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--panel);
+  color: var(--ink);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.suggestion:first-child {
+  border-color: var(--gold);
+}
+html:not(.touch-layout) .suggestion:first-child::after {
+  content: " ⇥";
+  color: var(--muted);
+}
+
+/* ---------- On-screen keyboard ---------- */
+
+.keyboard {
+  grid-area: keys;
+  display: none;
+  grid-template-rows: repeat(4, var(--key-h));
+  gap: var(--key-gap);
+  padding: 4px max(4px, env(safe-area-inset-right)) max(var(--kb-clearance), env(safe-area-inset-bottom))
+    max(4px, env(safe-area-inset-left));
+  background: var(--bg-2);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.touch-layout .keyboard {
+  display: grid;
+}
+.hardware-input .keyboard {
+  visibility: hidden;
+}
+.key-row {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+}
+/* The symbol layer has fewer rows; keep the bottom row in place so nothing moves. */
+.key-row:last-child {
+  grid-row: -2;
+}
+.key-row button {
+  flex: 0 1 calc((100% - 27px) / 10);
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: var(--key-bg);
+  color: var(--key-ink);
+  font:
+    600 min(1.15rem, 5.8vw) / 1 Georgia,
+    serif;
+  box-shadow: 0 2px 0 #0008;
+}
+.key-row button:disabled {
+  opacity: 0.55;
+}
+.key-row [data-key=" "] {
+  flex: 1;
+}
+.key-row [data-key="layer"],
+.key-row [data-key="Backspace"] {
+  flex-basis: 16%;
+  background: var(--key-alt);
+}
+.key-row button:active:enabled {
+  background: #d9c08a;
+}
+
+/* ---------- Info ---------- */
+
+.info {
+  padding: 2rem var(--pad-r) 2rem var(--pad);
+}
+.info-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  max-width: 64rem;
+  margin: 0 auto;
+}
+.panel {
+  padding: 0 1rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+.panel {
+  font-family: var(--text-font);
+  font-size: 1.1rem;
+}
+.panel-head {
+  margin: 0 -1rem 0.75rem;
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--gold-hi);
+  font: 700 0.95rem var(--heading-font);
+  letter-spacing: 0.04em;
+}
+.panel h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+.panel p {
+  margin: 0;
+  color: var(--muted);
+}
+#reset-score {
+  margin-top: 0.75rem;
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--gold-hi);
+  background: var(--bg-2);
+}
+.projects-link {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  width: fit-content;
+  margin: 2rem auto 0;
+  padding: 0.7rem 1.2rem;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  color: var(--gold-hi);
+  text-decoration: none;
+}
+.disclaimer {
+  max-width: 64rem;
+  margin: 2rem auto 0;
+  color: #c9d1e0;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.info-dialog {
+  width: min(100vw - 16px, 34rem);
+  max-height: calc(100dvh - 16px);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg-2);
+  color: var(--ink);
+}
+.info-dialog::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+.dialog-bar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: flex-end;
+  padding: 8px;
+  background: var(--bg-2);
+}
+.info-dialog .info {
+  padding: 0 1rem 1rem;
+}
+.info-dialog .info-panels {
+  grid-template-columns: 1fr;
+}
+
+/* ---------- Edition picker ---------- */
+
+.picker {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  max-width: none;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-2);
+  box-shadow: 0 18px 40px rgb(0 0 0 / 0.6);
+  color: var(--ink);
+}
+html.picker-open {
+  overflow: hidden;
+}
+.picker[open] {
+  display: flex;
+  flex-direction: column;
+}
+.picker::backdrop {
+  background: rgb(0 0 0 / 0.35);
+}
+.picker-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 8px 8px 14px;
+  border-bottom: 1px solid var(--line);
+}
+.picker-title {
+  margin: 0;
+  color: var(--gold-hi);
+  font: 700 1.05rem var(--heading-font);
+  letter-spacing: 0.04em;
+}
+.picker-filter {
+  flex: none;
+  height: var(--row-h);
+  margin: 10px 10px 4px;
+  padding: 0 0.7rem;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  background: var(--field-bg);
+  color: var(--field-ink);
+}
+.picker-filter:focus {
+  border-color: var(--gold);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(201 155 69 / 0.35);
+}
+.picker-filter::placeholder {
+  color: var(--field-muted);
+}
+.picker-jump {
+  display: none;
+}
+.picker-list {
+  /* Rows scrolled into view clear the sticky group heading. */
+  --heading-h: 2rem;
+  scroll-padding-top: var(--heading-h);
+  flex: 1 1 auto;
+  min-height: 0;
+  padding-bottom: 8px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.picker-list:focus-visible {
+  outline-offset: -3px;
+}
+.group-heading {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: var(--heading-h);
+  padding: 0 14px;
+  overflow: hidden;
+  line-height: var(--heading-h);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-2);
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.option {
+  font-family: var(--text-font);
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 44px;
+  padding: 0 14px;
+  cursor: pointer;
+}
+.option[hidden],
+.picker-list [role="group"][hidden] {
+  display: none;
+}
+.option .set-icon {
+  width: 1.4em;
+  height: 1.4em;
+  color: var(--muted);
+}
+.option.random .set-icon {
+  --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M5 2h14a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3zm2.5 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm9 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-4.5 4.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm9 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z'/%3E%3C/svg%3E");
+  color: var(--gold);
+}
+/* Names wrap rather than truncate, so similar names (Urza's Legacy, Urza's Destiny) stay distinct. */
+.option-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-block: 0.3rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.option-year {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+.option.active {
+  background: #354766;
+  box-shadow: inset 3px 0 0 var(--gold);
+}
+.option[aria-selected="true"],
+.option[aria-selected="true"] .set-icon {
+  color: var(--gold-hi);
+}
+.option[aria-selected="true"]::after {
+  content: "✓";
+  color: var(--gold-hi);
+  font-weight: 700;
+}
+@media (hover: hover) {
+  .option:hover:not(.active) {
+    background: #2b3954;
+  }
+}
+.picker-empty {
+  margin: 1rem;
+  color: var(--muted);
+  text-align: center;
+}
+/* Stays in the accessibility tree while empty, so its message is announced when it appears. */
+.picker-empty:empty {
+  margin: 0;
+}
+
+/* Touch: a bottom sheet with "jump to" chips instead of a text box. */
+.touch-layout .picker {
+  inset: auto 0 0;
+  width: min(100%, 40rem);
+  max-height: min(85dvh, 720px);
+  margin: 0 auto;
+  padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  border-bottom: 0;
+  border-radius: 14px 14px 0 0;
+}
+.touch-layout .picker[open] {
+  animation: sheet-in 0.22s ease-out;
+}
+@keyframes sheet-in {
+  from {
+    translate: 0 40%;
+    opacity: 0;
+  }
+}
+.touch-layout .picker::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+.touch-layout .picker-filter {
+  display: none;
+}
+.touch-layout .picker-jump {
+  display: flex;
+  flex: none;
+  gap: 6px;
+  padding: 8px 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black var(--fade-left, 0px),
+    black calc(100% - var(--fade-right, 0px)),
+    transparent
+  );
+}
+.picker-jump.more-left {
+  --fade-left: 30px;
+}
+.picker-jump.more-right {
+  --fade-right: 30px;
+}
+.chip {
+  flex: none;
+  min-height: 44px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 0.9rem;
+}
+
+/* ---------- Touch layout: everything on one screen ---------- */
+
+.touch-layout,
+.touch-layout body {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+.touch-layout .app {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100dvh;
+}
+.touch-layout .game {
+  overflow-y: auto;
+}
+.touch-layout .game {
+  grid-template-rows: auto minmax(var(--stage-min), 1fr) auto auto auto auto;
+}
+.touch-layout .app > .info {
+  display: none;
+}
+/* The strip sits directly on the keyboard, like a phone's suggestion bar. */
+.touch-layout .suggestions {
+  margin-bottom: 0;
+}
+/* The strip's band is part of the keyboard tray, so it never reads as empty space. */
+.touch-layout .game > .suggestions {
+  margin-inline: 0;
+  padding-inline: var(--pad) var(--pad-r);
+  background: var(--bg-2);
+}
+
+/* Phones and tablets on their side: card on the left; controls on the right, with the field,
+   suggestion strip and keyboard stacked at the bottom like a phone keyboard. */
+@media (orientation: landscape) {
+  .touch-layout .game {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+    grid-template-areas:
+      "stage toolbar"
+      "stage ."
+      "stage guess"
+      "stage suggest"
+      "stage keys"
+      "timer keys";
+    grid-template-rows: auto minmax(0, 1fr) auto auto auto auto;
+    column-gap: 10px;
+    padding-top: 0;
+  }
+  .touch-layout .game > .stage,
+  .touch-layout .game > .timer {
+    margin-left: var(--pad);
+    margin-right: 0;
+  }
+  .touch-layout .game > .stage {
+    margin-top: 6px;
+  }
+  .touch-layout .game > .timer {
+    margin-bottom: var(--kb-clearance);
+  }
+  .touch-layout .game > .toolbar,
+  .touch-layout .game > .guess-row,
+  .touch-layout .game > .suggestions {
+    margin-left: 0;
+    margin-right: var(--pad-r);
+  }
+  .touch-layout .game > .toolbar {
+    margin-top: 6px;
+  }
+  .touch-layout .keyboard {
+    padding-left: 4px;
+  }
+}
+@media (orientation: landscape) and (max-height: 600px) {
+  :root {
+    /* Short screens keep 44 px-wide letter keys but let their height drop (WCAG 2.5.8 allows 24 px). */
+    --key-h: clamp(30px, 10dvh, 44px);
+    --title-size: 1.6rem;
+    --toolbar-h: 34px;
+  }
+  .touch-layout .banner {
+    padding-block: calc(env(safe-area-inset-top) + 3px) 3px;
+  }
+}
+@media (orientation: portrait) and (max-height: 600px) {
+  :root {
+    /* Small phones: the card shrinks before any control does. */
+    --stage-min: 64px;
+  }
+}
+
+/* ---------- Desktop: one column, every row the card's width ---------- */
+
+html:not(.touch-layout) {
+  scrollbar-gutter: stable;
+  /* Short windows (a 1366 x 768 laptop) shrink the banner, padding and gaps before the card;
+     tall ones give the rows more room. */
+  --title-size: clamp(2.2rem, min(6vw, 10dvh - 1.5rem), 5rem);
+  --banner-pad: clamp(0.5rem, 2dvh, 1.1rem);
+  --game-pad: clamp(0.75rem, 2dvh, 1.5rem);
+  --gap: clamp(8px, 1.6dvh, 20px);
+  /* The suggestion strip floats in this band under the guess row; it takes no row of its own,
+     so nothing sits empty when you aren't typing. */
+  --strip-band: calc(var(--row-h) + 12px);
+  /* Everything stacked around the card: banner, padding, toolbar, timer, guess row, the strip's
+     band and the gaps between them. The card takes the rest of the window's height. */
+  --chrome-h: calc(
+    var(--title-size) +
+    2 *
+    var(--banner-pad) +
+    var(--game-pad) +
+    var(--toolbar-h) +
+    5px +
+    var(--row-h) +
+    var(--strip-band) +
+    3 *
+    var(--gap)
+  );
+  /* The column is the card's width. The stage's shape is fixed to the narrowest frame, so
+     every edition's card fills it edge to edge and switching edition moves nothing. */
+  --stage-ratio: 265 / 370;
+  --col-w: clamp(17rem, (100dvh - var(--chrome-h)) * 265 / 370, 34rem);
+}
+html:not(.touch-layout) .banner {
+  padding: var(--banner-pad) 1rem;
+}
+@media (max-height: 620px) {
+  html:not(.touch-layout) {
+    --banner-pad: 0.5rem;
+    --game-pad: 0.5rem;
+    --gap: 8px;
+    --title-size: 2rem;
+  }
+}
+html:not(.touch-layout) .game {
+  position: relative;
+  grid-template-areas: "toolbar" "stage" "timer" "guess";
+  grid-template-rows: auto auto auto auto;
+  row-gap: var(--gap);
+  width: min(var(--col-w), 100% - 2rem);
+  margin: 0 auto;
+  padding: var(--game-pad) 0 0;
+}
+html:not(.touch-layout) .game > * {
+  margin: 0;
+}
+html:not(.touch-layout) .stage {
+  aspect-ratio: var(--stage-ratio);
+}
+html:not(.touch-layout) .keyboard {
+  display: none;
+}
+/* Positioned against the guess row's grid area: just below it, in the band. */
+html:not(.touch-layout) .game > .suggestions {
+  position: absolute;
+  grid-area: guess;
+  top: calc(100% + 6px);
+  right: 0;
+  left: 0;
+  z-index: 2;
+}
+/* The info panels start below the strip's band. */
+html:not(.touch-layout) .app > .info {
+  padding-top: var(--strip-band);
+}
+
+/* ---------- Forced colours (Windows high contrast) ---------- */
+
+@media (forced-colors: active) {
+  .timer {
+    border: 1px solid CanvasText;
+  }
+  .timer-bar,
+  .timer-bar[data-level] {
+    forced-color-adjust: none;
+    background: Highlight;
+  }
+  .field:focus-within {
+    outline: 3px solid Highlight;
+    outline-offset: 1px;
+  }
+  /* System colours replace backgrounds, so mark the active option with an outline, and keep
+     the masked set symbols and the mana dots drawn in a system colour. */
+  .option.active {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+  /* Box shadows are dropped in forced colours, so the zoomed window's focus ring is an outline. */
+  .stage.zoomed:has(.card-link:focus-visible)::after {
+    outline: 3px solid Highlight;
+  }
+  .set-icon {
+    forced-color-adjust: none;
+    background: CanvasText;
+  }
+  /* The frame's opening stays dark in every theme, so the dots keep their pale mana colours. */
+  .spinner > span {
+    forced-color-adjust: none;
+  }
+}
+
+/* ---------- Fonts loading ---------- */
+
+/* While the fonts load, text is hidden but keeps its space; the banner art, the card and its
+   loading orbs stay visible. */
+html.fonts-wait body {
+  visibility: hidden;
+}
+html.fonts-wait :is(.banner, .stage, .timer) {
+  visibility: visible;
+}
+html.fonts-wait .title {
+  visibility: hidden;
+}
+/* Announcements still reach screen readers while the text waits. */
+html.fonts-wait [role="status"] {
+  visibility: visible;
+}
